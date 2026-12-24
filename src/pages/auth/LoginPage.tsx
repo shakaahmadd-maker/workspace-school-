@@ -45,6 +45,20 @@ export function LoginPage() {
     }
   };
 
+  const handleDemoLogin = async (accEmail: string, accPw: string) => {
+    setEmail(accEmail);
+    setPassword(accPw);
+    setError(null);
+    setSubmitting(true);
+    try {
+      const user = await login(accEmail, accPw);
+      navigate(roleHomePath(user.role), { replace: true });
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Unable to sign in.');
+      setSubmitting(false);
+    }
+  };
+
   return (
     <div className="min-h-screen bg-[#0B1F3A] flex flex-col justify-between px-6 py-8">
       <div className="max-w-7xl w-full mx-auto flex items-center justify-between">
@@ -136,20 +150,17 @@ export function LoginPage() {
           </form>
         </div>
 
-        {/* Seeded Demo Quick-Fill Helper */}
+        {/* Seeded Demo Quick-Fill & Instant Sign In Helper */}
         <div className="bg-[#132E54] border border-white/15 rounded-md p-5 space-y-3 text-white">
-          <p className="text-xs font-mono text-[#D8B041]">Seeded Demo Accounts (Click to Fill)</p>
+          <p className="text-xs font-mono text-[#D8B041]">Seeded Demo Accounts (Click to Sign In Instantly)</p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
             {DEMO_ACCOUNTS.map((acc) => (
               <button
                 key={acc.email}
                 type="button"
-                onClick={() => {
-                  setEmail(acc.email);
-                  setPassword(acc.pw);
-                  setError(null);
-                }}
-                className="text-left p-2.5 rounded border border-white/15 bg-[#0B1F3A]/60 hover:border-[#C59B27] transition-colors cursor-pointer"
+                disabled={submitting}
+                onClick={() => handleDemoLogin(acc.email, acc.pw)}
+                className="text-left p-2.5 rounded border border-white/15 bg-[#0B1F3A]/60 hover:border-[#C59B27] disabled:opacity-50 transition-colors cursor-pointer"
               >
                 <span className="block text-xs font-semibold text-white">{acc.label}</span>
                 <span className="block text-[11px] text-slate-300 truncate">{acc.name}</span>

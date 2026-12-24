@@ -6,7 +6,7 @@ FROM node:22-alpine AS deps
 WORKDIR /app
 RUN apk add --no-cache libc6-compat openssl
 COPY package.json package-lock.json* ./
-RUN npm ci --include=dev || npm install
+RUN npm ci --include=dev --legacy-peer-deps || npm install --include=dev --legacy-peer-deps
 
 # Stage 2: Generate Prisma client & build Vite frontend
 FROM node:22-alpine AS builder

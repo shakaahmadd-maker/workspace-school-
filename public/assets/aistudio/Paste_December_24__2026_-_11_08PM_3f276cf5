@@ -1,0 +1,599 @@
+Initializing deployment
+Cloning Repo github.com/shakaahmadd-maker/workspace-school-.git to /etc/dokploy/applications/workspaceschool-workspaceschool-wnaqma/code: ✅
+Cloning into '/etc/dokploy/applications/workspaceschool-workspaceschool-wnaqma/code'...
+remote: Enumerating objects: 171, done.
+remote: Counting objects:   0% (1/171)        
+remote: Counting objects:   1% (2/171)        
+remote: Counting objects:   2% (4/171)        
+remote: Counting objects:   3% (6/171)        
+remote: Counting objects:   4% (7/171)        
+remote: Counting objects:   5% (9/171)        
+remote: Counting objects:   6% (11/171)        
+remote: Counting objects:   7% (12/171)        
+remote: Counting objects:   8% (14/171)        
+remote: Counting objects:   9% (16/171)        
+remote: Counting objects:  10% (18/171)        
+remote: Counting objects:  11% (19/171)        
+remote: Counting objects:  12% (21/171)        
+remote: Counting objects:  13% (23/171)        
+remote: Counting objects:  14% (24/171)        
+remote: Counting objects:  15% (26/171)        
+remote: Counting objects:  16% (28/171)        
+remote: Counting objects:  17% (30/171)        
+remote: Counting objects:  18% (31/171)        
+remote: Counting objects:  19% (33/171)        
+remote: Counting objects:  20% (35/171)        
+remote: Counting objects:  21% (36/171)        
+remote: Counting objects:  22% (38/171)        
+remote: Counting objects:  23% (40/171)        
+remote: Counting objects:  24% (42/171)        
+remote: Counting objects:  25% (43/171)        
+remote: Counting objects:  26% (45/171)        
+remote: Counting objects:  27% (47/171)        
+remote: Counting objects:  28% (48/171)        
+remote: Counting objects:  29% (50/171)        
+remote: Counting objects:  30% (52/171)        
+remote: Counting objects:  31% (54/171)        
+remote: Counting objects:  32% (55/171)        
+remote: Counting objects:  33% (57/171)        
+remote: Counting objects:  34% (59/171)        
+remote: Counting objects:  35% (60/171)        
+remote: Counting objects:  36% (62/171)        
+remote: Counting objects:  37% (64/171)        
+remote: Counting objects:  38% (65/171)        
+remote: Counting objects:  39% (67/171)        
+remote: Counting objects:  40% (69/171)        
+remote: Counting objects:  41% (71/171)        
+remote: Counting objects:  42% (72/171)        
+remote: Counting objects:  43% (74/171)        
+remote: Counting objects:  44% (76/171)        
+remote: Counting objects:  45% (77/171)        
+remote: Counting objects:  46% (79/171)        
+remote: Counting objects:  47% (81/171)        
+remote: Counting objects:  48% (83/171)        
+remote: Counting objects:  49% (84/171)        
+remote: Counting objects:  50% (86/171)        
+remote: Counting objects:  51% (88/171)        
+remote: Counting objects:  52% (89/171)        
+remote: Counting objects:  53% (91/171)        
+remote: Counting objects:  54% (93/171)        
+remote: Counting objects:  55% (95/171)        
+remote: Counting objects:  56% (96/171)        
+remote: Counting objects:  57% (98/171)        
+remote: Counting objects:  58% (100/171)        
+remote: Counting objects:  59% (101/171)        
+remote: Counting objects:  60% (103/171)        
+remote: Counting objects:  61% (105/171)        
+remote: Counting objects:  62% (107/171)        
+remote: Counting objects:  63% (108/171)        
+remote: Counting objects:  64% (110/171)        
+remote: Counting objects:  65% (112/171)        
+remote: Counting objects:  66% (113/171)        
+remote: Counting objects:  67% (115/171)        
+remote: Counting objects:  68% (117/171)        
+remote: Counting objects:  69% (118/171)        
+remote: Counting objects:  70% (120/171)        
+remote: Counting objects:  71% (122/171)        
+remote: Counting objects:  72% (124/171)        
+remote: Counting objects:  73% (125/171)        
+remote: Counting objects:  74% (127/171)        
+remote: Counting objects:  75% (129/171)        
+remote: Counting objects:  76% (130/171)        
+remote: Counting objects:  77% (132/171)        
+remote: Counting objects:  78% (134/171)        
+remote: Counting objects:  79% (136/171)        
+remote: Counting objects:  80% (137/171)        
+remote: Counting objects:  81% (139/171)        
+remote: Counting objects:  82% (141/171)        
+remote: Counting objects:  83% (142/171)        
+remote: Counting objects:  84% (144/171)        
+remote: Counting objects:  85% (146/171)        
+remote: Counting objects:  86% (148/171)        
+remote: Counting objects:  87% (149/171)        
+remote: Counting objects:  88% (151/171)        
+remote: Counting objects:  89% (153/171)        
+remote: Counting objects:  90% (154/171)        
+remote: Counting objects:  91% (156/171)        
+remote: Counting objects:  92% (158/171)        
+remote: Counting objects:  93% (160/171)        
+remote: Counting objects:  94% (161/171)        
+remote: Counting objects:  95% (163/171)        
+remote: Counting objects:  96% (165/171)        
+remote: Counting objects:  97% (166/171)        
+remote: Counting objects:  98% (168/171)        
+remote: Counting objects:  99% (170/171)        
+remote: Counting objects: 100% (171/171)        
+remote: Counting objects: 100% (171/171), done.
+remote: Compressing objects:   0% (1/166)        
+remote: Compressing objects:   1% (2/166)        
+remote: Compressing objects:   2% (4/166)        
+remote: Compressing objects:   3% (5/166)        
+remote: Compressing objects:   4% (7/166)        
+remote: Compressing objects:   5% (9/166)        
+remote: Compressing objects:   6% (10/166)        
+remote: Compressing objects:   7% (12/166)        
+remote: Compressing objects:   8% (14/166)        
+remote: Compressing objects:   9% (15/166)        
+remote: Compressing objects:  10% (17/166)        
+remote: Compressing objects:  11% (19/166)        
+remote: Compressing objects:  12% (20/166)        
+remote: Compressing objects:  13% (22/166)        
+remote: Compressing objects:  14% (24/166)        
+remote: Compressing objects:  15% (25/166)        
+remote: Compressing objects:  16% (27/166)        
+remote: Compressing objects:  17% (29/166)        
+remote: Compressing objects:  18% (30/166)        
+remote: Compressing objects:  19% (32/166)        
+remote: Compressing objects:  20% (34/166)        
+remote: Compressing objects:  21% (35/166)        
+remote: Compressing objects:  22% (37/166)        
+remote: Compressing objects:  23% (39/166)        
+remote: Compressing objects:  24% (40/166)        
+remote: Compressing objects:  25% (42/166)        
+remote: Compressing objects:  26% (44/166)        
+remote: Compressing objects:  27% (45/166)        
+remote: Compressing objects:  28% (47/166)        
+remote: Compressing objects:  29% (49/166)        
+remote: Compressing objects:  30% (50/166)        
+remote: Compressing objects:  31% (52/166)        
+remote: Compressing objects:  32% (54/166)        
+remote: Compressing objects:  33% (55/166)        
+remote: Compressing objects:  34% (57/166)        
+remote: Compressing objects:  35% (59/166)        
+remote: Compressing objects:  36% (60/166)        
+remote: Compressing objects:  37% (62/166)        
+remote: Compressing objects:  38% (64/166)        
+remote: Compressing objects:  39% (65/166)        
+remote: Compressing objects:  40% (67/166)        
+remote: Compressing objects:  41% (69/166)        
+remote: Compressing objects:  42% (70/166)        
+remote: Compressing objects:  43% (72/166)        
+remote: Compressing objects:  44% (74/166)        
+remote: Compressing objects:  45% (75/166)        
+remote: Compressing objects:  46% (77/166)        
+remote: Compressing objects:  47% (79/166)        
+remote: Compressing objects:  48% (80/166)        
+remote: Compressing objects:  49% (82/166)        
+remote: Compressing objects:  50% (83/166)        
+remote: Compressing objects:  51% (85/166)        
+remote: Compressing objects:  52% (87/166)        
+remote: Compressing objects:  53% (88/166)        
+remote: Compressing objects:  54% (90/166)        
+remote: Compressing objects:  55% (92/166)        
+remote: Compressing objects:  56% (93/166)        
+remote: Compressing objects:  57% (95/166)        
+remote: Compressing objects:  58% (97/166)        
+remote: Compressing objects:  59% (98/166)        
+remote: Compressing objects:  60% (100/166)        
+remote: Compressing objects:  61% (102/166)        
+remote: Compressing objects:  62% (103/166)        
+remote: Compressing objects:  63% (105/166)        
+remote: Compressing objects:  64% (107/166)        
+remote: Compressing objects:  65% (108/166)        
+remote: Compressing objects:  66% (110/166)        
+remote: Compressing objects:  67% (112/166)        
+remote: Compressing objects:  68% (113/166)        
+remote: Compressing objects:  69% (115/166)        
+remote: Compressing objects:  70% (117/166)        
+remote: Compressing objects:  71% (118/166)        
+remote: Compressing objects:  72% (120/166)        
+remote: Compressing objects:  73% (122/166)        
+remote: Compressing objects:  74% (123/166)        
+remote: Compressing objects:  75% (125/166)        
+remote: Compressing objects:  76% (127/166)        
+remote: Compressing objects:  77% (128/166)        
+remote: Compressing objects:  78% (130/166)        
+remote: Compressing objects:  79% (132/166)        
+remote: Compressing objects:  80% (133/166)        
+remote: Compressing objects:  81% (135/166)        
+remote: Compressing objects:  82% (137/166)        
+remote: Compressing objects:  83% (138/166)        
+remote: Compressing objects:  84% (140/166)        
+remote: Compressing objects:  85% (142/166)        
+remote: Compressing objects:  86% (143/166)        
+remote: Compressing objects:  87% (145/166)        
+remote: Compressing objects:  88% (147/166)        
+remote: Compressing objects:  89% (148/166)        
+remote: Compressing objects:  90% (150/166)        
+remote: Compressing objects:  91% (152/166)        
+remote: Compressing objects:  92% (153/166)        
+remote: Compressing objects:  93% (155/166)        
+remote: Compressing objects:  94% (157/166)        
+remote: Compressing objects:  95% (158/166)        
+remote: Compressing objects:  96% (160/166)        
+remote: Compressing objects:  97% (162/166)        
+remote: Compressing objects:  98% (163/166)        
+remote: Compressing objects:  99% (165/166)        
+remote: Compressing objects: 100% (166/166)        
+remote: Compressing objects: 100% (166/166), done.
+Receiving objects:   0% (1/171)
+Receiving objects:   1% (2/171)
+Receiving objects:   2% (4/171)
+Receiving objects:   3% (6/171)
+Receiving objects:   4% (7/171)
+Receiving objects:   5% (9/171)
+Receiving objects:   6% (11/171)
+Receiving objects:   7% (12/171)
+Receiving objects:   8% (14/171)
+Receiving objects:   9% (16/171)
+Receiving objects:  10% (18/171)
+Receiving objects:  11% (19/171)
+Receiving objects:  12% (21/171)
+Receiving objects:  13% (23/171)
+Receiving objects:  14% (24/171)
+Receiving objects:  15% (26/171)
+Receiving objects:  16% (28/171)
+Receiving objects:  17% (30/171)
+Receiving objects:  18% (31/171)
+Receiving objects:  19% (33/171)
+Receiving objects:  20% (35/171)
+Receiving objects:  21% (36/171)
+Receiving objects:  22% (38/171)
+Receiving objects:  23% (40/171)
+Receiving objects:  24% (42/171)
+Receiving objects:  25% (43/171)
+Receiving objects:  26% (45/171)
+Receiving objects:  27% (47/171)
+Receiving objects:  28% (48/171)
+Receiving objects:  29% (50/171)
+Receiving objects:  30% (52/171)
+Receiving objects:  31% (54/171)
+Receiving objects:  32% (55/171)
+Receiving objects:  33% (57/171)
+Receiving objects:  34% (59/171)
+Receiving objects:  35% (60/171)
+Receiving objects:  36% (62/171)
+Receiving objects:  37% (64/171)
+Receiving objects:  38% (65/171)
+Receiving objects:  39% (67/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  40% (69/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  41% (71/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  42% (72/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  43% (74/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  44% (76/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  45% (77/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  46% (79/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  47% (81/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  48% (83/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  49% (84/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  50% (86/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  51% (88/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  52% (89/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  53% (91/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  54% (93/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  55% (95/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  56% (96/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  57% (98/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  58% (100/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  59% (101/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  60% (103/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  61% (105/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  62% (107/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  63% (108/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  64% (110/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  65% (112/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  66% (113/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  67% (115/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  68% (117/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  69% (118/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  70% (120/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  71% (122/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  72% (124/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  73% (125/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  74% (127/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  75% (129/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  76% (130/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  77% (132/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  78% (134/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  79% (136/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  80% (137/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  81% (139/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  82% (141/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  83% (142/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  84% (144/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  85% (146/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  86% (148/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  87% (149/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  88% (151/171), 14.12 MiB | 28.23 MiB/s
+Receiving objects:  89% (153/171), 27.64 MiB | 27.64 MiB/s
+Receiving objects:  90% (154/171), 27.64 MiB | 27.64 MiB/s
+Receiving objects:  91% (156/171), 27.64 MiB | 27.64 MiB/s
+Receiving objects:  92% (158/171), 27.64 MiB | 27.64 MiB/s
+Receiving objects:  93% (160/171), 27.64 MiB | 27.64 MiB/s
+Receiving objects:  94% (161/171), 27.64 MiB | 27.64 MiB/s
+remote: Total 171 (delta 19), reused 0 (delta 0), pack-reused 0 (from 0)
+Receiving objects:  95% (163/171), 27.64 MiB | 27.64 MiB/s
+Receiving objects:  96% (165/171), 27.64 MiB | 27.64 MiB/s
+Receiving objects:  97% (166/171), 27.64 MiB | 27.64 MiB/s
+Receiving objects:  98% (168/171), 27.64 MiB | 27.64 MiB/s
+Receiving objects:  99% (170/171), 27.64 MiB | 27.64 MiB/s
+Receiving objects: 100% (171/171), 27.64 MiB | 27.64 MiB/s
+Receiving objects: 100% (171/171), 27.70 MiB | 26.49 MiB/s, done.
+Resolving deltas:   0% (0/19)
+Resolving deltas:   5% (1/19)
+Resolving deltas:  10% (2/19)
+Resolving deltas:  15% (3/19)
+Resolving deltas:  21% (4/19)
+Resolving deltas:  26% (5/19)
+Resolving deltas:  31% (6/19)
+Resolving deltas:  36% (7/19)
+Resolving deltas:  42% (8/19)
+Resolving deltas:  47% (9/19)
+Resolving deltas:  52% (10/19)
+Resolving deltas:  57% (11/19)
+Resolving deltas:  63% (12/19)
+Resolving deltas:  68% (13/19)
+Resolving deltas:  73% (14/19)
+Resolving deltas:  78% (15/19)
+Resolving deltas:  84% (16/19)
+Resolving deltas:  89% (17/19)
+Resolving deltas:  94% (18/19)
+Resolving deltas: 100% (19/19)
+Resolving deltas: 100% (19/19), done.
+Starting nixpacks build...
+╔═════════════════════ Nixpacks v1.39.0 ═════════════════════╗
+�� setup      │ nodejs_22, openssl                            ║
+║────────────────────────────────────────────────────────────║
+║ caddy      │ pkgs: caddy                                   ║
+║            │ cmds: caddy fmt --overwrite /assets/Caddyfile ║
+║────────────────────────────────────────────────────────────║
+║ install    │ npm install --include=dev                     ║
+║────────────────────────────────────────────────────────────║
+║ build      │ npm run build                                 ║
+║────────────────────────────────────────────────────────────║
+║ start      │ NODE_ENV=production npm start                 ║
+╚════════════════════════════════════════════════════════════╝
+#0 building with "default" instance using docker driver
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.43kB done
+#1 DONE 0.0s
+#2 [internal] load metadata for ghcr.io/railwayapp/nixpacks:ubuntu-1745885067
+#2 DONE 0.3s
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+#4 [stage-0  1/15] FROM ghcr.io/railwayapp/nixpacks:ubuntu-1745885067@sha256:d45c89d80e13d7ad0fd555b5130f22a866d9dd10e861f589932303ef2314c7de
+#4 resolve ghcr.io/railwayapp/nixpacks:ubuntu-1745885067@sha256:d45c89d80e13d7ad0fd555b5130f22a866d9dd10e861f589932303ef2314c7de 0.0s done
+#4 DONE 0.0s
+#5 [internal] load build context
+#5 transferring context: 59.88MB 0.4s done
+#5 DONE 0.5s
+#6 [stage-0  2/15] WORKDIR /app/
+#6 CACHED
+#7 [stage-0  3/15] COPY .nixpacks/nixpkgs-ba913eda2df8eb72147259189d55932012df6301.nix .nixpacks/nixpkgs-ba913eda2df8eb72147259189d55932012df6301.nix
+#7 CACHED
+#8 [stage-0  4/15] RUN nix-env -if .nixpacks/nixpkgs-ba913eda2df8eb72147259189d55932012df6301.nix && nix-collect-garbage -d
+#8 CACHED
+#9 [stage-0  5/15] COPY .nixpacks/nixpkgs-f69ae4816bc1b501460ad2c0c63ed0cc4a9b876e.nix .nixpacks/nixpkgs-f69ae4816bc1b501460ad2c0c63ed0cc4a9b876e.nix
+#9 DONE 0.2s
+#10 [stage-0  6/15] RUN nix-env -if .nixpacks/nixpkgs-f69ae4816bc1b501460ad2c0c63ed0cc4a9b876e.nix && nix-collect-garbage -d
+#10 1.014 unpacking 'https://github.com/NixOS/nixpkgs/archive/f69ae4816bc1b501460ad2c0c63ed0cc4a9b876e.tar.gz' into the Git cache...
+#10 56.40 unpacking 'https://github.com/railwayapp/nix-npm-overlay/archive/main.tar.gz' into the Git cache...
+#10 57.17 installing 'f69ae4816bc1b501460ad2c0c63ed0cc4a9b876e-env'
+#10 58.12 these 3 derivations will be built:
+#10 58.12   /nix/store/96as1mx40r95mqnvxswnmkag61cy9zq1-libraries.drv
+#10 58.12   /nix/store/93qcmylbr4dk5igqpb34jzfcprni59lq-f69ae4816bc1b501460ad2c0c63ed0cc4a9b876e-env.drv
+#10 58.12   /nix/store/b6msrkzplf55h2i950v06fcm82zcinbd-f69ae4816bc1b501460ad2c0c63ed0cc4a9b876e-env.drv
+#10 58.12 these 51 paths will be fetched (58.81 MiB download, 287.76 MiB unpacked):
+#10 58.12   /nix/store/zlhxfnpm04w3gyv4v4dvd9x4aj4nghfw-acl-2.3.2
+#10 58.12   /nix/store/gki9d8dw4r9ri6zx44vsj90dnn9zji48-attr-2.5.2
+#10 58.12   /nix/store/9nw8b61s8lfdn8fkabxhbz0s775gjhbr-bash-5.2p37
+#10 58.12   /nix/store/m3hnxdlz6v6650ggqz29nsqbvzvdvnsy-bash-interactive-5.2p37
+#10 58.12   /nix/store/yz9c4nln4hc8v860r6vrwy3w250ig8wc-builder.pl
+#10 58.12   /nix/store/xy82mag0b0r7fxhb2j9k33igvam8vpln-bzip2-1.0.8
+#10 58.12   /nix/store/ssy7nai103s1q459qir4nsb8xj7abppn-bzip2-1.0.8-bin
+#10 58.12   /nix/store/h5rn37dd6vfvr9xb0jq85sq8hf6xchry-coreutils-9.6
+#10 58.12   /nix/store/9q848nyysljzqgi1wd8hzj8yr7psh9xm-diffutils-3.10
+#10 58.12   /nix/store/mijhzb5dlvjb8krj9lq90cia9zsl6p2x-ed-1.21
+#10 58.12   /nix/store/zggxy4h431z5r0qi75gwllbyywk2y8xv-file-5.46
+#10 58.12   /nix/store/7l0lfmx3pp9xs9i5q285vdjqy9hc0giv-findutils-4.10.0
+#10 58.12   /nix/store/qi25cvn9j1xyvl9p7lp8nw9wqk5k648r-gawk-5.3.1
+#10 58.12   /nix/store/7n3q3rgy5382di7ccrh3r6gk2xp51dh7-gcc-14.2.1.20250322-lib
+#10 58.12   /nix/store/fzng86iv5f6gws4cdv97s7va7kxnd43q-gcc-14.2.1.20250322-libgcc
+#10 58.12   /nix/store/vbrdc5wgzn0w1zdp10xd2favkjn5fk7y-glibc-2.40-66
+#10 58.12   /nix/store/aqyb52i14zfswbawqlr8212pmagsrnzs-gmp-with-cxx-6.3.0
+#10 58.12   /nix/store/wzw74hvr3c17j0pg09c499c934n3b5n9-gnu-config-2024-01-01
+#10 58.12   /nix/store/8i12gp78n1m9z794miwbsclgyyp5nm5s-gnugrep-3.11
+#10 58.12   /nix/store/70d32kg7b61450yjdgkbfi6jdn3am65v-gnumake-4.4.1
+#10 58.12   /nix/store/bz6z6c26ajk870qxipxkkp8a6cympj3l-gnused-4.9
+#10 58.12   /nix/store/x0yrczlkrid080mrgw4xrcq5r903djnf-gnutar-1.35
+#10 58.12   /nix/store/0d3d2c8rk0qn1q9frxfsgzw6yp4cddph-gzip-1.13
+#10 58.12   /nix/store/6pr4vfwd4s376sfa784d2ad0b82gdd2d-icu4c-76.1
+#10 58.12   /nix/store/q311vafrhzy8wghmwqyyl2aarp9jb8yk-icu4c-76.1-dev
+#10 58.12   /nix/store/k9bxzr1l92r5y6mihrkbpbr3fmc8qszx-libidn2-2.3.8
+#10 58.12   /nix/store/mbx9ii53lzjlrsnlrfmzpwm33ynljwdn-libunistring-1.3
+#10 58.12   /nix/store/vfw8hhr46ih7gj2gfzh3m977cz0zbchs-libuv-1.50.0
+#10 58.12   /nix/store/7sgyvwfbb5ffy8gf2qds3bqccif73cby-libuv-1.50.0-dev
+#10 58.12   /nix/store/2lp9bfjs73idka3p2s6v0zdwmfasmm8m-libxcrypt-4.4.38
+#10 58.12   /nix/store/mpm9k64xr5vyc2kq3jyrinjwxsgq9g6z-ncurses-6.5
+#10 58.12   /nix/store/5z0wi8qwah6y9cv3na0fgjzbk9ihh1pz-nodejs-22.14.0
+#10 58.12   /nix/store/yss7dszbr0pz3zqym0kf167rh71l870m-openssl-3.4.1
+#10 58.12   /nix/store/1jp5h5gfnvjc1gkks7lwb3lxfyklm4rk-openssl-3.4.1-bin
+#10 58.12   /nix/store/nc9ff8vycyr77dwdk3vh2972f73dnqlq-openssl-3.4.1-dev
+#10 58.12   /nix/store/d8ffkjpxd6hn4dcd621h0f67z9lydm5n-openssl-3.4.1-man
+#10 58.12   /nix/store/mk5kbj9vrzkwbxshy5v3r206fidky0f5-patch-2.7.6
+#10 58.12   /nix/store/s2bpzn6i8v4873a7jp9m8jwwj99ylq0h-patchelf-0.15.0
+#10 58.12   /nix/store/nalqwq0dpzqnp4nfv25370cb17q3wx4j-pcre2-10.44
+#10 58.12   /nix/store/nkn5ylz22hb1069w8q7n76dacm6jkw4k-perl-5.40.0
+#10 58.12   /nix/store/wbrp2s6xyxijlm281959l2n43mskd8sn-readline-8.2p13
+#10 58.12   /nix/store/g0s2kna0bilvr391z2kbdzjbgigdcq40-sqlite-3.48.0
+#10 58.12   /nix/store/wqx676ba0v92d410hzv7xy8ikcvp18by-sqlite-3.48.0-bin
+#10 58.12   /nix/store/pfqp1b2s30vjycrff03c7f6nr4pl967j-sqlite-3.48.0-dev
+#10 58.12   /nix/store/npp9k9062ny7w0k1i03ij6xvqb7vhvjh-stdenv-linux
+#10 58.12   /nix/store/pkf68vwilcyja8wq4y7ygv3qn4dfgcri-update-autotools-gnu-config-scripts-hook
+#10 58.12   /nix/store/rf8hcy6bldxdqc0g6q1dcka1vh47x69s-xgcc-14.2.1.20250322-libgcc
+#10 58.12   /nix/store/f1y260hq4xprz783bqwilirmnc8nlpvr-xz-5.8.1
+#10 58.12   /nix/store/b3jrsidhy02p43aprq4393d8lm9vz1k6-xz-5.8.1-bin
+#10 58.12   /nix/store/jk27jlxfsljcmz4jgxkxkmrc1hjgmq1p-zlib-1.3.1
+#10 58.12   /nix/store/p7mdvqshvv4lihh2lhchhjcjrij6mir0-zlib-1.3.1-dev
+#10 58.13 copying path '/nix/store/yz9c4nln4hc8v860r6vrwy3w250ig8wc-builder.pl' from 'https://cache.nixos.org'...
+#10 58.13 copying path '/nix/store/d8ffkjpxd6hn4dcd621h0f67z9lydm5n-openssl-3.4.1-man' from 'https://cache.nixos.org'...
+#10 58.13 copying path '/nix/store/fzng86iv5f6gws4cdv97s7va7kxnd43q-gcc-14.2.1.20250322-libgcc' from 'https://cache.nixos.org'...
+#10 58.13 copying path '/nix/store/wzw74hvr3c17j0pg09c499c934n3b5n9-gnu-config-2024-01-01' from 'https://cache.nixos.org'...
+#10 58.13 copying path '/nix/store/rf8hcy6bldxdqc0g6q1dcka1vh47x69s-xgcc-14.2.1.20250322-libgcc' from 'https://cache.nixos.org'...
+#10 58.14 copying path '/nix/store/mbx9ii53lzjlrsnlrfmzpwm33ynljwdn-libunistring-1.3' from 'https://cache.nixos.org'...
+#10 58.17 copying path '/nix/store/pkf68vwilcyja8wq4y7ygv3qn4dfgcri-update-autotools-gnu-config-scripts-hook' from 'https://cache.nixos.org'...
+#10 58.20 copying path '/nix/store/k9bxzr1l92r5y6mihrkbpbr3fmc8qszx-libidn2-2.3.8' from 'https://cache.nixos.org'...
+#10 58.28 copying path '/nix/store/vbrdc5wgzn0w1zdp10xd2favkjn5fk7y-glibc-2.40-66' from 'https://cache.nixos.org'...
+#10 60.70 copying path '/nix/store/9nw8b61s8lfdn8fkabxhbz0s775gjhbr-bash-5.2p37' from 'https://cache.nixos.org'...
+#10 60.70 copying path '/nix/store/gki9d8dw4r9ri6zx44vsj90dnn9zji48-attr-2.5.2' from 'https://cache.nixos.org'...
+#10 60.70 copying path '/nix/store/xy82mag0b0r7fxhb2j9k33igvam8vpln-bzip2-1.0.8' from 'https://cache.nixos.org'...
+#10 60.70 copying path '/nix/store/mijhzb5dlvjb8krj9lq90cia9zsl6p2x-ed-1.21' from 'https://cache.nixos.org'...
+#10 60.70 copying path '/nix/store/qi25cvn9j1xyvl9p7lp8nw9wqk5k648r-gawk-5.3.1' from 'https://cache.nixos.org'...
+#10 60.70 copying path '/nix/store/bz6z6c26ajk870qxipxkkp8a6cympj3l-gnused-4.9' from 'https://cache.nixos.org'...
+#10 60.70 copying path '/nix/store/vfw8hhr46ih7gj2gfzh3m977cz0zbchs-libuv-1.50.0' from 'https://cache.nixos.org'...
+#10 60.70 copying path '/nix/store/7n3q3rgy5382di7ccrh3r6gk2xp51dh7-gcc-14.2.1.20250322-lib' from 'https://cache.nixos.org'...
+#10 60.70 copying path '/nix/store/2lp9bfjs73idka3p2s6v0zdwmfasmm8m-libxcrypt-4.4.38' from 'https://cache.nixos.org'...
+#10 60.70 copying path '/nix/store/70d32kg7b61450yjdgkbfi6jdn3am65v-gnumake-4.4.1' from 'https://cache.nixos.org'...
+#10 60.70 copying path '/nix/store/mpm9k64xr5vyc2kq3jyrinjwxsgq9g6z-ncurses-6.5' from 'https://cache.nixos.org'...
+#10 60.70 copying path '/nix/store/yss7dszbr0pz3zqym0kf167rh71l870m-openssl-3.4.1' from 'https://cache.nixos.org'...
+#10 60.70 copying path '/nix/store/nalqwq0dpzqnp4nfv25370cb17q3wx4j-pcre2-10.44' from 'https://cache.nixos.org'...
+#10 60.70 copying path '/nix/store/f1y260hq4xprz783bqwilirmnc8nlpvr-xz-5.8.1' from 'https://cache.nixos.org'...
+#10 60.70 copying path '/nix/store/jk27jlxfsljcmz4jgxkxkmrc1hjgmq1p-zlib-1.3.1' from 'https://cache.nixos.org'...
+#10 60.73 copying path '/nix/store/zlhxfnpm04w3gyv4v4dvd9x4aj4nghfw-acl-2.3.2' from 'https://cache.nixos.org'...
+#10 60.73 copying path '/nix/store/ssy7nai103s1q459qir4nsb8xj7abppn-bzip2-1.0.8-bin' from 'https://cache.nixos.org'...
+#10 60.74 copying path '/nix/store/mk5kbj9vrzkwbxshy5v3r206fidky0f5-patch-2.7.6' from 'https://cache.nixos.org'...
+#10 60.80 copying path '/nix/store/7sgyvwfbb5ffy8gf2qds3bqccif73cby-libuv-1.50.0-dev' from 'https://cache.nixos.org'...
+#10 60.83 copying path '/nix/store/0d3d2c8rk0qn1q9frxfsgzw6yp4cddph-gzip-1.13' from 'https://cache.nixos.org'...
+#10 60.88 copying path '/nix/store/x0yrczlkrid080mrgw4xrcq5r903djnf-gnutar-1.35' from 'https://cache.nixos.org'...
+#10 60.90 copying path '/nix/store/zggxy4h431z5r0qi75gwllbyywk2y8xv-file-5.46' from 'https://cache.nixos.org'...
+#10 60.90 copying path '/nix/store/g0s2kna0bilvr391z2kbdzjbgigdcq40-sqlite-3.48.0' from 'https://cache.nixos.org'...
+#10 60.90 copying path '/nix/store/wqx676ba0v92d410hzv7xy8ikcvp18by-sqlite-3.48.0-bin' from 'https://cache.nixos.org'...
+#10 60.90 copying path '/nix/store/p7mdvqshvv4lihh2lhchhjcjrij6mir0-zlib-1.3.1-dev' from 'https://cache.nixos.org'...
+#10 60.97 copying path '/nix/store/b3jrsidhy02p43aprq4393d8lm9vz1k6-xz-5.8.1-bin' from 'https://cache.nixos.org'...
+#10 61.03 copying path '/nix/store/8i12gp78n1m9z794miwbsclgyyp5nm5s-gnugrep-3.11' from 'https://cache.nixos.org'...
+#10 61.44 copying path '/nix/store/pfqp1b2s30vjycrff03c7f6nr4pl967j-sqlite-3.48.0-dev' from 'https://cache.nixos.org'...
+#10 61.67 copying path '/nix/store/aqyb52i14zfswbawqlr8212pmagsrnzs-gmp-with-cxx-6.3.0' from 'https://cache.nixos.org'...
+#10 61.67 copying path '/nix/store/6pr4vfwd4s376sfa784d2ad0b82gdd2d-icu4c-76.1' from 'https://cache.nixos.org'...
+#10 61.67 copying path '/nix/store/s2bpzn6i8v4873a7jp9m8jwwj99ylq0h-patchelf-0.15.0' from 'https://cache.nixos.org'...
+#10 61.84 copying path '/nix/store/h5rn37dd6vfvr9xb0jq85sq8hf6xchry-coreutils-9.6' from 'https://cache.nixos.org'...
+#10 62.00 copying path '/nix/store/1jp5h5gfnvjc1gkks7lwb3lxfyklm4rk-openssl-3.4.1-bin' from 'https://cache.nixos.org'...
+#10 62.12 copying path '/nix/store/nkn5ylz22hb1069w8q7n76dacm6jkw4k-perl-5.40.0' from 'https://cache.nixos.org'...
+#10 62.12 copying path '/nix/store/9q848nyysljzqgi1wd8hzj8yr7psh9xm-diffutils-3.10' from 'https://cache.nixos.org'...
+#10 62.12 copying path '/nix/store/7l0lfmx3pp9xs9i5q285vdjqy9hc0giv-findutils-4.10.0' from 'https://cache.nixos.org'...
+#10 62.12 copying path '/nix/store/nc9ff8vycyr77dwdk3vh2972f73dnqlq-openssl-3.4.1-dev' from 'https://cache.nixos.org'...
+#10 62.38 copying path '/nix/store/npp9k9062ny7w0k1i03ij6xvqb7vhvjh-stdenv-linux' from 'https://cache.nixos.org'...
+#10 62.46 building '/nix/store/96as1mx40r95mqnvxswnmkag61cy9zq1-libraries.drv'...
+#10 62.99 building '/nix/store/93qcmylbr4dk5igqpb34jzfcprni59lq-f69ae4816bc1b501460ad2c0c63ed0cc4a9b876e-env.drv'...
+#10 63.42 copying path '/nix/store/wbrp2s6xyxijlm281959l2n43mskd8sn-readline-8.2p13' from 'https://cache.nixos.org'...
+#10 63.45 copying path '/nix/store/m3hnxdlz6v6650ggqz29nsqbvzvdvnsy-bash-interactive-5.2p37' from 'https://cache.nixos.org'...
+#10 63.67 copying path '/nix/store/q311vafrhzy8wghmwqyyl2aarp9jb8yk-icu4c-76.1-dev' from 'https://cache.nixos.org'...
+#10 63.80 copying path '/nix/store/5z0wi8qwah6y9cv3na0fgjzbk9ihh1pz-nodejs-22.14.0' from 'https://cache.nixos.org'...
+#10 65.90 building '/nix/store/b6msrkzplf55h2i950v06fcm82zcinbd-f69ae4816bc1b501460ad2c0c63ed0cc4a9b876e-env.drv'...
+#10 66.04 created 401 symlinks in user environment
+#10 66.22 building '/nix/store/m0is17hrcb2cc8zz81r2dcwr0ic0ynk0-user-environment.drv'...
+#10 66.49 removing old generations of profile /nix/var/nix/profiles/per-user/root/channels
+#10 66.49 removing old generations of profile /nix/var/nix/profiles/per-user/root/profile
+#10 66.49 removing profile version 2
+#10 66.49 removing old generations of profile /nix/var/nix/profiles/per-user/root/channels
+#10 66.49 removing old generations of profile /nix/var/nix/profiles/per-user/root/profile
+#10 66.49 finding garbage collector roots...
+#10 66.49 removing stale link from '/nix/var/nix/gcroots/auto/v73nmmh5d8van4ja5c8jn0gjlwhxbz3a' to '/nix/var/nix/profiles/per-user/root/profile-2-link'
+#10 66.50 deleting garbage...
+#10 66.55 deleting '/nix/store/npp9k9062ny7w0k1i03ij6xvqb7vhvjh-stdenv-linux'
+#10 66.55 deleting '/nix/store/b3jrsidhy02p43aprq4393d8lm9vz1k6-xz-5.8.1-bin'
+#10 66.55 deleting '/nix/store/f1y260hq4xprz783bqwilirmnc8nlpvr-xz-5.8.1'
+#10 66.56 deleting '/nix/store/qi25cvn9j1xyvl9p7lp8nw9wqk5k648r-gawk-5.3.1'
+#10 66.56 deleting '/nix/store/pkf68vwilcyja8wq4y7ygv3qn4dfgcri-update-autotools-gnu-config-scripts-hook'
+#10 66.56 deleting '/nix/store/wzw74hvr3c17j0pg09c499c934n3b5n9-gnu-config-2024-01-01'
+#10 66.56 deleting '/nix/store/s2bpzn6i8v4873a7jp9m8jwwj99ylq0h-patchelf-0.15.0'
+#10 66.56 deleting '/nix/store/0d3d2c8rk0qn1q9frxfsgzw6yp4cddph-gzip-1.13'
+#10 66.57 deleting '/nix/store/70d32kg7b61450yjdgkbfi6jdn3am65v-gnumake-4.4.1'
+#10 66.57 deleting '/nix/store/8i12gp78n1m9z794miwbsclgyyp5nm5s-gnugrep-3.11'
+#10 66.58 deleting '/nix/store/nkn5ylz22hb1069w8q7n76dacm6jkw4k-perl-5.40.0'
+#10 66.63 deleting '/nix/store/2lp9bfjs73idka3p2s6v0zdwmfasmm8m-libxcrypt-4.4.38'
+#10 66.63 deleting '/nix/store/4h70gqhnzfg22ig2z2s4qd5xxcbf3mg0-source'
+#10 69.77 deleting '/nix/store/9q848nyysljzqgi1wd8hzj8yr7psh9xm-diffutils-3.10'
+#10 69.77 deleting '/nix/store/bz6z6c26ajk870qxipxkkp8a6cympj3l-gnused-4.9'
+#10 69.78 deleting '/nix/store/ssy7nai103s1q459qir4nsb8xj7abppn-bzip2-1.0.8-bin'
+#10 69.78 deleting '/nix/store/p9wgp8bdxlk4sg80lc8rwdbdcqcxc3cz-source'
+#10 69.79 deleting '/nix/store/zggxy4h431z5r0qi75gwllbyywk2y8xv-file-5.46'
+#10 69.79 deleting '/nix/store/5h8yf2pcjh7xd24wls82bmca0aavaia5-libraries'
+#10 69.79 deleting '/nix/store/mk5kbj9vrzkwbxshy5v3r206fidky0f5-patch-2.7.6'
+#10 69.79 deleting '/nix/store/mijhzb5dlvjb8krj9lq90cia9zsl6p2x-ed-1.21'
+#10 69.79 deleting '/nix/store/yz9c4nln4hc8v860r6vrwy3w250ig8wc-builder.pl'
+#10 69.79 deleting '/nix/store/7l0lfmx3pp9xs9i5q285vdjqy9hc0giv-findutils-4.10.0'
+#10 69.80 deleting '/nix/store/xy82mag0b0r7fxhb2j9k33igvam8vpln-bzip2-1.0.8'
+#10 69.80 deleting '/nix/store/nalqwq0dpzqnp4nfv25370cb17q3wx4j-pcre2-10.44'
+#10 69.80 deleting '/nix/store/x0yrczlkrid080mrgw4xrcq5r903djnf-gnutar-1.35'
+#10 69.81 deleting '/nix/store/glgmsfcj4cf3s0wnah7j1x931qn04yk3-exec.drv'
+#10 69.81 deleting '/nix/store/5q154c0kqyja8hjj5iqvrflg2znnawb0-user-environment.drv'
+#10 69.81 deleting '/nix/store/3jjimb9v9hc78vyp8g6mj86xwz4qqwxm-user-environment'
+#10 69.82 deleting '/nix/store/9virg6mk4pgjf5j8k9p9ibby40x8qvfr-env-manifest.nix'
+#10 69.82 deleting unused links...
+#10 73.85 note: currently hard linking saves 0.11 MiB
+#10 73.88 30 store paths deleted, 240.09 MiB freed
+#10 DONE 74.2s
+#11 [stage-0  7/15] COPY .nixpacks/assets /assets/
+#11 DONE 0.3s
+#12 [stage-0  8/15] COPY . /app/.
+#12 DONE 0.4s
+#13 [stage-0  9/15] RUN  caddy fmt --overwrite /assets/Caddyfile
+#13 DONE 0.5s
+#14 [stage-0 10/15] COPY . /app/.
+#14 DONE 0.3s
+#15 [stage-0 11/15] RUN --mount=type=cache,id=sYkz7rwtl68-/root/bun,target=/root/.bun npm install --include=dev
+#15 0.405 npm warn config production Use `--omit=dev` instead.
+#15 20.46 npm error code ERESOLVE
+#15 20.46 npm error ERESOLVE could not resolve
+#15 20.46 npm error
+#15 20.46 npm error While resolving: vite@8.4.6
+#15 20.46 npm error Found: esbuild@0.25.12
+#15 20.46 npm error node_modules/esbuild
+#15 20.46 npm error   dev esbuild@"^0.25.0" from the root project
+#15 20.46 npm error
+#15 20.46 npm error Could not resolve dependency:
+#15 20.46 npm error peerOptional esbuild@"^0.27.0 || ^0.28.0" from vite@8.4.6
+#15 20.46 npm error node_modules/vite
+#15 20.46 npm error   vite@"^8.3.0" from the root project
+#15 20.46 npm error   peer vite@"^5.2.0 || ^6 || ^7 || ^8" from @tailwindcss/vite@4.3.5
+#15 20.46 npm error   node_modules/@tailwindcss/vite
+#15 20.46 npm error     @tailwindcss/vite@"^4.3.3" from the root project
+#15 20.46 npm error   1 more (@vitejs/plugin-react)
+#15 20.46 npm error
+#15 20.46 npm error Conflicting peer dependency: esbuild@0.28.2
+#15 20.46 npm error node_modules/esbuild
+#15 20.46 npm error   peerOptional esbuild@"^0.27.0 || ^0.28.0" from vite@8.4.6
+#15 20.46 npm error   node_modules/vite
+#15 20.46 npm error     vite@"^8.3.0" from the root project
+#15 20.46 npm error     peer vite@"^5.2.0 || ^6 || ^7 || ^8" from @tailwindcss/vite@4.3.5
+#15 20.46 npm error     node_modules/@tailwindcss/vite
+#15 20.46 npm error       @tailwindcss/vite@"^4.3.3" from the root project
+#15 20.46 npm error     1 more (@vitejs/plugin-react)
+#15 20.46 npm error
+#15 20.46 npm error Fix the upstream dependency conflict, or retry
+#15 20.46 npm error this command with --force or --legacy-peer-deps
+#15 20.46 npm error to accept an incorrect (and potentially broken) dependency resolution.
+#15 20.46 npm error
+#15 20.46 npm error
+#15 20.46 npm error For a full report see:
+#15 20.46 npm error /root/.npm/_logs/2026-12-24T16_41_16_339Z-eresolve-report.txt
+#15 20.46 npm error A complete log of this run can be found in: /root/.npm/_logs/2026-12-24T16_41_16_339Z-debug-0.log
+#15 ERROR: process "/bin/bash -ol pipefail -c npm install --include=dev" did not complete successfully: exit code: 1
+------
+> [stage-0 11/15] RUN --mount=type=cache,id=sYkz7rwtl68-/root/bun,target=/root/.bun npm install --include=dev:
+20.46 npm error     1 more (@vitejs/plugin-react)
+20.46 npm error
+20.46 npm error Fix the upstream dependency conflict, or retry
+20.46 npm error this command with --force or --legacy-peer-deps
+20.46 npm error to accept an incorrect (and potentially broken) dependency resolution.
+20.46 npm error
+20.46 npm error
+20.46 npm error For a full report see:
+20.46 npm error /root/.npm/_logs/2026-12-24T16_41_16_339Z-eresolve-report.txt
+20.46 npm error A complete log of this run can be found in: /root/.npm/_logs/2026-12-24T16_41_16_339Z-debug-0.log
+------
+[33m1 warning found (use docker --debug to expand):
+[0m - UndefinedVar: Usage of undefined variable '$NIXPACKS_PATH' (line 24)
+Dockerfile:26
+--------------------
+|     ENV NIXPACKS_PATH=/app/node_modules/.bin:$NIXPACKS_PATH
+|     COPY . /app/.
+| >>> RUN --mount=type=cache,id=sYkz7rwtl68-/root/bun,target=/root/.bun npm install --include=dev
+|
+|     # build phase
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/bash -ol pipefail -c npm install --include=dev" did not complete successfully: exit code: 1
+Error: Docker build failed
+❌ Nixpacks build failed
+Error occurred ❌, check the logs for details.

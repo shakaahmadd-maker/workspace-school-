@@ -20,7 +20,7 @@
       "role": "SUB_ADMIN",
       "isActive": true,
       "deletedAt": null,
-      "lastLoginAt": "2026-12-24T10:15:29.890Z",
+      "lastLoginAt": "2026-12-24T13:53:45.470Z",
       "permissions": [
         {
           "module": "ADMISSIONS",
@@ -556,308 +556,308 @@
   ],
   "galleryAlbums": [
     {
-      "id": "alb_sports_day",
-      "slug": "annual-sports-day-2026",
-      "title": "Annual Sports Day & Inter-House Relays",
-      "description": "Four houses competing across the 400m championship track, relay finals, field events, and the closing march-past before the timber pavilion.",
-      "category": "Sports & Athletics",
-      "coverImage": "/src/assets/images/event_sports_day_1798111477083.jpg",
+      "id": "alb_mountain_expeditions",
+      "slug": "mountain-nature-expeditions-2026",
+      "title": "Mountain & Nature Trail Expeditions",
+      "description": "Senior and Middle School outdoor leadership treks, ecological conservation walks, canyon trail pauses, and high-altitude valley overlooks.",
+      "category": "Outdoor & Eco Expeditions",
+      "coverImage": "/assets/aistudio/6007D555-8E34-4474-A78E-B2347803654C_8a46eeb7.webp",
       "eventDate": "2026-11-18",
       "items": [
         {
           "id": "evt_img_01",
-          "albumId": "alb_sports_day",
-          "title": "Senior Girls 4x100m Relay Baton Handover",
-          "caption": "Sovereign Blue and Crimson Oak anchors neck-and-neck on the final curve of the varsity track.",
-          "imageUrl": "/src/assets/images/event_sports_day_1798111477083.jpg",
+          "albumId": "alb_mountain_expeditions",
+          "title": "Eco-Trail & Conservation Hike",
+          "caption": "High School volunteers hiking the ridge path after morning trail restoration and native flora cataloging.",
+          "imageUrl": "/assets/aistudio/6007D555-8E34-4474-A78E-B2347803654C_8a46eeb7.webp",
           "takenAt": "2026-11-18"
         },
         {
           "id": "evt_img_02",
-          "albumId": "alb_sports_day",
-          "title": "Timber Sports Pavilion Morning Opening",
-          "caption": "House captains lining up along the main athletic meadow before the torch relay ceremony.",
-          "imageUrl": "/src/assets/images/sports_athletics_complex_1798102098255.jpg",
+          "albumId": "alb_mountain_expeditions",
+          "title": "High-Altitude Valley Overlook",
+          "caption": "Expedition scholars pausing on the terraced hillside to take in panoramic mountain geology and heritage sites.",
+          "imageUrl": "/assets/aistudio/images__24__3bba1a09.jfif",
           "takenAt": "2026-11-18"
         },
         {
           "id": "evt_img_03",
-          "albumId": "alb_sports_day",
-          "title": "Inter-House Sprint Heats — Middle School",
-          "caption": "Grade 7 and Grade 8 finalists sprinting toward the finish banner under crisp morning sun.",
-          "imageUrl": "/src/assets/images/event_sports_day_1798111477083.jpg",
+          "albumId": "alb_mountain_expeditions",
+          "title": "Summit Celebration with the Senior Cohort",
+          "caption": "Celebrating the final viewpoint climb together after a four-hour guided trek across the northern ridge.",
+          "imageUrl": "/assets/aistudio/images__23__ea88b418.jfif",
           "takenAt": "2026-11-18"
         },
         {
           "id": "evt_img_04",
-          "albumId": "alb_sports_day",
-          "title": "Championship Pavilion & Spectators Lawn",
-          "caption": "Parents, alumni, and house mentors cheering from the east veranda during the afternoon relays.",
-          "imageUrl": "/src/assets/images/sports_athletics_complex_1798102098255.jpg",
-          "takenAt": "2026-11-18"
+          "albumId": "alb_mountain_expeditions",
+          "title": "Camaraderie Along the Ridge Trail",
+          "caption": "Teammates trekking side by side through the woodland trailhead during the autumn outdoor leadership camp.",
+          "imageUrl": "/assets/aistudio/image0__2__76050077.webp",
+          "takenAt": "2026-11-17"
         },
         {
           "id": "evt_img_05",
-          "albumId": "alb_sports_day",
-          "title": "Closing Parade on the Main Quadrangle",
-          "caption": "House color-bearers marching across the heritage quadrangle following the athletics trophy presentation.",
-          "imageUrl": "/src/assets/images/campus_hero_architecture_1798102095148.jpg",
-          "takenAt": "2026-11-18"
+          "albumId": "alb_mountain_expeditions",
+          "title": "Canyon Rest Stop & Field Briefing",
+          "caption": "Middle School hikers taking a hydration break along the sandstone canyon trail before the afternoon descent.",
+          "imageUrl": "/assets/aistudio/images__21__f8d39002.jfif",
+          "takenAt": "2026-11-17"
         }
       ]
     },
     {
-      "id": "alb_science_expo",
-      "slug": "science-robotics-expo-2026",
-      "title": "Annual Science, Robotics & Innovation Expo",
-      "description": "Student-built autonomous rovers, laser optics benches, microscopy exhibits, and planetary research models showcased by Middle and High School scholars.",
+      "id": "alb_science_robotics",
+      "slug": "stem-robotics-workshops-2026",
+      "title": "STEM, Robotics & Innovation Workshops",
+      "description": "Hands-on robotics engineering, servo calibration, circuit testing with oscilloscopes, and faculty-guided outdoor science walks.",
       "category": "STEM & Academics",
-      "coverImage": "/src/assets/images/event_science_expo_1798111478720.jpg",
+      "coverImage": "/assets/aistudio/images__17__ba83fa7e.jfif",
       "eventDate": "2026-11-06",
       "items": [
         {
           "id": "evt_img_06",
-          "albumId": "alb_science_expo",
-          "title": "Autonomous Line-Follower Rover & Optics Bench",
-          "caption": "Grade 10 scholars demonstrating real-time ultrasonic navigation and concave lens focusing.",
-          "imageUrl": "/src/assets/images/event_science_expo_1798111478720.jpg",
+          "albumId": "alb_science_robotics",
+          "title": "Bipedal Humanoid Robotics Calibration",
+          "caption": "Scholars inspecting actuator wiring and programming balance routines on the robotics club bipedal prototype.",
+          "imageUrl": "/assets/aistudio/images__17__ba83fa7e.jfif",
           "takenAt": "2026-11-06"
         },
         {
           "id": "evt_img_07",
-          "albumId": "alb_science_expo",
-          "title": "West Wing Physics & Robotics Calibration",
-          "caption": "Senior engineering teams testing servo torque and breadboard telemetry prior to judging.",
-          "imageUrl": "/src/assets/images/science_innovation_lab_1798102096442.jpg",
+          "albumId": "alb_science_robotics",
+          "title": "Hands-On Robotic Arm & Circuit Assembly",
+          "caption": "Faculty mentor guiding junior innovators through articulated arm assembly and microcontroller testing.",
+          "imageUrl": "/assets/aistudio/images__18__29ee24bb.jfif",
           "takenAt": "2026-11-06"
         },
         {
           "id": "evt_img_08",
-          "albumId": "alb_science_expo",
-          "title": "Optical Microscopy & Cellular Specimen Booth",
-          "caption": "Visiting families exploring compound optical microscopy prepared by O-Level Biology fellows.",
-          "imageUrl": "/src/assets/images/quiz_optics_microscope_1798108877268.jpg",
-          "takenAt": "2026-11-06"
+          "albumId": "alb_science_robotics",
+          "title": "Junior Oscilloscope & Electronics Lab",
+          "caption": "Elementary STEM cohort observing live sine-wave signals and modular circuit boards in the electronics studio.",
+          "imageUrl": "/assets/aistudio/children-learning-robotics-elementary-school-260nw-2479625283_7b3824b9.webp",
+          "takenAt": "2026-11-05"
         },
         {
           "id": "evt_img_09",
-          "albumId": "alb_science_expo",
-          "title": "Astronomy & Planetary Orbits Showcase",
-          "caption": "Scale visualization of elliptical planetary mechanics presented by the Space Science Club.",
-          "imageUrl": "/src/assets/images/quiz_solar_system_1798108877261.jpg",
-          "takenAt": "2026-11-06"
+          "albumId": "alb_science_robotics",
+          "title": "Guided Geography & Field Research Walk",
+          "caption": "Humanities and earth-science faculty leading students through historic village architecture during autumn fieldwork.",
+          "imageUrl": "/assets/aistudio/images__19__615aa53c.jfif",
+          "takenAt": "2026-11-04"
         },
         {
           "id": "evt_img_10",
-          "albumId": "alb_science_expo",
-          "title": "Botanical Cell Structure Exhibition Plate",
-          "caption": "Interactive biology display illustrating chloroplast photosynthesis and vacuole turgor pressure.",
-          "imageUrl": "/src/assets/images/quiz_plant_cell_1798108875945.jpg",
+          "albumId": "alb_science_robotics",
+          "title": "Morning Arrival at the Innovation Wing",
+          "caption": "Students heading into the academic quadrangle ahead of the Friday STEM workshop showcase.",
+          "imageUrl": "/assets/aistudio/images__14__d8755940.jfif",
           "takenAt": "2026-11-06"
         }
       ]
     },
     {
-      "id": "alb_convocation",
-      "slug": "founders-day-convocation-2026",
-      "title": "Founders’ Day & Annual Convocation",
-      "description": "Honoring Cambridge High Achievers, Academic Roll of Honor scholars, and retiring faculty inside the oak-paneled Heritage Auditorium.",
-      "category": "Ceremonies & Honors",
-      "coverImage": "/src/assets/images/event_founders_convocation_1798111479017.jpg",
+      "id": "alb_farm_heritage_trips",
+      "slug": "farm-heritage-field-trips-2026",
+      "title": "Active Farm, Heritage & Cultural Field Trips",
+      "description": "Sustainable agriculture field studies, botanical garden walks, heritage sculpture courtyards, and interactive outdoor learning days.",
+      "category": "Field Trips & Ecology",
+      "coverImage": "/assets/aistudio/Field-Trip-Active-farms2_6930b812.jpeg",
       "eventDate": "2026-10-28",
       "items": [
         {
           "id": "evt_img_11",
-          "albumId": "alb_convocation",
-          "title": "Gold Medallion Investiture on Stage",
-          "caption": "Senior honors graduate receiving the Founders’ Medal of Academic Distinction in the main hall.",
-          "imageUrl": "/src/assets/images/event_founders_convocation_1798111479017.jpg",
+          "albumId": "alb_farm_heritage_trips",
+          "title": "Active Farm Ecology & Botany Study",
+          "caption": "Middle School scholars gathered beneath the shade canopy during their sustainable farming and soil-science excursion.",
+          "imageUrl": "/assets/aistudio/Field-Trip-Active-farms2_6930b812.jpeg",
           "takenAt": "2026-10-28"
         },
         {
           "id": "evt_img_12",
-          "albumId": "alb_convocation",
-          "title": "Principal’s Founders’ Day Address",
-          "caption": "Dr. Eleanor Vance welcoming alumni, trustees, and scholars ahead of the prize distribution.",
-          "imageUrl": "/src/assets/images/principal_editorial_portrait_1798102099302.jpg",
-          "takenAt": "2026-10-28"
+          "albumId": "alb_farm_heritage_trips",
+          "title": "Heritage Park & Sculpture Courtyard Tour",
+          "caption": "Primary students exploring classical cultural installations and outdoor museum exhibits with their homeroom teachers.",
+          "imageUrl": "/assets/aistudio/images__5__68a48836.jfif",
+          "takenAt": "2026-10-26"
         },
         {
           "id": "evt_img_13",
-          "albumId": "alb_convocation",
-          "title": "Academic Procession Across the Quadrangle",
-          "caption": "Faculty fellows and senior prefects gathering beneath the limestone colonnade before assembly.",
-          "imageUrl": "/src/assets/images/campus_hero_architecture_1798102095148.jpg",
-          "takenAt": "2026-10-28"
+          "albumId": "alb_farm_heritage_trips",
+          "title": "Junior Wing Lighthouse Botanical Excursion",
+          "caption": "Junior scholars wearing matching field-trip visors in front of the blooming garden border and heritage lighthouse.",
+          "imageUrl": "/assets/aistudio/images__2__6edb1aaf.jfif",
+          "takenAt": "2026-10-25"
         },
         {
           "id": "evt_img_14",
-          "albumId": "alb_convocation",
-          "title": "Scholars Reception in the Upper Library",
-          "caption": "Distinction awardees and parents touring the archival collections after convocation.",
-          "imageUrl": "/src/assets/images/library_reading_hall_1798102097597.jpg",
-          "takenAt": "2026-10-28"
+          "albumId": "alb_farm_heritage_trips",
+          "title": "Primary Scholars in the Botanical Park",
+          "caption": "Smiling Grade 4 and Grade 5 students touring the shaded tree grove with field badges and notebooks.",
+          "imageUrl": "/assets/aistudio/images__1__f7931b40.jfif",
+          "takenAt": "2026-10-24"
         },
         {
           "id": "evt_img_15",
-          "albumId": "alb_convocation",
-          "title": "Board of Governors & Honors Cohort",
-          "caption": "Applause from the oak gallery as O-Level and Matriculation top rank holders take the stage.",
-          "imageUrl": "/src/assets/images/event_founders_convocation_1798111479017.jpg",
+          "albumId": "alb_farm_heritage_trips",
+          "title": "Amphitheater Group Gathering at the Heritage Grounds",
+          "caption": "Entire Middle Wing cohort assembling on the open-air stone steps for the closing excursion photograph.",
+          "imageUrl": "/assets/aistudio/images__4__bf06ebdb.jfif",
           "takenAt": "2026-10-28"
         }
       ]
     },
     {
-      "id": "alb_arts_festival",
-      "slug": "arts-music-drama-festival-2026",
-      "title": "Annual Arts, Music & Drama Festival",
-      "description": "Three evenings celebrating our chamber strings ensemble, classic Shakespearean theatre, oil painting studio exhibitions, and ceramic sculpture.",
-      "category": "Performing & Visual Arts",
-      "coverImage": "/src/assets/images/event_arts_drama_1798111479533.jpg",
-      "eventDate": "2026-10-14",
+      "id": "alb_bus_excursions",
+      "slug": "school-coach-journeys-2026",
+      "title": "School Coach Journeys & Travel Memories",
+      "description": "Safe, faculty-chaperoned morning departures, attendance checks, and cheerful sing-along moments aboard our school excursion coaches.",
+      "category": "Student Excursions",
+      "coverImage": "/assets/aistudio/images__9__66f9b971.jfif",
+      "eventDate": "2026-10-16",
       "items": [
         {
           "id": "evt_img_16",
-          "albumId": "alb_arts_festival",
-          "title": "Chamber Strings & Autumn Stage Play",
-          "caption": "Student violinists and cellist performing live accompaniment during Act II of the annual drama.",
-          "imageUrl": "/src/assets/images/event_arts_drama_1798111479533.jpg",
-          "takenAt": "2026-10-14"
+          "albumId": "alb_bus_excursions",
+          "title": "Morning Departure at the Campus Coach Bay",
+          "caption": "House sections lining up cleanly in front of the chartered excursion coach ahead of the city museum trip.",
+          "imageUrl": "/assets/aistudio/images__9__66f9b971.jfif",
+          "takenAt": "2026-10-16"
         },
         {
           "id": "evt_img_17",
-          "albumId": "alb_arts_festival",
-          "title": "North Fine Arts & Ceramics Atelier Showcase",
-          "caption": "Kiln-fired stoneware vessels and charcoal portraiture curated by senior art scholars.",
-          "imageUrl": "/src/assets/images/arts_auditorium_studio_1798102099691.jpg",
-          "takenAt": "2026-10-15"
+          "albumId": "alb_bus_excursions",
+          "title": "All Smiles Aboard the Junior Excursion Bus",
+          "caption": "Primary students waving from their coach seats as the morning convoy rolls out from the main gate.",
+          "imageUrl": "/assets/aistudio/images__13__3d80f0d8.jfif",
+          "takenAt": "2026-10-16"
         },
         {
           "id": "evt_img_18",
-          "albumId": "alb_arts_festival",
-          "title": "Theatrical Dress Rehearsal Under Warm Lights",
-          "caption": "Senior Drama Society blocking the climactic monologue in the timber auditorium.",
-          "imageUrl": "/src/assets/images/event_arts_drama_1798111479533.jpg",
-          "takenAt": "2026-10-14"
+          "albumId": "alb_bus_excursions",
+          "title": "Faculty Roll Call Before Highway Departure",
+          "caption": "Chaperone teacher completing the safety headcount and itinerary briefing before setting off for the reserve.",
+          "imageUrl": "/assets/aistudio/images__12__05e5b4e9.jfif",
+          "takenAt": "2026-10-15"
         },
         {
           "id": "evt_img_19",
-          "albumId": "alb_arts_festival",
-          "title": "Watercolour & Architectural Sketch Gallery",
-          "caption": "Open studio afternoon showcasing student landscape studies and mixed-media installations.",
-          "imageUrl": "/src/assets/images/arts_auditorium_studio_1798102099691.jpg",
+          "albumId": "alb_bus_excursions",
+          "title": "Early Years Window-Seat Excursion Ride",
+          "caption": "Youngest learners enjoying their first supervised educational outing with backpacks ready.",
+          "imageUrl": "/assets/aistudio/images__11__67d0615c.jfif",
           "takenAt": "2026-10-15"
         },
         {
           "id": "evt_img_20",
-          "albumId": "alb_arts_festival",
-          "title": "World Architectural Heritage Mural Project",
-          "caption": "Collaborative humanities and visual arts exhibit inspired by classical world monuments.",
-          "imageUrl": "/src/assets/images/quiz_world_landmarks_1798108877813.jpg",
+          "albumId": "alb_bus_excursions",
+          "title": "Senior Scholars Travelling Together on Coach",
+          "caption": "Grade 10 classmates sharing highlights and photography notes on the return leg of the regional tour.",
+          "imageUrl": "/assets/aistudio/images__10__9b0a1ca1.jfif",
           "takenAt": "2026-10-16"
         }
       ]
     },
     {
-      "id": "alb_debate_mun",
-      "slug": "inter-school-debate-mun-2026",
-      "title": "Inter-School Debate & Model UN Conference",
-      "description": "Twelve regional schools convening in the Cornerstone Library Hall for parliamentary debate, crisis committees, and diplomatic policy drafting.",
-      "category": "Leadership & Oratory",
-      "coverImage": "/src/assets/images/event_debate_mun_1798111482350.jpg",
-      "eventDate": "2026-10-02",
+      "id": "alb_fun_park_day",
+      "slug": "annual-fun-day-adventure-park-2026",
+      "title": "Annual Fun Day & Adventure Park Outings",
+      "description": "Unforgettable post-exam recreation days featuring inflatable obstacle courses, amusement parks, sunny picnics, and lively coach rides.",
+      "category": "Campus Life & Recreation",
+      "coverImage": "/assets/aistudio/images__6__b75658ed.jfif",
+      "eventDate": "2026-10-04",
       "items": [
         {
           "id": "evt_img_21",
-          "albumId": "alb_debate_mun",
-          "title": "General Assembly Opening Keynote",
-          "caption": "Senior delegate delivering the opening motion on sustainable climate treaties from the oak lectern.",
-          "imageUrl": "/src/assets/images/event_debate_mun_1798111482350.jpg",
-          "takenAt": "2026-10-02"
+          "albumId": "alb_fun_park_day",
+          "title": "Junior Fun Day Inflatable Adventure Zone",
+          "caption": "Primary scholars enjoying the giant inflatable slide and obstacle zone during the campus Fun Fair.",
+          "imageUrl": "/assets/aistudio/images__6__b75658ed.jfif",
+          "takenAt": "2026-10-04"
         },
         {
           "id": "evt_img_22",
-          "albumId": "alb_debate_mun",
-          "title": "Research Briefing in the Archival Library",
-          "caption": "Delegates reviewing constitutional precedents and economic briefs between committee sessions.",
-          "imageUrl": "/src/assets/images/library_reading_hall_1798102097597.jpg",
-          "takenAt": "2026-10-02"
-        },
-        {
-          "id": "evt_img_23",
-          "albumId": "alb_debate_mun",
-          "title": "Security Council Resolution Debate",
-          "caption": "Representing 18 member nations during the moderated caucus on global water security.",
-          "imageUrl": "/src/assets/images/event_debate_mun_1798111482350.jpg",
+          "albumId": "alb_fun_park_day",
+          "title": "Foggy Mountain Adventure Park Entrance",
+          "caption": "Teachers and students arriving at Foggy Mountain Resort for a full day of rides and group games.",
+          "imageUrl": "/assets/aistudio/images__20__5b57cc82.jfif",
           "takenAt": "2026-10-03"
         },
         {
+          "id": "evt_img_23",
+          "albumId": "alb_fun_park_day",
+          "title": "Celebratory Music & Cheers on the Return Coach",
+          "caption": "Unmatched school-trip energy as classmates celebrate together under festive coach lights on the way home.",
+          "imageUrl": "/assets/aistudio/images__16__30287cd2.jfif",
+          "takenAt": "2026-10-04"
+        },
+        {
           "id": "evt_img_24",
-          "albumId": "alb_debate_mun",
-          "title": "Best Delegate & Parliamentary Shield Ceremony",
-          "caption": "Closing awards recognizing top speakers from Cornerstone School and visiting delegations.",
-          "imageUrl": "/src/assets/images/event_founders_convocation_1798111479017.jpg",
+          "albumId": "alb_fun_park_day",
+          "title": "Primary Wing Amusement Park Highlights",
+          "caption": "Snapshot collage from Grade 1 Coed sections boarding coaches, marching with class signs, and enjoying rides.",
+          "imageUrl": "/assets/aistudio/images__7__939a060e.jfif",
           "takenAt": "2026-10-03"
         },
         {
           "id": "evt_img_25",
-          "albumId": "alb_debate_mun",
-          "title": "Faculty Adjudicators Seminar",
-          "caption": "Principal and debate coaches reviewing adjudication rubrics with student chairs.",
-          "imageUrl": "/src/assets/images/principal_editorial_portrait_1798102099302.jpg",
-          "takenAt": "2026-10-03"
+          "albumId": "alb_fun_park_day",
+          "title": "Sunny Meadow Picnic & Playground Break",
+          "caption": "Friends relaxing together on the shaded park bench between outdoor relays and lunch.",
+          "imageUrl": "/assets/aistudio/images__25__9aa7021a.jfif",
+          "takenAt": "2026-10-04"
         }
       ]
     },
     {
-      "id": "alb_field_expeditions",
-      "slug": "campus-heritage-field-expeditions-2026",
-      "title": "Campus Heritage & Outdoor Field Expeditions",
-      "description": "Botanical field journaling, golden-hour telescope observations, hydrology studies, and architectural history walks across campus and regional reserves.",
-      "category": "Campus Life & Excursions",
-      "coverImage": "/src/assets/images/event_field_trip_1798111481736.jpg",
-      "eventDate": "2026-09-21",
+      "id": "alb_student_leadership",
+      "slug": "prefects-class-portraits-2026",
+      "title": "Prefects, Class Portraits & Annual Memories",
+      "description": "Student Prefect leadership moments, graduating class portraits, event welcome squads, and keepsake photographs from across the school year.",
+      "category": "Student Leadership & Community",
+      "coverImage": "/assets/aistudio/images__22__39691ded.jfif",
+      "eventDate": "2026-09-24",
       "items": [
         {
           "id": "evt_img_26",
-          "albumId": "alb_field_expeditions",
-          "title": "Golden-Hour Astronomy & Botanical Walk",
-          "caption": "Middle School science scholars setting up refractor telescopes in the heritage courtyard garden.",
-          "imageUrl": "/src/assets/images/event_field_trip_1798111481736.jpg",
-          "takenAt": "2026-09-21"
+          "albumId": "alb_student_leadership",
+          "title": "Senior Class Retreat Group Portrait",
+          "caption": "Graduating scholars gathered against the highland peaks during their annual leadership retreat.",
+          "imageUrl": "/assets/aistudio/images__22__39691ded.jfif",
+          "takenAt": "2026-09-24"
         },
         {
           "id": "evt_img_27",
-          "albumId": "alb_field_expeditions",
-          "title": "Limestone Quadrangle Heritage Orientation",
-          "caption": "New autumn cohort sketching the historic archways during Orientation Week.",
-          "imageUrl": "/src/assets/images/campus_hero_architecture_1798102095148.jpg",
-          "takenAt": "2026-09-14"
+          "albumId": "alb_student_leadership",
+          "title": "Student Prefects on Campus Duty",
+          "caption": "Senior Prefects in ceremonial sashes coordinating student arrivals along the main promenade.",
+          "imageUrl": "/assets/aistudio/images__8__cb1d6911.jfif",
+          "takenAt": "2026-09-22"
         },
         {
           "id": "evt_img_28",
-          "albumId": "alb_field_expeditions",
-          "title": "Watershed & Hydrological Field Mapping",
-          "caption": "Geography students tracing precipitation, watershed runoff, and groundwater recharge basins.",
-          "imageUrl": "/src/assets/images/quiz_water_cycle_1798108877339.jpg",
-          "takenAt": "2026-09-19"
+          "albumId": "alb_student_leadership",
+          "title": "Courtyard Aerial Class Photograph",
+          "caption": "Whole-section keepsake portrait captured from the upper brick balcony on Class Photo Day.",
+          "imageUrl": "/assets/aistudio/images__27__ed430dea.jfif",
+          "takenAt": "2026-09-20"
         },
         {
           "id": "evt_img_29",
-          "albumId": "alb_field_expeditions",
-          "title": "Outdoor Field Sketching & Observation Logs",
-          "caption": "Documenting native flora and architectural masonry details during the autumn excursion.",
-          "imageUrl": "/src/assets/images/event_field_trip_1798111481736.jpg",
-          "takenAt": "2026-09-21"
+          "albumId": "alb_student_leadership",
+          "title": "Graduating Batch Tour Farewell Portrait",
+          "caption": "A chapter never forgotten — senior friends posing before the excursion coaches at the close of their final tour.",
+          "imageUrl": "/assets/aistudio/images__26__536d08db.jfif",
+          "takenAt": "2026-09-24"
         },
         {
           "id": "evt_img_30",
-          "albumId": "alb_field_expeditions",
-          "title": "Evening Lab Follow-Up & Specimen Archiving",
-          "caption": "Scholars cataloging botanical samples collected during the weekend field expedition.",
-          "imageUrl": "/src/assets/images/science_innovation_lab_1798102096442.jpg",
-          "takenAt": "2026-09-22"
+          "albumId": "alb_student_leadership",
+          "title": "Student Volunteers Welcoming Event Guests",
+          "caption": "House volunteers greeting visiting students and families with their hand-lettered event banner.",
+          "imageUrl": "/assets/aistudio/images__15__40d03f76.jfif",
+          "takenAt": "2026-09-19"
         }
       ]
     }
@@ -1033,6 +1033,14 @@
     }
   ],
   "auditLogs": [
+    {
+      "id": "aud_18cd70ea7a96",
+      "actorName": "Marcus Holloway",
+      "action": "USER_SIGN_IN",
+      "entityType": "User",
+      "entityId": "usr_sub_admin",
+      "createdAt": "2026-12-24T13:53:45.470Z"
+    },
     {
       "id": "aud_5af4343ae42d",
       "actorName": "Dr. Eleanor Vance",

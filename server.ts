@@ -96,37 +96,42 @@ async function startServer() {
   // AUTHENTICATION & RBAC API
   // ============================================================================
   app.post('/api/auth/login', authLimiter, verifyCsrf, async (req, res) => {
-    const parsed = loginSchema.safeParse(req.body);
-    if (!parsed.success) {
-      res.status(400).json({ error: parsed.error.issues[0]?.message || 'Invalid credentials.' });
-      return;
+    try {
+      const parsed = loginSchema.safeParse(req.body);
+      if (!parsed.success) {
+        res.status(400).json({ error: parsed.error.issues[0]?.message || 'Invalid credentials.' });
+        return;
+      }
+
+      const user = schoolStore.findUserByEmail(parsed.data.email);
+      if (!user) {
+        res.status(401).json({ error: 'Invalid email or password.' });
+        return;
+      }
+
+      const passwordValid = await bcrypt.compare(parsed.data.password, user.passwordHash);
+      if (!passwordValid) {
+        res.status(401).json({ error: 'Invalid email or password.' });
+        return;
+      }
+
+      schoolStore.recordLogin(user.id);
+      const token = signSessionToken({
+        sub: user.id,
+        email: user.email,
+        role: user.role,
+        fullName: user.fullName,
+      });
+
+      setSessionCookie(req, res, token);
+      res.status(200).json({
+        user: schoolStore.toPublicUser(user),
+        sessionToken: token,
+      });
+    } catch (err) {
+      console.error('Login error:', err);
+      res.status(500).json({ error: err instanceof Error ? err.message : 'Internal server error during login.' });
     }
-
-    const user = schoolStore.findUserByEmail(parsed.data.email);
-    if (!user) {
-      res.status(401).json({ error: 'Invalid email or password.' });
-      return;
-    }
-
-    const passwordValid = await bcrypt.compare(parsed.data.password, user.passwordHash);
-    if (!passwordValid) {
-      res.status(401).json({ error: 'Invalid email or password.' });
-      return;
-    }
-
-    schoolStore.recordLogin(user.id);
-    const token = signSessionToken({
-      sub: user.id,
-      email: user.email,
-      role: user.role,
-      fullName: user.fullName,
-    });
-
-    setSessionCookie(req, res, token);
-    res.status(200).json({
-      user: schoolStore.toPublicUser(user),
-      sessionToken: token,
-    });
   });
 
   app.post('/api/auth/logout', verifyCsrf, (req, res) => {

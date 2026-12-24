@@ -72,13 +72,19 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         method: 'POST',
         body: JSON.stringify({ email, password }),
       });
-      const data = (await res.json()) as {
+      const text = await res.text();
+      let data: {
         user?: UserPublic;
         sessionToken?: string;
         error?: string;
-      };
+      } = {};
+      try {
+        data = text ? JSON.parse(text) : {};
+      } catch {
+        throw new Error(text || `Server error (${res.status}). Please try again.`);
+      }
       if (!res.ok || !data.user) {
-        throw new Error(data.error || 'Unable to sign in. Please verify your credentials.');
+        throw new Error(data.error || text || 'Unable to sign in. Please verify your credentials.');
       }
       if (data.sessionToken) {
         memoryTokenRef.current = data.sessionToken;

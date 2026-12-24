@@ -1,0 +1,6 @@
+{
+  "name": "Cornerstone School",
+  "description": "Cornerstone School — Integrated School Management System (LMS + ERP), Online Admissions, and Warm Academic Editorial Campus Portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

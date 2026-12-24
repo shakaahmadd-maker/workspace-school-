@@ -56,11 +56,9 @@ export function verifySessionToken(token: string): SessionPayload | null {
 }
 
 function isRequestSecure(req: Request): boolean {
-  return (
-    req.secure ||
-    req.headers['x-forwarded-proto'] === 'https' ||
-    process.env.NODE_ENV === 'production'
-  );
+  const forwardedProto = req.headers['x-forwarded-proto'];
+  const proto = Array.isArray(forwardedProto) ? forwardedProto[0] : forwardedProto;
+  return req.secure || proto?.split(',')[0]?.trim() === 'https';
 }
 
 export function setSessionCookie(req: Request, res: Response, token: string): void {
@@ -154,29 +152,24 @@ export function verifyCsrf(req: Request, res: Response, next: NextFunction): voi
   }
 
   const origin = req.headers.origin;
-  const host = (req.headers['x-forwarded-host'] as string | undefined) || req.headers.host;
+  const forwardedHost = req.headers['x-forwarded-host'];
+  const host = (Array.isArray(forwardedHost) ? forwardedHost[0] : forwardedHost) || req.headers.host;
 
   if (origin && host) {
     try {
       const originHost = new URL(origin).host;
-      if (
-        originHost === host ||
-        originHost.includes('myclass.website') ||
-        host.includes('myclass.website') ||
-        originHost.includes('run.app') ||
-        host.includes('run.app') ||
-        originHost.includes('localhost') ||
-        host.includes('localhost')
-      ) {
+      if (originHost === host.split(',')[0].trim()) {
         next();
         return;
       }
     } catch {
       // Invalid Origin header
     }
+    res.status(403).json({ error: 'Request blocked by CSRF origin policy.' });
+    return;
   }
 
-  next();
+  res.status(403).json({ error: 'Request blocked by CSRF policy.' });
 }
 
 /**

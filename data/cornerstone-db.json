@@ -1,0 +1,4609 @@
+{
+  "users": [
+    {
+      "id": "usr_super_admin",
+      "email": "admin@cornerstoneschool.edu",
+      "passwordHash": "$2b$10$xXF603Eccmtk93ReLCsGwuSoUsovfAR0227OJpl4SPrt1lB8Cpn9e",
+      "fullName": "Dr. Eleanor Vance",
+      "phone": "+1 (555) 210-4001",
+      "role": "SUPER_ADMIN",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": "2026-12-24T16:14:23.223Z"
+    },
+    {
+      "id": "usr_sub_admin",
+      "email": "registrar@cornerstoneschool.edu",
+      "passwordHash": "$2b$10$ibojASJIaPH9nS04QHU.EOOAcI9S8hKytbsjsh3SNOTWn6z/ckVau",
+      "fullName": "Marcus Holloway",
+      "phone": "+1 (555) 210-4002",
+      "role": "SUB_ADMIN",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": "2026-12-24T16:14:23.366Z",
+      "permissions": [
+        {
+          "module": "ADMISSIONS",
+          "canRead": true,
+          "canWrite": true,
+          "canDelete": false
+        },
+        {
+          "module": "ACADEMICS",
+          "canRead": true,
+          "canWrite": true,
+          "canDelete": false
+        },
+        {
+          "module": "ATTENDANCE",
+          "canRead": true,
+          "canWrite": true,
+          "canDelete": false
+        },
+        {
+          "module": "FEES",
+          "canRead": true,
+          "canWrite": true,
+          "canDelete": false
+        },
+        {
+          "module": "CMS",
+          "canRead": true,
+          "canWrite": true,
+          "canDelete": true
+        },
+        {
+          "module": "TIMETABLE",
+          "canRead": true,
+          "canWrite": true,
+          "canDelete": false
+        }
+      ]
+    },
+    {
+      "id": "usr_teacher_1",
+      "email": "dr.hannah.brooks@cornerstoneschool.edu",
+      "passwordHash": "$2b$10$OoMddM6pJH6hy7OJQgRU7OBMn.u0r0cXOWuJbaMY.hpQ1WMbYlX3G",
+      "fullName": "Dr. Hannah Brooks",
+      "phone": "+1 (555) 210-4110",
+      "role": "TEACHER",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": "2026-12-24T16:14:23.511Z"
+    },
+    {
+      "id": "usr_teacher_2",
+      "email": "mr.tariq.mahmood@cornerstoneschool.edu",
+      "passwordHash": "$2b$10$OoMddM6pJH6hy7OJQgRU7OBMn.u0r0cXOWuJbaMY.hpQ1WMbYlX3G",
+      "fullName": "Tariq Mahmood",
+      "phone": "+1 (555) 210-4111",
+      "role": "TEACHER",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": null
+    },
+    {
+      "id": "usr_student_1",
+      "email": "amina.farooq@student.cornerstoneschool.edu",
+      "passwordHash": "$2b$10$9Hhtf8wrG6ktLIaRWMl5V.JPp/Ia/ACsfzV.pbulKSjVajR9hBTLy",
+      "fullName": "Amina Farooq",
+      "role": "STUDENT",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": "2026-12-24T16:14:23.647Z",
+      "studentProfile": {
+        "rollNumber": "CS-26-1001",
+        "admissionNo": "ADM-2023-104",
+        "familyGroupId": "FAM-FAROOQ-2026",
+        "gradeName": "Grade 10 — O-Level",
+        "sectionName": "Cedar (A)",
+        "guardianName": "Salman Farooq",
+        "guardianPhone": "+1 (555) 390-1122",
+        "guardianEmail": "salman.farooq@example.com"
+      }
+    },
+    {
+      "id": "usr_student_2",
+      "email": "zain.farooq@student.cornerstoneschool.edu",
+      "passwordHash": "$2b$10$9Hhtf8wrG6ktLIaRWMl5V.JPp/Ia/ACsfzV.pbulKSjVajR9hBTLy",
+      "fullName": "Zain Farooq",
+      "role": "STUDENT",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": null,
+      "studentProfile": {
+        "rollNumber": "CS-26-0802",
+        "admissionNo": "ADM-2024-219",
+        "familyGroupId": "FAM-FAROOQ-2026",
+        "gradeName": "Grade 8 — Middle School",
+        "sectionName": "Oak (A)",
+        "guardianName": "Salman Farooq",
+        "guardianPhone": "+1 (555) 390-1122",
+        "guardianEmail": "salman.farooq@example.com"
+      }
+    },
+    {
+      "id": "usr_student_3",
+      "email": "clara.bennett@student.cornerstoneschool.edu",
+      "passwordHash": "$2b$10$9Hhtf8wrG6ktLIaRWMl5V.JPp/Ia/ACsfzV.pbulKSjVajR9hBTLy",
+      "fullName": "Clara Bennett",
+      "role": "STUDENT",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": null,
+      "studentProfile": {
+        "rollNumber": "CS-26-1003",
+        "admissionNo": "ADM-2022-087",
+        "familyGroupId": "FAM-BENNETT-2026",
+        "gradeName": "Grade 10 — O-Level",
+        "sectionName": "Cedar (A)",
+        "guardianName": "Rachel Bennett",
+        "guardianPhone": "+1 (555) 390-2244",
+        "guardianEmail": "rachel.bennett@example.com"
+      }
+    },
+    {
+      "id": "usr_student_4",
+      "email": "omar.siddiqui@student.cornerstoneschool.edu",
+      "passwordHash": "$2b$10$9Hhtf8wrG6ktLIaRWMl5V.JPp/Ia/ACsfzV.pbulKSjVajR9hBTLy",
+      "fullName": "Omar Siddiqui",
+      "role": "STUDENT",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": null,
+      "studentProfile": {
+        "rollNumber": "CS-26-1004",
+        "admissionNo": "ADM-2023-141",
+        "familyGroupId": "FAM-SIDDIQUI-2026",
+        "gradeName": "Grade 10 — O-Level",
+        "sectionName": "Cedar (A)",
+        "guardianName": "Kamran Siddiqui",
+        "guardianPhone": "+1 (555) 390-3355",
+        "guardianEmail": "kamran.siddiqui@example.com"
+      }
+    },
+    {
+      "id": "usr_student_5",
+      "email": "maya.lin@student.cornerstoneschool.edu",
+      "passwordHash": "$2b$10$9Hhtf8wrG6ktLIaRWMl5V.JPp/Ia/ACsfzV.pbulKSjVajR9hBTLy",
+      "fullName": "Maya Lin",
+      "role": "STUDENT",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": null,
+      "studentProfile": {
+        "rollNumber": "CS-26-0805",
+        "admissionNo": "ADM-2024-262",
+        "familyGroupId": "FAM-LIN-2026",
+        "gradeName": "Grade 8 — Middle School",
+        "sectionName": "Oak (A)",
+        "guardianName": "David Lin",
+        "guardianPhone": "+1 (555) 390-4466",
+        "guardianEmail": "david.lin@example.com"
+      }
+    },
+    {
+      "id": "usr_student_6",
+      "email": "bilal.qureshi@student.cornerstoneschool.edu",
+      "passwordHash": "$2b$10$9Hhtf8wrG6ktLIaRWMl5V.JPp/Ia/ACsfzV.pbulKSjVajR9hBTLy",
+      "fullName": "Bilal Qureshi",
+      "role": "STUDENT",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": null,
+      "studentProfile": {
+        "rollNumber": "CS-26-1006",
+        "admissionNo": "ADM-2023-118",
+        "gradeName": "Grade 10 — O-Level",
+        "sectionName": "Cedar (A)",
+        "guardianName": "Tariq Qureshi",
+        "guardianPhone": "+1 (555) 391-1006",
+        "guardianEmail": "tariq.qureshi@example.com"
+      }
+    },
+    {
+      "id": "usr_student_7",
+      "email": "sara.mirza@student.cornerstoneschool.edu",
+      "passwordHash": "$2b$10$9Hhtf8wrG6ktLIaRWMl5V.JPp/Ia/ACsfzV.pbulKSjVajR9hBTLy",
+      "fullName": "Sara Mirza",
+      "role": "STUDENT",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": null,
+      "studentProfile": {
+        "rollNumber": "CS-26-1007",
+        "admissionNo": "ADM-2023-124",
+        "gradeName": "Grade 10 — O-Level",
+        "sectionName": "Cedar (B)",
+        "guardianName": "Nadia Mirza",
+        "guardianPhone": "+1 (555) 391-1007",
+        "guardianEmail": "nadia.mirza@example.com"
+      }
+    },
+    {
+      "id": "usr_student_8",
+      "email": "hamza.malik@student.cornerstoneschool.edu",
+      "passwordHash": "$2b$10$9Hhtf8wrG6ktLIaRWMl5V.JPp/Ia/ACsfzV.pbulKSjVajR9hBTLy",
+      "fullName": "Hamza Malik",
+      "role": "STUDENT",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": null,
+      "studentProfile": {
+        "rollNumber": "CS-26-1008",
+        "admissionNo": "ADM-2023-129",
+        "gradeName": "Grade 10 — O-Level",
+        "sectionName": "Cedar (B)",
+        "guardianName": "Kamran Malik",
+        "guardianPhone": "+1 (555) 391-1008",
+        "guardianEmail": "kamran.malik@example.com"
+      }
+    },
+    {
+      "id": "usr_student_9",
+      "email": "hira.sultan@student.cornerstoneschool.edu",
+      "passwordHash": "$2b$10$9Hhtf8wrG6ktLIaRWMl5V.JPp/Ia/ACsfzV.pbulKSjVajR9hBTLy",
+      "fullName": "Hira Sultan",
+      "role": "STUDENT",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": null,
+      "studentProfile": {
+        "rollNumber": "CS-26-0901",
+        "admissionNo": "ADM-2024-091",
+        "gradeName": "Grade 9 — Matric",
+        "sectionName": "Birch (A)",
+        "guardianName": "Imran Sultan",
+        "guardianPhone": "+1 (555) 391-0901",
+        "guardianEmail": "imran.sultan@example.com"
+      }
+    },
+    {
+      "id": "usr_student_10",
+      "email": "daniel.patel@student.cornerstoneschool.edu",
+      "passwordHash": "$2b$10$9Hhtf8wrG6ktLIaRWMl5V.JPp/Ia/ACsfzV.pbulKSjVajR9hBTLy",
+      "fullName": "Daniel Patel",
+      "role": "STUDENT",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": null,
+      "studentProfile": {
+        "rollNumber": "CS-26-0902",
+        "admissionNo": "ADM-2024-095",
+        "gradeName": "Grade 9 — Matric",
+        "sectionName": "Birch (A)",
+        "guardianName": "Priya Patel",
+        "guardianPhone": "+1 (555) 391-0902",
+        "guardianEmail": "priya.patel@example.com"
+      }
+    },
+    {
+      "id": "usr_student_11",
+      "email": "fatima.noor@student.cornerstoneschool.edu",
+      "passwordHash": "$2b$10$9Hhtf8wrG6ktLIaRWMl5V.JPp/Ia/ACsfzV.pbulKSjVajR9hBTLy",
+      "fullName": "Fatima Noor",
+      "role": "STUDENT",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": null,
+      "studentProfile": {
+        "rollNumber": "CS-26-0903",
+        "admissionNo": "ADM-2024-103",
+        "gradeName": "Grade 9 — Matric",
+        "sectionName": "Birch (B)",
+        "guardianName": "Adeel Noor",
+        "guardianPhone": "+1 (555) 391-0903",
+        "guardianEmail": "adeel.noor@example.com"
+      }
+    },
+    {
+      "id": "usr_student_12",
+      "email": "lucas.wright@student.cornerstoneschool.edu",
+      "passwordHash": "$2b$10$9Hhtf8wrG6ktLIaRWMl5V.JPp/Ia/ACsfzV.pbulKSjVajR9hBTLy",
+      "fullName": "Lucas Wright",
+      "role": "STUDENT",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": null,
+      "studentProfile": {
+        "rollNumber": "CS-26-0806",
+        "admissionNo": "ADM-2024-224",
+        "gradeName": "Grade 8 — Middle School",
+        "sectionName": "Oak (B)",
+        "guardianName": "Hannah Wright",
+        "guardianPhone": "+1 (555) 391-0806",
+        "guardianEmail": "hannah.wright@example.com"
+      }
+    },
+    {
+      "id": "usr_student_13",
+      "email": "ayesha.khalid@student.cornerstoneschool.edu",
+      "passwordHash": "$2b$10$9Hhtf8wrG6ktLIaRWMl5V.JPp/Ia/ACsfzV.pbulKSjVajR9hBTLy",
+      "fullName": "Ayesha Khalid",
+      "role": "STUDENT",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": null,
+      "studentProfile": {
+        "rollNumber": "CS-26-0807",
+        "admissionNo": "ADM-2024-230",
+        "gradeName": "Grade 8 — Middle School",
+        "sectionName": "Oak (B)",
+        "guardianName": "Usman Khalid",
+        "guardianPhone": "+1 (555) 391-0807",
+        "guardianEmail": "usman.khalid@example.com"
+      }
+    },
+    {
+      "id": "usr_student_14",
+      "email": "saad.hassan@student.cornerstoneschool.edu",
+      "passwordHash": "$2b$10$9Hhtf8wrG6ktLIaRWMl5V.JPp/Ia/ACsfzV.pbulKSjVajR9hBTLy",
+      "fullName": "Saad Hassan",
+      "role": "STUDENT",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": null,
+      "studentProfile": {
+        "rollNumber": "CS-26-0701",
+        "admissionNo": "ADM-2025-041",
+        "gradeName": "Grade 7 — Middle School",
+        "sectionName": "Sycamore (A)",
+        "guardianName": "Sohail Hassan",
+        "guardianPhone": "+1 (555) 391-0701",
+        "guardianEmail": "sohail.hassan@example.com"
+      }
+    },
+    {
+      "id": "usr_student_15",
+      "email": "emily.chen@student.cornerstoneschool.edu",
+      "passwordHash": "$2b$10$9Hhtf8wrG6ktLIaRWMl5V.JPp/Ia/ACsfzV.pbulKSjVajR9hBTLy",
+      "fullName": "Emily Chen",
+      "role": "STUDENT",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": null,
+      "studentProfile": {
+        "rollNumber": "CS-26-0601",
+        "admissionNo": "ADM-2025-058",
+        "gradeName": "Grade 6 — Middle School",
+        "sectionName": "Elm (A)",
+        "guardianName": "David Chen",
+        "guardianPhone": "+1 (555) 391-0601",
+        "guardianEmail": "david.chen@example.com"
+      }
+    },
+    {
+      "id": "usr_student_16",
+      "email": "rayyan.ahmad@student.cornerstoneschool.edu",
+      "passwordHash": "$2b$10$9Hhtf8wrG6ktLIaRWMl5V.JPp/Ia/ACsfzV.pbulKSjVajR9hBTLy",
+      "fullName": "Rayyan Ahmad",
+      "role": "STUDENT",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": null,
+      "studentProfile": {
+        "rollNumber": "CS-26-0501",
+        "admissionNo": "ADM-2025-074",
+        "gradeName": "Grade 5 — Primary",
+        "sectionName": "Maple (A)",
+        "guardianName": "Faisal Ahmad",
+        "guardianPhone": "+1 (555) 391-0501",
+        "guardianEmail": "faisal.ahmad@example.com"
+      }
+    },
+    {
+      "id": "usr_student_17",
+      "email": "zoya.rehman@student.cornerstoneschool.edu",
+      "passwordHash": "$2b$10$9Hhtf8wrG6ktLIaRWMl5V.JPp/Ia/ACsfzV.pbulKSjVajR9hBTLy",
+      "fullName": "Zoya Rehman",
+      "role": "STUDENT",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": null,
+      "studentProfile": {
+        "rollNumber": "CS-26-0502",
+        "admissionNo": "ADM-2025-079",
+        "gradeName": "Grade 5 — Primary",
+        "sectionName": "Maple (B)",
+        "guardianName": "Mona Rehman",
+        "guardianPhone": "+1 (555) 391-0502",
+        "guardianEmail": "mona.rehman@example.com"
+      }
+    },
+    {
+      "id": "usr_student_18",
+      "email": "oliver.grant@student.cornerstoneschool.edu",
+      "passwordHash": "$2b$10$9Hhtf8wrG6ktLIaRWMl5V.JPp/Ia/ACsfzV.pbulKSjVajR9hBTLy",
+      "fullName": "Oliver Grant",
+      "role": "STUDENT",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": null,
+      "studentProfile": {
+        "rollNumber": "CS-26-0301",
+        "admissionNo": "ADM-2025-112",
+        "gradeName": "Grade 3 — Primary",
+        "sectionName": "Aspen (A)",
+        "guardianName": "Claire Grant",
+        "guardianPhone": "+1 (555) 391-0301",
+        "guardianEmail": "claire.grant@example.com"
+      }
+    },
+    {
+      "id": "usr_student_19",
+      "email": "ibrahim.shah@student.cornerstoneschool.edu",
+      "passwordHash": "$2b$10$9Hhtf8wrG6ktLIaRWMl5V.JPp/Ia/ACsfzV.pbulKSjVajR9hBTLy",
+      "fullName": "Ibrahim Shah",
+      "role": "STUDENT",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": null,
+      "studentProfile": {
+        "rollNumber": "CS-26-1101",
+        "admissionNo": "ADM-2022-031",
+        "gradeName": "Grade 11 — A-Level (AS)",
+        "sectionName": "Crown (AS-A)",
+        "guardianName": "Waqar Shah",
+        "guardianPhone": "+1 (555) 391-1101",
+        "guardianEmail": "waqar.shah@example.com"
+      }
+    },
+    {
+      "id": "usr_student_20",
+      "email": "sophia.alvarez@student.cornerstoneschool.edu",
+      "passwordHash": "$2b$10$9Hhtf8wrG6ktLIaRWMl5V.JPp/Ia/ACsfzV.pbulKSjVajR9hBTLy",
+      "fullName": "Sophia Alvarez",
+      "role": "STUDENT",
+      "isActive": true,
+      "deletedAt": null,
+      "lastLoginAt": null,
+      "studentProfile": {
+        "rollNumber": "CS-26-1201",
+        "admissionNo": "ADM-2021-014",
+        "gradeName": "Grade 12 — A-Level (A2)",
+        "sectionName": "Sovereign (A2-A)",
+        "guardianName": "Marco Alvarez",
+        "guardianPhone": "+1 (555) 391-1201",
+        "guardianEmail": "marco.alvarez@example.com"
+      }
+    }
+  ],
+  "sessions": [
+    {
+      "id": "sess_2026_2027",
+      "code": "2026-2027",
+      "name": "Academic Year 2026–2027",
+      "startDate": "2026-08-24",
+      "endDate": "2027-06-15",
+      "status": "ACTIVE",
+      "isActive": true
+    },
+    {
+      "id": "sess_2025_2026",
+      "code": "2025-2026",
+      "name": "Academic Year 2025–2026",
+      "startDate": "2025-08-25",
+      "endDate": "2026-06-12",
+      "status": "ARCHIVED",
+      "isActive": false
+    }
+  ],
+  "blogPosts": [
+    {
+      "id": "post_1",
+      "slug": "inquiry-led-science-new-west-wing-laboratories",
+      "title": "Inquiry-Led Science: Inside Our Renovated West Wing Laboratories",
+      "excerpt": "How dedicated optics, robotics, and wet-chemistry studios are transforming practical O-Level and Middle School scientific inquiry.",
+      "content": "This autumn, Cornerstone School formally opened the West Wing Science & Fabrication Studios—four sunlit oak-and-glass laboratories designed around collaborative experimental inquiry rather than passive lecture rows.\n\nEvery student from Grade 6 upward spends at least four weekly hours designing hypotheses, calibrating precision optical sensors, and defending hand-written lab notebooks in small faculty seminars. Instead of treating practical experiments as isolated exam rehearsals, our curriculum embeds experimental design into every unit.\n\nThe robotics bay connects directly to the physics workbench, allowing Grade 9 and Grade 10 O-Level cohorts to pair theoretical mechanics with embedded microcontrollers and structural load testing.\n\nEarly findings from our autumn diagnostic cycle already show a 28% rise in independent lab design scores and record student participation in the Regional Physics & Robotics Olympiad.",
+      "coverImage": "/src/assets/images/science_innovation_lab_1798102096442.jpg",
+      "category": "Academics",
+      "authorName": "Dr. Hannah Brooks",
+      "authorRole": "Chair of Physical Sciences",
+      "readMinutes": 5,
+      "seoTitle": "Inquiry-Led Science: Inside Our West Wing Laboratories | Cornerstone School",
+      "seoDescription": "Discover how Cornerstone School’s new West Wing laboratories integrate physics, robotics, and collaborative experimental inquiry.",
+      "isFeatured": true,
+      "publishedAt": "2026-11-12"
+    },
+    {
+      "id": "post_2",
+      "slug": "cultivating-deep-reading-in-an-age-of-speed",
+      "title": "Cultivating Deep Reading in an Age of Constant Notifications",
+      "excerpt": "Why our Upper Library preserves 45 minutes of daily unhurried reading and primary-text seminar discussion across every grade.",
+      "content": "Walk through the Cornerstone Reading Hall at ten o’clock on a Tuesday morning and you will hear only turning pages, quiet fountain-pen notes, and the soft cadence of seminar dialogue in the side alcove.\n\nOur faculty believes sustained attention is an ethical and intellectual habit that must be practiced deliberately. Rather than rejecting modern research tools, we separate structured digital inquiry periods from device-free primary-text reading.\n\nAcross Primary, Middle, and High School, students maintain a Commonplace Journal—recording passages, counterarguments, and historical annotations that anchor their written essays and oral defenses.\n\nParents frequently remark that these calm, unhurried studio routines carry naturally into independent evening study at home.",
+      "coverImage": "/src/assets/images/library_reading_hall_1798102097597.jpg",
+      "category": "Editorial",
+      "authorName": "Dr. Eleanor Vance",
+      "authorRole": "Principal & Head of School",
+      "readMinutes": 6,
+      "seoTitle": "Cultivating Deep Reading | Cornerstone School Journal",
+      "seoDescription": "Principal Dr. Eleanor Vance reflects on daily quiet reading seminars and building sustained intellectual focus.",
+      "isFeatured": false,
+      "publishedAt": "2026-10-28"
+    },
+    {
+      "id": "post_3",
+      "slug": "cornerstone-scholars-national-olympiad-honors",
+      "title": "Cornerstone Scholars Earn Four Gold Distinctions at National Olympiads",
+      "excerpt": "Senior and Middle School delegates bring home top national awards in Mathematics, Experimental Physics, and Parliamentary Debate.",
+      "content": "Competing against 140 schools nationwide, Cornerstone School’s academic delegation earned four Gold Distinctions alongside the Overall Collegiality Citation.\n\nGrade 10 scholar Amina Farooq placed first nationally in Experimental Physics after completing a three-hour optical interference practical, while our Middle School Robotics quartet won Best Engineering Documentation.\n\nIn Parliamentary Debate, Cornerstone speakers advanced undefeated through five preliminary rounds on climate policy and public infrastructure ethics.\n\nWeekly mentoring circles led by returning alumni and department chairs will resume next month as preparations begin for the Spring Invitational.",
+      "coverImage": "/src/assets/images/campus_hero_architecture_1798102095148.jpg",
+      "category": "Achievements",
+      "authorName": "Marcus Holloway",
+      "authorRole": "Office of Academic Affairs",
+      "readMinutes": 4,
+      "seoTitle": "National Olympiad Gold Distinctions | Cornerstone School",
+      "seoDescription": "Cornerstone School students capture four Gold Distinctions at the National Science, Mathematics, and Debate Olympiads.",
+      "isFeatured": false,
+      "publishedAt": "2026-10-14"
+    },
+    {
+      "id": "post_4",
+      "slug": "autumn-studio-exhibition-ceramics-and-plein-air",
+      "title": "Autumn Studio Exhibition: Ceramics, Architecture & Plein Air Studies",
+      "excerpt": "Over ninety student works went on view in the North Atelier, celebrating craftsmanship, patient observation, and visual storytelling.",
+      "content": "The annual Autumn Studio Exhibition welcomed families, alumni, and visiting sculptors to celebrate original student work from Pre-School through Grade 10.\n\nHighlights included wheel-thrown stoneware vessels fired in our campus kiln, botanical ink studies drawn beneath the courtyard oaks, and timber bridge scale models built in partnership with the Mathematics faculty.\n\nVisual arts at Cornerstone are never treated as an afterthought—they train precision of sight, material empathy, and patience that enrich every scientific and literary discipline.",
+      "coverImage": "/src/assets/images/arts_auditorium_studio_1798102099691.jpg",
+      "category": "Campus Life",
+      "authorName": "Tariq Mahmood",
+      "authorRole": "Director of Humanities & Arts",
+      "readMinutes": 4,
+      "seoTitle": "Autumn Studio Exhibition | Cornerstone School Journal",
+      "seoDescription": "Explore ninety student ceramics, drawings, and architectural models showcased in the North Fine Arts Atelier.",
+      "isFeatured": false,
+      "publishedAt": "2026-09-30"
+    }
+  ],
+  "galleryAlbums": [
+    {
+      "id": "alb_mountain_expeditions",
+      "slug": "mountain-nature-expeditions-2026",
+      "title": "Mountain & Nature Trail Expeditions",
+      "description": "Senior and Middle School outdoor leadership treks, ecological conservation walks, canyon trail pauses, and high-altitude valley overlooks.",
+      "category": "Outdoor & Eco Expeditions",
+      "coverImage": "/assets/aistudio/6007D555-8E34-4474-A78E-B2347803654C_8a46eeb7.webp",
+      "eventDate": "2026-11-18",
+      "items": [
+        {
+          "id": "evt_img_01",
+          "albumId": "alb_mountain_expeditions",
+          "title": "Eco-Trail & Conservation Hike",
+          "caption": "High School volunteers hiking the ridge path after morning trail restoration and native flora cataloging.",
+          "imageUrl": "/assets/aistudio/6007D555-8E34-4474-A78E-B2347803654C_8a46eeb7.webp",
+          "takenAt": "2026-11-18"
+        },
+        {
+          "id": "evt_img_02",
+          "albumId": "alb_mountain_expeditions",
+          "title": "High-Altitude Valley Overlook",
+          "caption": "Expedition scholars pausing on the terraced hillside to take in panoramic mountain geology and heritage sites.",
+          "imageUrl": "/assets/aistudio/images__24__3bba1a09.jfif",
+          "takenAt": "2026-11-18"
+        },
+        {
+          "id": "evt_img_03",
+          "albumId": "alb_mountain_expeditions",
+          "title": "Summit Celebration with the Senior Cohort",
+          "caption": "Celebrating the final viewpoint climb together after a four-hour guided trek across the northern ridge.",
+          "imageUrl": "/assets/aistudio/images__23__ea88b418.jfif",
+          "takenAt": "2026-11-18"
+        },
+        {
+          "id": "evt_img_04",
+          "albumId": "alb_mountain_expeditions",
+          "title": "Camaraderie Along the Ridge Trail",
+          "caption": "Teammates trekking side by side through the woodland trailhead during the autumn outdoor leadership camp.",
+          "imageUrl": "/assets/aistudio/image0__2__76050077.webp",
+          "takenAt": "2026-11-17"
+        },
+        {
+          "id": "evt_img_05",
+          "albumId": "alb_mountain_expeditions",
+          "title": "Canyon Rest Stop & Field Briefing",
+          "caption": "Middle School hikers taking a hydration break along the sandstone canyon trail before the afternoon descent.",
+          "imageUrl": "/assets/aistudio/images__21__f8d39002.jfif",
+          "takenAt": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "alb_science_robotics",
+      "slug": "stem-robotics-workshops-2026",
+      "title": "STEM, Robotics & Innovation Workshops",
+      "description": "Hands-on robotics engineering, servo calibration, circuit testing with oscilloscopes, and faculty-guided outdoor science walks.",
+      "category": "STEM & Academics",
+      "coverImage": "/assets/aistudio/images__17__ba83fa7e.jfif",
+      "eventDate": "2026-11-06",
+      "items": [
+        {
+          "id": "evt_img_06",
+          "albumId": "alb_science_robotics",
+          "title": "Bipedal Humanoid Robotics Calibration",
+          "caption": "Scholars inspecting actuator wiring and programming balance routines on the robotics club bipedal prototype.",
+          "imageUrl": "/assets/aistudio/images__17__ba83fa7e.jfif",
+          "takenAt": "2026-11-06"
+        },
+        {
+          "id": "evt_img_07",
+          "albumId": "alb_science_robotics",
+          "title": "Hands-On Robotic Arm & Circuit Assembly",
+          "caption": "Faculty mentor guiding junior innovators through articulated arm assembly and microcontroller testing.",
+          "imageUrl": "/assets/aistudio/images__18__29ee24bb.jfif",
+          "takenAt": "2026-11-06"
+        },
+        {
+          "id": "evt_img_08",
+          "albumId": "alb_science_robotics",
+          "title": "Junior Oscilloscope & Electronics Lab",
+          "caption": "Elementary STEM cohort observing live sine-wave signals and modular circuit boards in the electronics studio.",
+          "imageUrl": "/assets/aistudio/children-learning-robotics-elementary-school-260nw-2479625283_7b3824b9.webp",
+          "takenAt": "2026-11-05"
+        },
+        {
+          "id": "evt_img_09",
+          "albumId": "alb_science_robotics",
+          "title": "Guided Geography & Field Research Walk",
+          "caption": "Humanities and earth-science faculty leading students through historic village architecture during autumn fieldwork.",
+          "imageUrl": "/assets/aistudio/images__19__615aa53c.jfif",
+          "takenAt": "2026-11-04"
+        },
+        {
+          "id": "evt_img_10",
+          "albumId": "alb_science_robotics",
+          "title": "Morning Arrival at the Innovation Wing",
+          "caption": "Students heading into the academic quadrangle ahead of the Friday STEM workshop showcase.",
+          "imageUrl": "/assets/aistudio/images__14__d8755940.jfif",
+          "takenAt": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "id": "alb_farm_heritage_trips",
+      "slug": "farm-heritage-field-trips-2026",
+      "title": "Active Farm, Heritage & Cultural Field Trips",
+      "description": "Sustainable agriculture field studies, botanical garden walks, heritage sculpture courtyards, and interactive outdoor learning days.",
+      "category": "Field Trips & Ecology",
+      "coverImage": "/assets/aistudio/Field-Trip-Active-farms2_6930b812.jpeg",
+      "eventDate": "2026-10-28",
+      "items": [
+        {
+          "id": "evt_img_11",
+          "albumId": "alb_farm_heritage_trips",
+          "title": "Active Farm Ecology & Botany Study",
+          "caption": "Middle School scholars gathered beneath the shade canopy during their sustainable farming and soil-science excursion.",
+          "imageUrl": "/assets/aistudio/Field-Trip-Active-farms2_6930b812.jpeg",
+          "takenAt": "2026-10-28"
+        },
+        {
+          "id": "evt_img_12",
+          "albumId": "alb_farm_heritage_trips",
+          "title": "Heritage Park & Sculpture Courtyard Tour",
+          "caption": "Primary students exploring classical cultural installations and outdoor museum exhibits with their homeroom teachers.",
+          "imageUrl": "/assets/aistudio/images__5__68a48836.jfif",
+          "takenAt": "2026-10-26"
+        },
+        {
+          "id": "evt_img_13",
+          "albumId": "alb_farm_heritage_trips",
+          "title": "Junior Wing Lighthouse Botanical Excursion",
+          "caption": "Junior scholars wearing matching field-trip visors in front of the blooming garden border and heritage lighthouse.",
+          "imageUrl": "/assets/aistudio/images__2__6edb1aaf.jfif",
+          "takenAt": "2026-10-25"
+        },
+        {
+          "id": "evt_img_14",
+          "albumId": "alb_farm_heritage_trips",
+          "title": "Primary Scholars in the Botanical Park",
+          "caption": "Smiling Grade 4 and Grade 5 students touring the shaded tree grove with field badges and notebooks.",
+          "imageUrl": "/assets/aistudio/images__1__f7931b40.jfif",
+          "takenAt": "2026-10-24"
+        },
+        {
+          "id": "evt_img_15",
+          "albumId": "alb_farm_heritage_trips",
+          "title": "Amphitheater Group Gathering at the Heritage Grounds",
+          "caption": "Entire Middle Wing cohort assembling on the open-air stone steps for the closing excursion photograph.",
+          "imageUrl": "/assets/aistudio/images__4__bf06ebdb.jfif",
+          "takenAt": "2026-10-28"
+        }
+      ]
+    },
+    {
+      "id": "alb_bus_excursions",
+      "slug": "school-coach-journeys-2026",
+      "title": "School Coach Journeys & Travel Memories",
+      "description": "Safe, faculty-chaperoned morning departures, attendance checks, and cheerful sing-along moments aboard our school excursion coaches.",
+      "category": "Student Excursions",
+      "coverImage": "/assets/aistudio/images__9__66f9b971.jfif",
+      "eventDate": "2026-10-16",
+      "items": [
+        {
+          "id": "evt_img_16",
+          "albumId": "alb_bus_excursions",
+          "title": "Morning Departure at the Campus Coach Bay",
+          "caption": "House sections lining up cleanly in front of the chartered excursion coach ahead of the city museum trip.",
+          "imageUrl": "/assets/aistudio/images__9__66f9b971.jfif",
+          "takenAt": "2026-10-16"
+        },
+        {
+          "id": "evt_img_17",
+          "albumId": "alb_bus_excursions",
+          "title": "All Smiles Aboard the Junior Excursion Bus",
+          "caption": "Primary students waving from their coach seats as the morning convoy rolls out from the main gate.",
+          "imageUrl": "/assets/aistudio/images__13__3d80f0d8.jfif",
+          "takenAt": "2026-10-16"
+        },
+        {
+          "id": "evt_img_18",
+          "albumId": "alb_bus_excursions",
+          "title": "Faculty Roll Call Before Highway Departure",
+          "caption": "Chaperone teacher completing the safety headcount and itinerary briefing before setting off for the reserve.",
+          "imageUrl": "/assets/aistudio/images__12__05e5b4e9.jfif",
+          "takenAt": "2026-10-15"
+        },
+        {
+          "id": "evt_img_19",
+          "albumId": "alb_bus_excursions",
+          "title": "Early Years Window-Seat Excursion Ride",
+          "caption": "Youngest learners enjoying their first supervised educational outing with backpacks ready.",
+          "imageUrl": "/assets/aistudio/images__11__67d0615c.jfif",
+          "takenAt": "2026-10-15"
+        },
+        {
+          "id": "evt_img_20",
+          "albumId": "alb_bus_excursions",
+          "title": "Senior Scholars Travelling Together on Coach",
+          "caption": "Grade 10 classmates sharing highlights and photography notes on the return leg of the regional tour.",
+          "imageUrl": "/assets/aistudio/images__10__9b0a1ca1.jfif",
+          "takenAt": "2026-10-16"
+        }
+      ]
+    },
+    {
+      "id": "alb_fun_park_day",
+      "slug": "annual-fun-day-adventure-park-2026",
+      "title": "Annual Fun Day & Adventure Park Outings",
+      "description": "Unforgettable post-exam recreation days featuring inflatable obstacle courses, amusement parks, sunny picnics, and lively coach rides.",
+      "category": "Campus Life & Recreation",
+      "coverImage": "/assets/aistudio/images__6__b75658ed.jfif",
+      "eventDate": "2026-10-04",
+      "items": [
+        {
+          "id": "evt_img_21",
+          "albumId": "alb_fun_park_day",
+          "title": "Junior Fun Day Inflatable Adventure Zone",
+          "caption": "Primary scholars enjoying the giant inflatable slide and obstacle zone during the campus Fun Fair.",
+          "imageUrl": "/assets/aistudio/images__6__b75658ed.jfif",
+          "takenAt": "2026-10-04"
+        },
+        {
+          "id": "evt_img_22",
+          "albumId": "alb_fun_park_day",
+          "title": "Foggy Mountain Adventure Park Entrance",
+          "caption": "Teachers and students arriving at Foggy Mountain Resort for a full day of rides and group games.",
+          "imageUrl": "/assets/aistudio/images__20__5b57cc82.jfif",
+          "takenAt": "2026-10-03"
+        },
+        {
+          "id": "evt_img_23",
+          "albumId": "alb_fun_park_day",
+          "title": "Celebratory Music & Cheers on the Return Coach",
+          "caption": "Unmatched school-trip energy as classmates celebrate together under festive coach lights on the way home.",
+          "imageUrl": "/assets/aistudio/images__16__30287cd2.jfif",
+          "takenAt": "2026-10-04"
+        },
+        {
+          "id": "evt_img_24",
+          "albumId": "alb_fun_park_day",
+          "title": "Primary Wing Amusement Park Highlights",
+          "caption": "Snapshot collage from Grade 1 Coed sections boarding coaches, marching with class signs, and enjoying rides.",
+          "imageUrl": "/assets/aistudio/images__7__939a060e.jfif",
+          "takenAt": "2026-10-03"
+        },
+        {
+          "id": "evt_img_25",
+          "albumId": "alb_fun_park_day",
+          "title": "Sunny Meadow Picnic & Playground Break",
+          "caption": "Friends relaxing together on the shaded park bench between outdoor relays and lunch.",
+          "imageUrl": "/assets/aistudio/images__25__9aa7021a.jfif",
+          "takenAt": "2026-10-04"
+        }
+      ]
+    },
+    {
+      "id": "alb_student_leadership",
+      "slug": "prefects-class-portraits-2026",
+      "title": "Prefects, Class Portraits & Annual Memories",
+      "description": "Student Prefect leadership moments, graduating class portraits, event welcome squads, and keepsake photographs from across the school year.",
+      "category": "Student Leadership & Community",
+      "coverImage": "/assets/aistudio/images__22__39691ded.jfif",
+      "eventDate": "2026-09-24",
+      "items": [
+        {
+          "id": "evt_img_26",
+          "albumId": "alb_student_leadership",
+          "title": "Senior Class Retreat Group Portrait",
+          "caption": "Graduating scholars gathered against the highland peaks during their annual leadership retreat.",
+          "imageUrl": "/assets/aistudio/images__22__39691ded.jfif",
+          "takenAt": "2026-09-24"
+        },
+        {
+          "id": "evt_img_27",
+          "albumId": "alb_student_leadership",
+          "title": "Student Prefects on Campus Duty",
+          "caption": "Senior Prefects in ceremonial sashes coordinating student arrivals along the main promenade.",
+          "imageUrl": "/assets/aistudio/images__8__cb1d6911.jfif",
+          "takenAt": "2026-09-22"
+        },
+        {
+          "id": "evt_img_28",
+          "albumId": "alb_student_leadership",
+          "title": "Courtyard Aerial Class Photograph",
+          "caption": "Whole-section keepsake portrait captured from the upper brick balcony on Class Photo Day.",
+          "imageUrl": "/assets/aistudio/images__27__ed430dea.jfif",
+          "takenAt": "2026-09-20"
+        },
+        {
+          "id": "evt_img_29",
+          "albumId": "alb_student_leadership",
+          "title": "Graduating Batch Tour Farewell Portrait",
+          "caption": "A chapter never forgotten — senior friends posing before the excursion coaches at the close of their final tour.",
+          "imageUrl": "/assets/aistudio/images__26__536d08db.jfif",
+          "takenAt": "2026-09-24"
+        },
+        {
+          "id": "evt_img_30",
+          "albumId": "alb_student_leadership",
+          "title": "Student Volunteers Welcoming Event Guests",
+          "caption": "House volunteers greeting visiting students and families with their hand-lettered event banner.",
+          "imageUrl": "/assets/aistudio/images__15__40d03f76.jfif",
+          "takenAt": "2026-09-19"
+        }
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ach_1",
+      "title": "Cambridge Outstanding Learner — Top in Region (Physics)",
+      "recipientName": "Amina Farooq · Grade 10",
+      "category": "ACADEMIC",
+      "year": 2026,
+      "awardLevel": "Regional Distinction",
+      "summary": "Achieved 98.4% overall distinction across Physics, Additional Mathematics, and Chemistry in the regional examination board.",
+      "imageUrl": "/src/assets/images/science_innovation_lab_1798102096442.jpg",
+      "isHighlighted": true
+    },
+    {
+      "id": "ach_2",
+      "title": "National Mathematics & Robotics Olympiad Gold Medalist",
+      "recipientName": "Omar Siddiqui & West Wing Robotics Quartet",
+      "category": "OLYMPIAD",
+      "year": 2026,
+      "awardLevel": "National 1st Place",
+      "summary": "Built and programmed an autonomous soil-moisture telemetry rover that outperformed 140 national school entries.",
+      "imageUrl": "/src/assets/images/science_innovation_lab_1798102096442.jpg",
+      "isHighlighted": true
+    },
+    {
+      "id": "ach_3",
+      "title": "Inter-School Track & Field Championship Shield",
+      "recipientName": "Cornerstone Varsity Athletics Squad",
+      "category": "SPORTS",
+      "year": 2026,
+      "awardLevel": "Regional Champions",
+      "summary": "Secured 11 podium finishes across 4x400m relay, 1500m middle-distance, and high jump at the Autumn Invitational.",
+      "imageUrl": "/src/assets/images/sports_athletics_complex_1798102098255.jpg",
+      "isHighlighted": true
+    },
+    {
+      "id": "ach_4",
+      "title": "Matric Board Merit Scholarship — 1st Position Overall",
+      "recipientName": "Clara Bennett · Class of 2026",
+      "category": "ACADEMIC",
+      "year": 2026,
+      "awardLevel": "Board Topper",
+      "summary": "Awarded the Governor’s Academic Medal with 1,078 / 1,100 aggregate marks and full university tuition waiver.",
+      "imageUrl": "/src/assets/images/library_reading_hall_1798102097597.jpg",
+      "isHighlighted": true
+    },
+    {
+      "id": "ach_5",
+      "title": "International Youth Debate & Model UN Best Delegation",
+      "recipientName": "Middle & Senior Rhetoric Society",
+      "category": "OLYMPIAD",
+      "year": 2025,
+      "awardLevel": "Best Delegation",
+      "summary": "Won Best Position Paper and Best Speaker citations across Environmental Policy and Human Rights committees.",
+      "imageUrl": "/src/assets/images/campus_hero_architecture_1798102095148.jpg",
+      "isHighlighted": false
+    },
+    {
+      "id": "ach_6",
+      "title": "Global Clean-Water Engineering Fellow",
+      "recipientName": "Dr. Nadia Qureshi · Alumna, Class of 2018",
+      "category": "ALUMNI",
+      "year": 2025,
+      "awardLevel": "Alumni Spotlight",
+      "summary": "Following First-Class Honors in Civil Engineering, Nadia leads community solar-desalination installations across arid regions.",
+      "imageUrl": "/src/assets/images/arts_auditorium_studio_1798102099691.jpg",
+      "isHighlighted": true
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann_1",
+      "title": "Admissions Open for Academic Session 2027–2028",
+      "body": "Online applications for Pre-School through Grade 10 (O-Level & Matric) are now open. Early-decision entrance assessments take place February 14.",
+      "category": "Admissions",
+      "targetRole": null,
+      "isPinned": true,
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ann_2",
+      "title": "Winter Parent–Faculty Academic Review Week",
+      "body": "Individual 20-minute student progress reviews run January 18–22. Families may confirm preferred morning or afternoon slots via the Registrar Office.",
+      "category": "Academic Calendar",
+      "targetRole": null,
+      "isPinned": false,
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "id": "ann_3",
+      "title": "Campus Open House & Science Lab Showcase",
+      "body": "Prospective parents and students are invited to tour the West Wing Science Studios and Reading Hall on Saturday, January 10 at 10:00 AM.",
+      "category": "Event",
+      "targetRole": null,
+      "isPinned": false,
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "ann_4",
+      "title": "Mid-Term Physics Diagnostic Published in LMS",
+      "body": "Grade 10 Cedar (A) scholars can review the syllabus blueprint and sample rubric ahead of next Tuesday’s 45-minute assessment.",
+      "category": "Academics",
+      "targetRole": "STUDENT",
+      "isPinned": false,
+      "publishedAt": "2026-12-20"
+    }
+  ],
+  "admissions": [
+    {
+      "id": "adm_seed_1",
+      "referenceId": "CS-2026-8412",
+      "applicantName": "Layla Mansoor",
+      "dateOfBirth": "2014-05-19",
+      "gender": "Female",
+      "applyingForGrade": "Middle School (Grades 6–8)",
+      "previousSchool": "Greenwood Preparatory Academy",
+      "guardianName": "Tariq Mansoor",
+      "guardianPhone": "+1 (555) 480-9120",
+      "guardianEmail": "tariq.mansoor@example.com",
+      "address": "418 Sycamore Terrace, Oakridge",
+      "statement": "Layla enjoys mathematics puzzles, choral music, and outdoor botany.",
+      "status": "TEST_SCHEDULED",
+      "statusNote": "Entrance assessment & family campus tour confirmed for Saturday, January 17 at 09:30 AM in the West Wing.",
+      "createdAt": "2026-12-12T10:15:00.000Z",
+      "updatedAt": "2026-12-19T14:30:00.000Z"
+    },
+    {
+      "id": "adm_seed_2",
+      "referenceId": "CS-2026-8429",
+      "applicantName": "Ethan Mercer",
+      "dateOfBirth": "2011-09-04",
+      "gender": "Male",
+      "applyingForGrade": "High School — O-Level (Grades 9–10)",
+      "previousSchool": "St. Jude Grammar School",
+      "guardianName": "Claire Mercer",
+      "guardianPhone": "+1 (555) 480-3318",
+      "guardianEmail": "claire.mercer@example.com",
+      "address": "72 Elmwood Avenue, Brookside",
+      "statement": "Applying for the O-Level Sciences & Robotics pathway.",
+      "status": "UNDER_REVIEW",
+      "statusNote": "Academic transcripts verified. Application is with the High School Admissions Committee.",
+      "createdAt": "2026-12-18T09:05:00.000Z",
+      "updatedAt": "2026-12-21T11:20:00.000Z"
+    }
+  ],
+  "inquiries": [
+    {
+      "id": "inq_seed_1",
+      "fullName": "Farah Al-Mansoor",
+      "email": "farah.almansoor@example.com",
+      "phone": "+1 (555) 602-7741",
+      "department": "Admissions Office",
+      "subject": "Campus tour availability for Grade 6 transfer",
+      "message": "We are relocating in February and would love to schedule a morning campus visit for our daughter.",
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-12-20T13:10:00.000Z"
+    }
+  ],
+  "files": [],
+  "auditLogs": [
+    {
+      "id": "aud_6d293f9a4f12",
+      "actorName": "Amina Farooq",
+      "action": "USER_SIGN_IN",
+      "entityType": "User",
+      "entityId": "usr_student_1",
+      "createdAt": "2026-12-24T16:14:23.647Z"
+    },
+    {
+      "id": "aud_e4f1f9719f2b",
+      "actorName": "Dr. Hannah Brooks",
+      "action": "USER_SIGN_IN",
+      "entityType": "User",
+      "entityId": "usr_teacher_1",
+      "createdAt": "2026-12-24T16:14:23.511Z"
+    },
+    {
+      "id": "aud_f79ae2ac0fd5",
+      "actorName": "Marcus Holloway",
+      "action": "USER_SIGN_IN",
+      "entityType": "User",
+      "entityId": "usr_sub_admin",
+      "createdAt": "2026-12-24T16:14:23.366Z"
+    },
+    {
+      "id": "aud_ee4688cb827a",
+      "actorName": "Dr. Eleanor Vance",
+      "action": "USER_SIGN_IN",
+      "entityType": "User",
+      "entityId": "usr_super_admin",
+      "createdAt": "2026-12-24T16:14:23.223Z"
+    },
+    {
+      "id": "aud_1",
+      "actorName": "Dr. Eleanor Vance",
+      "action": "SESSION_ACTIVATED",
+      "entityType": "AcademicSession",
+      "entityId": "2026-2027",
+      "createdAt": "2026-12-15T08:00:00.000Z"
+    },
+    {
+      "id": "aud_2",
+      "actorName": "Marcus Holloway",
+      "action": "ADMISSION_STATUS_UPDATED",
+      "entityType": "AdmissionApplication",
+      "entityId": "CS-2026-8412",
+      "createdAt": "2026-12-19T14:30:00.000Z"
+    }
+  ],
+  "sampleTests": [
+    {
+      "id": "tst_physics_01",
+      "title": "Mid-Term Physics & Kinematics Diagnostic",
+      "subjectCode": "PHY-10",
+      "subjectName": "Physics & Experimental Mechanics",
+      "sectionName": "Grade 10 · Cedar (A)",
+      "isAiAssisted": true,
+      "durationMinutes": 45,
+      "totalMarks": 30,
+      "status": "PUBLISHED",
+      "questionCount": 3,
+      "teacherName": "Dr. Hannah Brooks"
+    }
+  ],
+  "classes": [
+    {
+      "id": "cls_pre",
+      "name": "Pre-School (Early Years)",
+      "level": "PRE_SCHOOL",
+      "orderIndex": 1,
+      "sessionId": "sess_2026_2027"
+    },
+    {
+      "id": "cls_g5",
+      "name": "Grade 5 — Primary",
+      "level": "PRIMARY",
+      "orderIndex": 2,
+      "sessionId": "sess_2026_2027"
+    },
+    {
+      "id": "cls_g1",
+      "name": "Grade 1 — Primary",
+      "level": "PRIMARY",
+      "orderIndex": 2,
+      "sessionId": "sess_2026_2027"
+    },
+    {
+      "id": "cls_g8",
+      "name": "Grade 8 — Middle School",
+      "level": "MIDDLE",
+      "orderIndex": 3,
+      "sessionId": "sess_2026_2027"
+    },
+    {
+      "id": "cls_g3",
+      "name": "Grade 3 — Primary",
+      "level": "PRIMARY",
+      "orderIndex": 3,
+      "sessionId": "sess_2026_2027"
+    },
+    {
+      "id": "cls_g9",
+      "name": "Grade 9 — Matric",
+      "level": "HIGH",
+      "orderIndex": 4,
+      "sessionId": "sess_2026_2027"
+    },
+    {
+      "id": "cls_g10",
+      "name": "Grade 10 — O-Level",
+      "level": "HIGH",
+      "orderIndex": 5,
+      "sessionId": "sess_2026_2027"
+    },
+    {
+      "id": "cls_g6",
+      "name": "Grade 6 — Middle School",
+      "level": "MIDDLE",
+      "orderIndex": 5,
+      "sessionId": "sess_2026_2027"
+    },
+    {
+      "id": "cls_g7",
+      "name": "Grade 7 — Middle School",
+      "level": "MIDDLE",
+      "orderIndex": 6,
+      "sessionId": "sess_2026_2027"
+    },
+    {
+      "id": "cls_g11",
+      "name": "Grade 11 — A-Level (AS)",
+      "level": "HIGH",
+      "orderIndex": 9,
+      "sessionId": "sess_2026_2027"
+    },
+    {
+      "id": "cls_g12",
+      "name": "Grade 12 — A-Level (A2)",
+      "level": "HIGH",
+      "orderIndex": 10,
+      "sessionId": "sess_2026_2027"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec_pre_a",
+      "classGradeId": "cls_pre",
+      "name": "Willow (A)",
+      "roomNumber": "EY-101",
+      "capacity": 18
+    },
+    {
+      "id": "sec_g5_a",
+      "classGradeId": "cls_g5",
+      "name": "Maple (A)",
+      "roomNumber": "PRI-201",
+      "capacity": 24
+    },
+    {
+      "id": "sec_g8_a",
+      "classGradeId": "cls_g8",
+      "name": "Oak (A)",
+      "roomNumber": "MID-204",
+      "capacity": 26
+    },
+    {
+      "id": "sec_g9_a",
+      "classGradeId": "cls_g9",
+      "name": "Birch (A)",
+      "roomNumber": "HS-302",
+      "capacity": 28
+    },
+    {
+      "id": "sec_g10_a",
+      "classGradeId": "cls_g10",
+      "name": "Cedar (A)",
+      "roomNumber": "SCI-301",
+      "capacity": 28
+    },
+    {
+      "id": "sec_pre_b",
+      "classGradeId": "cls_pre",
+      "name": "Willow (B)",
+      "roomNumber": "EY-102",
+      "capacity": 18
+    },
+    {
+      "id": "sec_g1_a",
+      "classGradeId": "cls_g1",
+      "name": "Pine (A)",
+      "roomNumber": "PRI-104",
+      "capacity": 24
+    },
+    {
+      "id": "sec_g1_b",
+      "classGradeId": "cls_g1",
+      "name": "Pine (B)",
+      "roomNumber": "PRI-105",
+      "capacity": 24
+    },
+    {
+      "id": "sec_g3_a",
+      "classGradeId": "cls_g3",
+      "name": "Aspen (A)",
+      "roomNumber": "PRI-112",
+      "capacity": 25
+    },
+    {
+      "id": "sec_g3_b",
+      "classGradeId": "cls_g3",
+      "name": "Aspen (B)",
+      "roomNumber": "PRI-113",
+      "capacity": 25
+    },
+    {
+      "id": "sec_g5_b",
+      "classGradeId": "cls_g5",
+      "name": "Maple (B)",
+      "roomNumber": "PRI-202",
+      "capacity": 24
+    },
+    {
+      "id": "sec_g6_a",
+      "classGradeId": "cls_g6",
+      "name": "Elm (A)",
+      "roomNumber": "MID-106",
+      "capacity": 26
+    },
+    {
+      "id": "sec_g6_b",
+      "classGradeId": "cls_g6",
+      "name": "Elm (B)",
+      "roomNumber": "MID-107",
+      "capacity": 26
+    },
+    {
+      "id": "sec_g7_a",
+      "classGradeId": "cls_g7",
+      "name": "Sycamore (A)",
+      "roomNumber": "MID-114",
+      "capacity": 26
+    },
+    {
+      "id": "sec_g7_b",
+      "classGradeId": "cls_g7",
+      "name": "Sycamore (B)",
+      "roomNumber": "MID-115",
+      "capacity": 26
+    },
+    {
+      "id": "sec_g8_b",
+      "classGradeId": "cls_g8",
+      "name": "Oak (B)",
+      "roomNumber": "MID-205",
+      "capacity": 26
+    },
+    {
+      "id": "sec_g9_b",
+      "classGradeId": "cls_g9",
+      "name": "Birch (B)",
+      "roomNumber": "HS-303",
+      "capacity": 28
+    },
+    {
+      "id": "sec_g10_b",
+      "classGradeId": "cls_g10",
+      "name": "Cedar (B)",
+      "roomNumber": "SCI-302",
+      "capacity": 28
+    },
+    {
+      "id": "sec_g11_a",
+      "classGradeId": "cls_g11",
+      "name": "Crown (AS-A)",
+      "roomNumber": "AL-401",
+      "capacity": 24
+    },
+    {
+      "id": "sec_g12_a",
+      "classGradeId": "cls_g12",
+      "name": "Sovereign (A2-A)",
+      "roomNumber": "AL-405",
+      "capacity": 24
+    }
+  ],
+  "subjects": [
+    {
+      "id": "sub_phy10",
+      "code": "PHY-10",
+      "name": "Physics & Experimental Mechanics",
+      "classGradeId": "cls_g10",
+      "creditHours": 5
+    },
+    {
+      "id": "sub_mth10",
+      "code": "MTH-10",
+      "name": "Additional Mathematics",
+      "classGradeId": "cls_g10",
+      "creditHours": 5
+    },
+    {
+      "id": "sub_eng10",
+      "code": "ENG-10",
+      "name": "English Literature & Composition",
+      "classGradeId": "cls_g10",
+      "creditHours": 4
+    },
+    {
+      "id": "sub_sci08",
+      "code": "SCI-08",
+      "name": "Integrated Sciences & Robotics",
+      "classGradeId": "cls_g8",
+      "creditHours": 5
+    },
+    {
+      "id": "sub_eng08",
+      "code": "ENG-08",
+      "name": "World Literature & Rhetoric",
+      "classGradeId": "cls_g8",
+      "creditHours": 4
+    },
+    {
+      "id": "sub_mth09",
+      "code": "MTH-09",
+      "name": "Algebra & Geometry (Matric)",
+      "classGradeId": "cls_g9",
+      "creditHours": 5
+    }
+  ],
+  "teacherAssignments": [
+    {
+      "id": "ta_1",
+      "teacherId": "usr_teacher_1",
+      "teacherName": "Dr. Hannah Brooks",
+      "sectionId": "sec_g10_a",
+      "sectionLabel": "Grade 10 — O-Level · Cedar (A)",
+      "subjectId": "sub_phy10",
+      "subjectLabel": "PHY-10 · Physics & Experimental Mechanics",
+      "sessionId": "sess_2026_2027"
+    },
+    {
+      "id": "ta_2",
+      "teacherId": "usr_teacher_1",
+      "teacherName": "Dr. Hannah Brooks",
+      "sectionId": "sec_g8_a",
+      "sectionLabel": "Grade 8 — Middle School · Oak (A)",
+      "subjectId": "sub_sci08",
+      "subjectLabel": "SCI-08 · Integrated Sciences & Robotics",
+      "sessionId": "sess_2026_2027"
+    },
+    {
+      "id": "ta_3",
+      "teacherId": "usr_teacher_2",
+      "teacherName": "Tariq Mahmood",
+      "sectionId": "sec_g10_a",
+      "sectionLabel": "Grade 10 — O-Level · Cedar (A)",
+      "subjectId": "sub_eng10",
+      "subjectLabel": "ENG-10 · English Literature & Composition",
+      "sessionId": "sess_2026_2027"
+    },
+    {
+      "id": "ta_4",
+      "teacherId": "usr_teacher_2",
+      "teacherName": "Tariq Mahmood",
+      "sectionId": "sec_g8_a",
+      "sectionLabel": "Grade 8 — Middle School · Oak (A)",
+      "subjectId": "sub_eng08",
+      "subjectLabel": "ENG-08 · World Literature & Rhetoric",
+      "sessionId": "sess_2026_2027"
+    }
+  ],
+  "enrollments": [
+    {
+      "id": "enr_hist_1",
+      "studentId": "usr_student_1",
+      "studentName": "Amina Farooq",
+      "rollNumber": "CS-25-0901",
+      "sessionId": "sess_2025_2026",
+      "sessionCode": "2025-2026",
+      "gradeName": "Grade 9 — O-Level",
+      "sectionName": "Cedar (A)",
+      "status": "PROMOTED",
+      "promotedAt": "2026-06-20T10:00:00.000Z"
+    },
+    {
+      "id": "enr_1",
+      "studentId": "usr_student_1",
+      "studentName": "Amina Farooq",
+      "rollNumber": "CS-26-1001",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "enr_2",
+      "studentId": "usr_student_2",
+      "studentName": "Zain Farooq",
+      "rollNumber": "CS-26-0802",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "enr_3",
+      "studentId": "usr_student_3",
+      "studentName": "Clara Bennett",
+      "rollNumber": "CS-26-1003",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "enr_4",
+      "studentId": "usr_student_4",
+      "studentName": "Omar Siddiqui",
+      "rollNumber": "CS-26-1004",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "enr_5",
+      "studentId": "usr_student_5",
+      "studentName": "Maya Lin",
+      "rollNumber": "CS-26-0805",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "enr_extra_6",
+      "studentId": "usr_student_6",
+      "studentName": "Bilal Qureshi",
+      "rollNumber": "CS-26-1006",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "enr_extra_7",
+      "studentId": "usr_student_7",
+      "studentName": "Sara Mirza",
+      "rollNumber": "CS-26-1007",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (B)",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "enr_extra_8",
+      "studentId": "usr_student_8",
+      "studentName": "Hamza Malik",
+      "rollNumber": "CS-26-1008",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (B)",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "enr_extra_9",
+      "studentId": "usr_student_9",
+      "studentName": "Hira Sultan",
+      "rollNumber": "CS-26-0901",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 9 — Matric",
+      "sectionName": "Birch (A)",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "enr_extra_10",
+      "studentId": "usr_student_10",
+      "studentName": "Daniel Patel",
+      "rollNumber": "CS-26-0902",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 9 — Matric",
+      "sectionName": "Birch (A)",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "enr_extra_11",
+      "studentId": "usr_student_11",
+      "studentName": "Fatima Noor",
+      "rollNumber": "CS-26-0903",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 9 — Matric",
+      "sectionName": "Birch (B)",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "enr_extra_12",
+      "studentId": "usr_student_12",
+      "studentName": "Lucas Wright",
+      "rollNumber": "CS-26-0806",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (B)",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "enr_extra_13",
+      "studentId": "usr_student_13",
+      "studentName": "Ayesha Khalid",
+      "rollNumber": "CS-26-0807",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (B)",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "enr_extra_14",
+      "studentId": "usr_student_14",
+      "studentName": "Saad Hassan",
+      "rollNumber": "CS-26-0701",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 7 — Middle School",
+      "sectionName": "Sycamore (A)",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "enr_extra_15",
+      "studentId": "usr_student_15",
+      "studentName": "Emily Chen",
+      "rollNumber": "CS-26-0601",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 6 — Middle School",
+      "sectionName": "Elm (A)",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "enr_extra_16",
+      "studentId": "usr_student_16",
+      "studentName": "Rayyan Ahmad",
+      "rollNumber": "CS-26-0501",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 5 — Primary",
+      "sectionName": "Maple (A)",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "enr_extra_17",
+      "studentId": "usr_student_17",
+      "studentName": "Zoya Rehman",
+      "rollNumber": "CS-26-0502",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 5 — Primary",
+      "sectionName": "Maple (B)",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "enr_extra_18",
+      "studentId": "usr_student_18",
+      "studentName": "Oliver Grant",
+      "rollNumber": "CS-26-0301",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 3 — Primary",
+      "sectionName": "Aspen (A)",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "enr_extra_19",
+      "studentId": "usr_student_19",
+      "studentName": "Ibrahim Shah",
+      "rollNumber": "CS-26-1101",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 11 — A-Level (AS)",
+      "sectionName": "Crown (AS-A)",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "enr_extra_20",
+      "studentId": "usr_student_20",
+      "studentName": "Sophia Alvarez",
+      "rollNumber": "CS-26-1201",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 12 — A-Level (A2)",
+      "sectionName": "Sovereign (A2-A)",
+      "status": "ACTIVE"
+    }
+  ],
+  "gradebookLedgers": [
+    {
+      "id": "ldg_1",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "subjectCode": "PHY-10",
+      "subjectName": "Physics & Experimental Mechanics",
+      "termName": "Autumn Mid-Term 2026",
+      "teacherName": "Dr. Hannah Brooks",
+      "isLocked": true,
+      "lockedBy": "Dr. Eleanor Vance",
+      "lockedAt": "2026-12-10T16:15:00.000Z"
+    },
+    {
+      "id": "ldg_2",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "subjectCode": "ENG-10",
+      "subjectName": "English Literature & Composition",
+      "termName": "Autumn Mid-Term 2026",
+      "teacherName": "Tariq Mahmood",
+      "isLocked": false
+    },
+    {
+      "id": "ldg_3",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "subjectCode": "SCI-08",
+      "subjectName": "Integrated Sciences & Robotics",
+      "termName": "Autumn Mid-Term 2026",
+      "teacherName": "Dr. Hannah Brooks",
+      "isLocked": false
+    },
+    {
+      "id": "ldg_4",
+      "sessionId": "sess_2026_2027",
+      "sessionCode": "2026-2027",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "subjectCode": "ENG-08",
+      "subjectName": "World Literature & Rhetoric",
+      "termName": "Autumn Mid-Term 2026",
+      "teacherName": "Tariq Mahmood",
+      "isLocked": true,
+      "lockedBy": "Marcus Holloway",
+      "lockedAt": "2026-12-12T11:40:00.000Z"
+    }
+  ],
+  "timetableSlots": [
+    {
+      "id": "tt_1",
+      "sessionId": "sess_2026_2027",
+      "sectionId": "sec_g10_a",
+      "sectionLabel": "Grade 10 — O-Level · Cedar (A)",
+      "dayOfWeek": "MONDAY",
+      "periodNumber": 1,
+      "startTime": "08:15",
+      "endTime": "09:05",
+      "subjectId": "sub_phy10",
+      "subjectCode": "PHY-10",
+      "subjectName": "Physics & Experimental Mechanics",
+      "teacherId": "usr_teacher_1",
+      "teacherName": "Dr. Hannah Brooks",
+      "roomNumber": "SCI-301"
+    },
+    {
+      "id": "tt_2",
+      "sessionId": "sess_2026_2027",
+      "sectionId": "sec_g10_a",
+      "sectionLabel": "Grade 10 — O-Level · Cedar (A)",
+      "dayOfWeek": "MONDAY",
+      "periodNumber": 2,
+      "startTime": "09:10",
+      "endTime": "10:00",
+      "subjectId": "sub_eng10",
+      "subjectCode": "ENG-10",
+      "subjectName": "English Literature & Composition",
+      "teacherId": "usr_teacher_2",
+      "teacherName": "Tariq Mahmood",
+      "roomNumber": "LIB-104"
+    },
+    {
+      "id": "tt_3",
+      "sessionId": "sess_2026_2027",
+      "sectionId": "sec_g10_a",
+      "sectionLabel": "Grade 10 — O-Level · Cedar (A)",
+      "dayOfWeek": "TUESDAY",
+      "periodNumber": 1,
+      "startTime": "08:15",
+      "endTime": "09:05",
+      "subjectId": "sub_mth10",
+      "subjectCode": "MTH-10",
+      "subjectName": "Additional Mathematics",
+      "teacherId": "usr_teacher_1",
+      "teacherName": "Dr. Hannah Brooks",
+      "roomNumber": "NORTH-202"
+    },
+    {
+      "id": "tt_4",
+      "sessionId": "sess_2026_2027",
+      "sectionId": "sec_g8_a",
+      "sectionLabel": "Grade 8 — Middle School · Oak (A)",
+      "dayOfWeek": "MONDAY",
+      "periodNumber": 2,
+      "startTime": "09:10",
+      "endTime": "10:00",
+      "subjectId": "sub_sci08",
+      "subjectCode": "SCI-08",
+      "subjectName": "Integrated Sciences & Robotics",
+      "teacherId": "usr_teacher_1",
+      "teacherName": "Dr. Hannah Brooks",
+      "roomNumber": "WEST-LAB"
+    },
+    {
+      "id": "tt_5",
+      "sessionId": "sess_2026_2027",
+      "sectionId": "sec_g8_a",
+      "sectionLabel": "Grade 8 — Middle School · Oak (A)",
+      "dayOfWeek": "WEDNESDAY",
+      "periodNumber": 3,
+      "startTime": "10:20",
+      "endTime": "11:10",
+      "subjectId": "sub_eng08",
+      "subjectCode": "ENG-08",
+      "subjectName": "World Literature & Rhetoric",
+      "teacherId": "usr_teacher_2",
+      "teacherName": "Tariq Mahmood",
+      "roomNumber": "MID-204"
+    }
+  ],
+  "attendanceRecords": [
+    {
+      "id": "att_usr_student_1_2026-12-11",
+      "studentId": "usr_student_1",
+      "studentName": "Amina Farooq",
+      "rollNumber": "CS-26-1001",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-11",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_2_2026-12-11",
+      "studentId": "usr_student_2",
+      "studentName": "Zain Farooq",
+      "rollNumber": "CS-26-0802",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "date": "2026-12-11",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_3_2026-12-11",
+      "studentId": "usr_student_3",
+      "studentName": "Clara Bennett",
+      "rollNumber": "CS-26-1003",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-11",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_4_2026-12-11",
+      "studentId": "usr_student_4",
+      "studentName": "Omar Siddiqui",
+      "rollNumber": "CS-26-1004",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-11",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_5_2026-12-11",
+      "studentId": "usr_student_5",
+      "studentName": "Maya Lin",
+      "rollNumber": "CS-26-0805",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "date": "2026-12-11",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_1_2026-12-14",
+      "studentId": "usr_student_1",
+      "studentName": "Amina Farooq",
+      "rollNumber": "CS-26-1001",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-14",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_2_2026-12-14",
+      "studentId": "usr_student_2",
+      "studentName": "Zain Farooq",
+      "rollNumber": "CS-26-0802",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "date": "2026-12-14",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_3_2026-12-14",
+      "studentId": "usr_student_3",
+      "studentName": "Clara Bennett",
+      "rollNumber": "CS-26-1003",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-14",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_4_2026-12-14",
+      "studentId": "usr_student_4",
+      "studentName": "Omar Siddiqui",
+      "rollNumber": "CS-26-1004",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-14",
+      "status": "ABSENT",
+      "remarks": "Parent notified via registrar desk"
+    },
+    {
+      "id": "att_usr_student_5_2026-12-14",
+      "studentId": "usr_student_5",
+      "studentName": "Maya Lin",
+      "rollNumber": "CS-26-0805",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "date": "2026-12-14",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_1_2026-12-15",
+      "studentId": "usr_student_1",
+      "studentName": "Amina Farooq",
+      "rollNumber": "CS-26-1001",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-15",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_2_2026-12-15",
+      "studentId": "usr_student_2",
+      "studentName": "Zain Farooq",
+      "rollNumber": "CS-26-0802",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "date": "2026-12-15",
+      "status": "ABSENT",
+      "remarks": "Parent notified via registrar desk"
+    },
+    {
+      "id": "att_usr_student_3_2026-12-15",
+      "studentId": "usr_student_3",
+      "studentName": "Clara Bennett",
+      "rollNumber": "CS-26-1003",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-15",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_4_2026-12-15",
+      "studentId": "usr_student_4",
+      "studentName": "Omar Siddiqui",
+      "rollNumber": "CS-26-1004",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-15",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_5_2026-12-15",
+      "studentId": "usr_student_5",
+      "studentName": "Maya Lin",
+      "rollNumber": "CS-26-0805",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "date": "2026-12-15",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_1_2026-12-16",
+      "studentId": "usr_student_1",
+      "studentName": "Amina Farooq",
+      "rollNumber": "CS-26-1001",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-16",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_2_2026-12-16",
+      "studentId": "usr_student_2",
+      "studentName": "Zain Farooq",
+      "rollNumber": "CS-26-0802",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "date": "2026-12-16",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_3_2026-12-16",
+      "studentId": "usr_student_3",
+      "studentName": "Clara Bennett",
+      "rollNumber": "CS-26-1003",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-16",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_4_2026-12-16",
+      "studentId": "usr_student_4",
+      "studentName": "Omar Siddiqui",
+      "rollNumber": "CS-26-1004",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-16",
+      "status": "ABSENT",
+      "remarks": "Parent notified via registrar desk"
+    },
+    {
+      "id": "att_usr_student_5_2026-12-16",
+      "studentId": "usr_student_5",
+      "studentName": "Maya Lin",
+      "rollNumber": "CS-26-0805",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "date": "2026-12-16",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_1_2026-12-17",
+      "studentId": "usr_student_1",
+      "studentName": "Amina Farooq",
+      "rollNumber": "CS-26-1001",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-17",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_2_2026-12-17",
+      "studentId": "usr_student_2",
+      "studentName": "Zain Farooq",
+      "rollNumber": "CS-26-0802",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "date": "2026-12-17",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_3_2026-12-17",
+      "studentId": "usr_student_3",
+      "studentName": "Clara Bennett",
+      "rollNumber": "CS-26-1003",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-17",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_4_2026-12-17",
+      "studentId": "usr_student_4",
+      "studentName": "Omar Siddiqui",
+      "rollNumber": "CS-26-1004",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-17",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_5_2026-12-17",
+      "studentId": "usr_student_5",
+      "studentName": "Maya Lin",
+      "rollNumber": "CS-26-0805",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "date": "2026-12-17",
+      "status": "LATE"
+    },
+    {
+      "id": "att_usr_student_1_2026-12-18",
+      "studentId": "usr_student_1",
+      "studentName": "Amina Farooq",
+      "rollNumber": "CS-26-1001",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-18",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_2_2026-12-18",
+      "studentId": "usr_student_2",
+      "studentName": "Zain Farooq",
+      "rollNumber": "CS-26-0802",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "date": "2026-12-18",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_3_2026-12-18",
+      "studentId": "usr_student_3",
+      "studentName": "Clara Bennett",
+      "rollNumber": "CS-26-1003",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-18",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_4_2026-12-18",
+      "studentId": "usr_student_4",
+      "studentName": "Omar Siddiqui",
+      "rollNumber": "CS-26-1004",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-18",
+      "status": "ABSENT",
+      "remarks": "Parent notified via registrar desk"
+    },
+    {
+      "id": "att_usr_student_5_2026-12-18",
+      "studentId": "usr_student_5",
+      "studentName": "Maya Lin",
+      "rollNumber": "CS-26-0805",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "date": "2026-12-18",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_1_2026-12-21",
+      "studentId": "usr_student_1",
+      "studentName": "Amina Farooq",
+      "rollNumber": "CS-26-1001",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-21",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_2_2026-12-21",
+      "studentId": "usr_student_2",
+      "studentName": "Zain Farooq",
+      "rollNumber": "CS-26-0802",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "date": "2026-12-21",
+      "status": "ABSENT",
+      "remarks": "Parent notified via registrar desk"
+    },
+    {
+      "id": "att_usr_student_3_2026-12-21",
+      "studentId": "usr_student_3",
+      "studentName": "Clara Bennett",
+      "rollNumber": "CS-26-1003",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-21",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_4_2026-12-21",
+      "studentId": "usr_student_4",
+      "studentName": "Omar Siddiqui",
+      "rollNumber": "CS-26-1004",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-21",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_5_2026-12-21",
+      "studentId": "usr_student_5",
+      "studentName": "Maya Lin",
+      "rollNumber": "CS-26-0805",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "date": "2026-12-21",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_1_2026-12-22",
+      "studentId": "usr_student_1",
+      "studentName": "Amina Farooq",
+      "rollNumber": "CS-26-1001",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-22",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_2_2026-12-22",
+      "studentId": "usr_student_2",
+      "studentName": "Zain Farooq",
+      "rollNumber": "CS-26-0802",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "date": "2026-12-22",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_3_2026-12-22",
+      "studentId": "usr_student_3",
+      "studentName": "Clara Bennett",
+      "rollNumber": "CS-26-1003",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-22",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_4_2026-12-22",
+      "studentId": "usr_student_4",
+      "studentName": "Omar Siddiqui",
+      "rollNumber": "CS-26-1004",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-22",
+      "status": "ABSENT",
+      "remarks": "Parent notified via registrar desk"
+    },
+    {
+      "id": "att_usr_student_5_2026-12-22",
+      "studentId": "usr_student_5",
+      "studentName": "Maya Lin",
+      "rollNumber": "CS-26-0805",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "date": "2026-12-22",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_1_2026-12-23",
+      "studentId": "usr_student_1",
+      "studentName": "Amina Farooq",
+      "rollNumber": "CS-26-1001",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-23",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_2_2026-12-23",
+      "studentId": "usr_student_2",
+      "studentName": "Zain Farooq",
+      "rollNumber": "CS-26-0802",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "date": "2026-12-23",
+      "status": "ABSENT",
+      "remarks": "Parent notified via registrar desk"
+    },
+    {
+      "id": "att_usr_student_3_2026-12-23",
+      "studentId": "usr_student_3",
+      "studentName": "Clara Bennett",
+      "rollNumber": "CS-26-1003",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-23",
+      "status": "EXCUSED"
+    },
+    {
+      "id": "att_usr_student_4_2026-12-23",
+      "studentId": "usr_student_4",
+      "studentName": "Omar Siddiqui",
+      "rollNumber": "CS-26-1004",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-23",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_5_2026-12-23",
+      "studentId": "usr_student_5",
+      "studentName": "Maya Lin",
+      "rollNumber": "CS-26-0805",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "date": "2026-12-23",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_1_2026-12-24",
+      "studentId": "usr_student_1",
+      "studentName": "Amina Farooq",
+      "rollNumber": "CS-26-1001",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-24",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_2_2026-12-24",
+      "studentId": "usr_student_2",
+      "studentName": "Zain Farooq",
+      "rollNumber": "CS-26-0802",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "date": "2026-12-24",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_3_2026-12-24",
+      "studentId": "usr_student_3",
+      "studentName": "Clara Bennett",
+      "rollNumber": "CS-26-1003",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-24",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_4_2026-12-24",
+      "studentId": "usr_student_4",
+      "studentName": "Omar Siddiqui",
+      "rollNumber": "CS-26-1004",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "date": "2026-12-24",
+      "status": "PRESENT"
+    },
+    {
+      "id": "att_usr_student_5_2026-12-24",
+      "studentId": "usr_student_5",
+      "studentName": "Maya Lin",
+      "rollNumber": "CS-26-0805",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "date": "2026-12-24",
+      "status": "PRESENT"
+    }
+  ],
+  "leaveRequests": [
+    {
+      "id": "lv_1",
+      "requesterId": "usr_student_4",
+      "requesterName": "Omar Siddiqui",
+      "requesterRole": "STUDENT",
+      "gradeOrDept": "Grade 10 — O-Level · Cedar (A)",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-30",
+      "reason": "Regional Robotics Championship travel with parent consent letter.",
+      "status": "PENDING",
+      "createdAt": "2026-12-22T09:30:00.000Z"
+    },
+    {
+      "id": "lv_2",
+      "requesterId": "usr_teacher_2",
+      "requesterName": "Tariq Mahmood",
+      "requesterRole": "TEACHER",
+      "gradeOrDept": "Humanities & Literature Faculty",
+      "startDate": "2027-01-05",
+      "endDate": "2027-01-06",
+      "reason": "Attending Cambridge International Examiner Moderation Workshop.",
+      "status": "PENDING",
+      "createdAt": "2026-12-23T11:15:00.000Z"
+    },
+    {
+      "id": "lv_3",
+      "requesterId": "usr_student_3",
+      "requesterName": "Clara Bennett",
+      "requesterRole": "STUDENT",
+      "gradeOrDept": "Grade 10 — O-Level · Cedar (A)",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-23",
+      "reason": "Scheduled dental appointment (medical slip submitted).",
+      "status": "APPROVED",
+      "reviewedBy": "Marcus Holloway",
+      "reviewNote": "Approved as excused medical absence.",
+      "createdAt": "2026-12-21T08:00:00.000Z"
+    }
+  ],
+  "feeStructures": [
+    {
+      "id": "fs_pre",
+      "gradeName": "Pre-School (Early Years)",
+      "tuitionFee": 420,
+      "labFee": 30,
+      "sportsLibraryFee": 40,
+      "siblingDiscountPercent": 10,
+      "lateFinePerMonth": 25,
+      "updatedAt": "2026-08-20T09:00:00.000Z"
+    },
+    {
+      "id": "fs_g5",
+      "gradeName": "Grade 5 — Primary",
+      "tuitionFee": 480,
+      "labFee": 45,
+      "sportsLibraryFee": 50,
+      "siblingDiscountPercent": 10,
+      "lateFinePerMonth": 25,
+      "updatedAt": "2026-08-20T09:00:00.000Z"
+    },
+    {
+      "id": "fs_g8",
+      "gradeName": "Grade 8 — Middle School",
+      "tuitionFee": 560,
+      "labFee": 75,
+      "sportsLibraryFee": 60,
+      "siblingDiscountPercent": 10,
+      "lateFinePerMonth": 35,
+      "updatedAt": "2026-08-20T09:00:00.000Z"
+    },
+    {
+      "id": "fs_g9",
+      "gradeName": "Grade 9 — Matric",
+      "tuitionFee": 620,
+      "labFee": 90,
+      "sportsLibraryFee": 65,
+      "siblingDiscountPercent": 10,
+      "lateFinePerMonth": 40,
+      "updatedAt": "2026-08-20T09:00:00.000Z"
+    },
+    {
+      "id": "fs_g10",
+      "gradeName": "Grade 10 — O-Level",
+      "tuitionFee": 720,
+      "labFee": 110,
+      "sportsLibraryFee": 70,
+      "siblingDiscountPercent": 10,
+      "lateFinePerMonth": 45,
+      "updatedAt": "2026-08-20T09:00:00.000Z"
+    }
+  ],
+  "feeInvoices": [
+    {
+      "id": "inv_1",
+      "invoiceNo": "INV-202612-1001",
+      "receiptNo": "RCP-2026-8841",
+      "studentId": "usr_student_1",
+      "studentName": "Amina Farooq",
+      "rollNumber": "CS-26-1001",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "guardianName": "Salman Farooq",
+      "familyGroupId": "FAM-FAROOQ-2026",
+      "billingMonth": "2026-12",
+      "dueDate": "2026-12-15",
+      "tuitionAmount": 720,
+      "labAmount": 110,
+      "sportsLibraryAmount": 70,
+      "siblingDiscount": 72,
+      "scholarshipDiscount": 100,
+      "netPayable": 728,
+      "amountPaid": 728,
+      "status": "PAID",
+      "paidAt": "2026-12-09T10:20:00.000Z",
+      "notes": "10% Sibling Discount + Olympiad Merit Scholarship",
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "inv_2",
+      "invoiceNo": "INV-202612-0802",
+      "receiptNo": "RCP-2026-8842",
+      "studentId": "usr_student_2",
+      "studentName": "Zain Farooq",
+      "rollNumber": "CS-26-0802",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "guardianName": "Salman Farooq",
+      "familyGroupId": "FAM-FAROOQ-2026",
+      "billingMonth": "2026-12",
+      "dueDate": "2026-12-15",
+      "tuitionAmount": 560,
+      "labAmount": 75,
+      "sportsLibraryAmount": 60,
+      "siblingDiscount": 56,
+      "scholarshipDiscount": 0,
+      "netPayable": 639,
+      "amountPaid": 639,
+      "status": "PAID",
+      "paidAt": "2026-12-09T10:22:00.000Z",
+      "notes": "10% Sibling Discount applied (FAM-FAROOQ-2026)",
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "inv_3",
+      "invoiceNo": "INV-202612-1003",
+      "receiptNo": "RCP-2026-8904",
+      "studentId": "usr_student_3",
+      "studentName": "Clara Bennett",
+      "rollNumber": "CS-26-1003",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "guardianName": "Rachel Bennett",
+      "familyGroupId": "FAM-BENNETT-2026",
+      "billingMonth": "2026-12",
+      "dueDate": "2026-12-15",
+      "tuitionAmount": 720,
+      "labAmount": 110,
+      "sportsLibraryAmount": 70,
+      "siblingDiscount": 0,
+      "scholarshipDiscount": 150,
+      "netPayable": 750,
+      "amountPaid": 450,
+      "status": "PARTIAL",
+      "notes": "Board Topper Scholarship; remaining $300 scheduled before term break.",
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "inv_4",
+      "invoiceNo": "INV-202612-1004",
+      "studentId": "usr_student_4",
+      "studentName": "Omar Siddiqui",
+      "rollNumber": "CS-26-1004",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "guardianName": "Kamran Siddiqui",
+      "familyGroupId": "FAM-SIDDIQUI-2026",
+      "billingMonth": "2026-12",
+      "dueDate": "2026-12-15",
+      "tuitionAmount": 720,
+      "labAmount": 110,
+      "sportsLibraryAmount": 70,
+      "siblingDiscount": 0,
+      "scholarshipDiscount": 0,
+      "netPayable": 900,
+      "amountPaid": 0,
+      "status": "OVERDUE",
+      "notes": "Reminder dispatched to guardian email.",
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "inv_5",
+      "invoiceNo": "INV-202612-0805",
+      "studentId": "usr_student_5",
+      "studentName": "Maya Lin",
+      "rollNumber": "CS-26-0805",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "guardianName": "David Lin",
+      "familyGroupId": "FAM-LIN-2026",
+      "billingMonth": "2026-12",
+      "dueDate": "2026-12-28",
+      "tuitionAmount": 560,
+      "labAmount": 75,
+      "sportsLibraryAmount": 60,
+      "siblingDiscount": 0,
+      "scholarshipDiscount": 0,
+      "netPayable": 695,
+      "amountPaid": 0,
+      "status": "PENDING_VERIFICATION",
+      "paymentProof": {
+        "id": "prf_seed_ep_1",
+        "method": "EASYPAISA",
+        "transactionId": "EP-9842105574",
+        "senderAccount": "0345-7712940",
+        "senderName": "David Lin",
+        "submittedAmount": 695,
+        "studentNote": "Paid December tuition via Easypaisa App. Please verify and issue receipt.",
+        "submittedAt": "2026-12-23T14:20:00.000Z",
+        "verificationStatus": "PENDING_APPROVAL"
+      },
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "inv_6",
+      "invoiceNo": "INV-202701-1001",
+      "studentId": "usr_student_1",
+      "studentName": "Amina Farooq",
+      "rollNumber": "CS-26-1001",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "guardianName": "Salman Farooq",
+      "familyGroupId": "FAM-FAROOQ-2026",
+      "billingMonth": "2027-01",
+      "dueDate": "2027-01-15",
+      "tuitionAmount": 720,
+      "labAmount": 110,
+      "sportsLibraryAmount": 70,
+      "siblingDiscount": 72,
+      "scholarshipDiscount": 100,
+      "netPayable": 728,
+      "amountPaid": 0,
+      "status": "PENDING",
+      "notes": "10% Sibling Discount + Olympiad Merit Scholarship · Payable via Easypaisa / JazzCash",
+      "createdAt": "2026-12-20T08:00:00.000Z"
+    },
+    {
+      "id": "inv_7",
+      "invoiceNo": "INV-202701-0802",
+      "studentId": "usr_student_2",
+      "studentName": "Zain Farooq",
+      "rollNumber": "CS-26-0802",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionName": "Oak (A)",
+      "guardianName": "Salman Farooq",
+      "familyGroupId": "FAM-FAROOQ-2026",
+      "billingMonth": "2027-01",
+      "dueDate": "2027-01-15",
+      "tuitionAmount": 560,
+      "labAmount": 75,
+      "sportsLibraryAmount": 60,
+      "siblingDiscount": 56,
+      "scholarshipDiscount": 0,
+      "netPayable": 639,
+      "amountPaid": 0,
+      "status": "PENDING_VERIFICATION",
+      "paymentProof": {
+        "id": "prf_seed_jc_1",
+        "method": "JAZZCASH",
+        "transactionId": "JC-7741902831",
+        "senderAccount": "0300-5198422",
+        "senderName": "Salman Farooq",
+        "submittedAmount": 639,
+        "studentNote": "Transferred January challan via JazzCash mobile wallet.",
+        "submittedAt": "2026-12-24T01:45:00.000Z",
+        "verificationStatus": "PENDING_APPROVAL"
+      },
+      "createdAt": "2026-12-20T08:00:00.000Z"
+    }
+  ],
+  "ledgerColumns": [
+    {
+      "id": "col_phy10_q1",
+      "ledgerId": "ldg_1",
+      "title": "Quiz 1: Kinematics",
+      "category": "QUIZ",
+      "maxMarks": 20,
+      "weightage": 15,
+      "orderIndex": 1
+    },
+    {
+      "id": "col_phy10_lab",
+      "ledgerId": "ldg_1",
+      "title": "Optics Lab Practical",
+      "category": "LAB",
+      "maxMarks": 25,
+      "weightage": 20,
+      "orderIndex": 2
+    },
+    {
+      "id": "col_phy10_mid",
+      "ledgerId": "ldg_1",
+      "title": "Autumn Midterm",
+      "category": "MIDTERM",
+      "maxMarks": 50,
+      "weightage": 35,
+      "orderIndex": 3
+    },
+    {
+      "id": "col_phy10_asg",
+      "ledgerId": "ldg_1",
+      "title": "Mechanics Problem Set",
+      "category": "ASSIGNMENT",
+      "maxMarks": 30,
+      "weightage": 30,
+      "orderIndex": 4
+    },
+    {
+      "id": "col_eng10_q1",
+      "ledgerId": "ldg_2",
+      "title": "Rhetoric Quiz",
+      "category": "QUIZ",
+      "maxMarks": 20,
+      "weightage": 20,
+      "orderIndex": 1
+    },
+    {
+      "id": "col_eng10_es",
+      "ledgerId": "ldg_2",
+      "title": "Literary Essay",
+      "category": "ASSIGNMENT",
+      "maxMarks": 30,
+      "weightage": 30,
+      "orderIndex": 2
+    },
+    {
+      "id": "col_eng10_mid",
+      "ledgerId": "ldg_2",
+      "title": "Midterm Paper",
+      "category": "MIDTERM",
+      "maxMarks": 50,
+      "weightage": 50,
+      "orderIndex": 3
+    },
+    {
+      "id": "col_sci08_q1",
+      "ledgerId": "ldg_3",
+      "title": "Quiz 1: Forces & Energy",
+      "category": "QUIZ",
+      "maxMarks": 20,
+      "weightage": 20,
+      "orderIndex": 1
+    },
+    {
+      "id": "col_sci08_lab",
+      "ledgerId": "ldg_3",
+      "title": "Robotics Sensor Lab",
+      "category": "LAB",
+      "maxMarks": 25,
+      "weightage": 25,
+      "orderIndex": 2
+    },
+    {
+      "id": "col_sci08_asg",
+      "ledgerId": "ldg_3",
+      "title": "Circuit Design Task",
+      "category": "ASSIGNMENT",
+      "maxMarks": 25,
+      "weightage": 20,
+      "orderIndex": 3
+    },
+    {
+      "id": "col_sci08_mid",
+      "ledgerId": "ldg_3",
+      "title": "Autumn Midterm Exam",
+      "category": "MIDTERM",
+      "maxMarks": 50,
+      "weightage": 35,
+      "orderIndex": 4
+    },
+    {
+      "id": "col_eng08_q1",
+      "ledgerId": "ldg_4",
+      "title": "Grammar & Vocabulary",
+      "category": "QUIZ",
+      "maxMarks": 20,
+      "weightage": 25,
+      "orderIndex": 1
+    },
+    {
+      "id": "col_eng08_mid",
+      "ledgerId": "ldg_4",
+      "title": "Midterm Comprehension",
+      "category": "MIDTERM",
+      "maxMarks": 50,
+      "weightage": 75,
+      "orderIndex": 2
+    }
+  ],
+  "ledgerEntries": [
+    {
+      "id": "le_1",
+      "ledgerId": "ldg_1",
+      "columnId": "col_phy10_q1",
+      "studentId": "usr_student_1",
+      "score": 19,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_2",
+      "ledgerId": "ldg_1",
+      "columnId": "col_phy10_lab",
+      "studentId": "usr_student_1",
+      "score": 24,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_3",
+      "ledgerId": "ldg_1",
+      "columnId": "col_phy10_mid",
+      "studentId": "usr_student_1",
+      "score": 46,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_4",
+      "ledgerId": "ldg_1",
+      "columnId": "col_phy10_asg",
+      "studentId": "usr_student_1",
+      "score": 28,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_5",
+      "ledgerId": "ldg_1",
+      "columnId": "col_phy10_q1",
+      "studentId": "usr_student_3",
+      "score": 17,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_6",
+      "ledgerId": "ldg_1",
+      "columnId": "col_phy10_lab",
+      "studentId": "usr_student_3",
+      "score": 22,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_7",
+      "ledgerId": "ldg_1",
+      "columnId": "col_phy10_mid",
+      "studentId": "usr_student_3",
+      "score": 43,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_8",
+      "ledgerId": "ldg_1",
+      "columnId": "col_phy10_asg",
+      "studentId": "usr_student_3",
+      "score": 26,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_9",
+      "ledgerId": "ldg_1",
+      "columnId": "col_phy10_q1",
+      "studentId": "usr_student_4",
+      "score": 15,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_10",
+      "ledgerId": "ldg_1",
+      "columnId": "col_phy10_lab",
+      "studentId": "usr_student_4",
+      "score": 19,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_11",
+      "ledgerId": "ldg_1",
+      "columnId": "col_phy10_mid",
+      "studentId": "usr_student_4",
+      "score": 37,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_12",
+      "ledgerId": "ldg_1",
+      "columnId": "col_phy10_asg",
+      "studentId": "usr_student_4",
+      "score": 22,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_13",
+      "ledgerId": "ldg_2",
+      "columnId": "col_eng10_q1",
+      "studentId": "usr_student_1",
+      "score": 18,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_14",
+      "ledgerId": "ldg_2",
+      "columnId": "col_eng10_es",
+      "studentId": "usr_student_1",
+      "score": 27,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_15",
+      "ledgerId": "ldg_2",
+      "columnId": "col_eng10_mid",
+      "studentId": "usr_student_1",
+      "score": 44,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_16",
+      "ledgerId": "ldg_2",
+      "columnId": "col_eng10_q1",
+      "studentId": "usr_student_3",
+      "score": 19,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_17",
+      "ledgerId": "ldg_2",
+      "columnId": "col_eng10_es",
+      "studentId": "usr_student_3",
+      "score": 28,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_18",
+      "ledgerId": "ldg_2",
+      "columnId": "col_eng10_mid",
+      "studentId": "usr_student_3",
+      "score": 45,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_19",
+      "ledgerId": "ldg_2",
+      "columnId": "col_eng10_q1",
+      "studentId": "usr_student_4",
+      "score": 14,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_20",
+      "ledgerId": "ldg_2",
+      "columnId": "col_eng10_es",
+      "studentId": "usr_student_4",
+      "score": 21,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_21",
+      "ledgerId": "ldg_2",
+      "columnId": "col_eng10_mid",
+      "studentId": "usr_student_4",
+      "score": 36,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_22",
+      "ledgerId": "ldg_3",
+      "columnId": "col_sci08_q1",
+      "studentId": "usr_student_2",
+      "score": 16,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_23",
+      "ledgerId": "ldg_3",
+      "columnId": "col_sci08_lab",
+      "studentId": "usr_student_2",
+      "score": 21,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_24",
+      "ledgerId": "ldg_3",
+      "columnId": "col_sci08_asg",
+      "studentId": "usr_student_2",
+      "score": 20,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_25",
+      "ledgerId": "ldg_3",
+      "columnId": "col_sci08_mid",
+      "studentId": "usr_student_2",
+      "score": 40,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_26",
+      "ledgerId": "ldg_3",
+      "columnId": "col_sci08_q1",
+      "studentId": "usr_student_5",
+      "score": 19,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_27",
+      "ledgerId": "ldg_3",
+      "columnId": "col_sci08_lab",
+      "studentId": "usr_student_5",
+      "score": 24,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_28",
+      "ledgerId": "ldg_3",
+      "columnId": "col_sci08_asg",
+      "studentId": "usr_student_5",
+      "score": 23,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_29",
+      "ledgerId": "ldg_3",
+      "columnId": "col_sci08_mid",
+      "studentId": "usr_student_5",
+      "score": 47,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_30",
+      "ledgerId": "ldg_4",
+      "columnId": "col_eng08_q1",
+      "studentId": "usr_student_2",
+      "score": 17,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_31",
+      "ledgerId": "ldg_4",
+      "columnId": "col_eng08_mid",
+      "studentId": "usr_student_2",
+      "score": 41,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_32",
+      "ledgerId": "ldg_4",
+      "columnId": "col_eng08_q1",
+      "studentId": "usr_student_5",
+      "score": 18,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+      "id": "le_33",
+      "ledgerId": "ldg_4",
+      "columnId": "col_eng08_mid",
+      "studentId": "usr_student_5",
+      "score": 45,
+      "updatedAt": "2026-12-20T09:00:00.000Z"
+    }
+  ],
+  "tests": [
+    {
+      "id": "tst_quizizz_visual_10",
+      "title": "Visual Mastery Quizizz Challenge: Science, Math & World Heritage",
+      "subjectId": "sub_phy10",
+      "subjectCode": "STEM-10",
+      "subjectName": "Integrated STEM & Visual Reasoning",
+      "sectionId": "sec_g10_a",
+      "sectionLabel": "Grade 10 — O-Level · Cedar (A)",
+      "gradeName": "Grade 10 — O-Level",
+      "teacherId": "usr_teacher_1",
+      "teacherName": "Dr. Hannah Brooks",
+      "termName": "Autumn Term 2026",
+      "topic": "Visual Recognition across Biology, Physics, Astronomy, Geography & Logic",
+      "difficulty": "MEDIUM",
+      "testFormat": "QUIZIZZ_VISUAL",
+      "instructions": "Examine each high-resolution diagram carefully and choose the best answer. Use keys 1–4 for fast selection and flag any item to revisit before submitting.",
+      "durationMinutes": 20,
+      "totalMarks": 20,
+      "status": "PUBLISHED",
+      "isAiAssisted": false,
+      "resultsReleased": false,
+      "createdAt": "2026-12-21T08:00:00.000Z",
+      "updatedAt": "2026-12-21T08:00:00.000Z",
+      "questions": [
+        {
+          "id": "qv_1",
+          "orderIndex": 1,
+          "questionType": "MCQ",
+          "subjectTag": "Biology",
+          "imageUrl": "visual://plant_cell",
+          "imageCaption": "Cutaway view of a eukaryotic plant cell.",
+          "prompt": "In the plant cell cutaway shown above, which bright green disc-stacked organelle captures sunlight to synthesize glucose via photosynthesis?",
+          "options": [
+            "Chloroplast",
+            "Central Vacuole",
+            "Golgi Apparatus",
+            "Mitochondrion"
+          ],
+          "correctAnswer": "Chloroplast",
+          "hint": "Look for the green oval organelles containing stacked thylakoid grana.",
+          "explanation": "Chloroplasts contain chlorophyll pigments inside thylakoid stacks that convert light energy into chemical energy.",
+          "gradingRubric": "Exact match: Chloroplast (2 marks).",
+          "maxMarks": 2
+        },
+        {
+          "id": "qv_2",
+          "orderIndex": 2,
+          "questionType": "MCQ",
+          "subjectTag": "Human Biology",
+          "imageUrl": "visual://human_heart",
+          "imageCaption": "Anatomical cross-section of the human heart.",
+          "prompt": "Which large red arched blood vessel at the top of this heart diagram pumps oxygenated blood from the left ventricle to the entire systemic circulation?",
+          "options": [
+            "Aorta",
+            "Superior Vena Cava",
+            "Pulmonary Artery",
+            "Coronary Sinus"
+          ],
+          "correctAnswer": "Aorta",
+          "hint": "It is the thickest-walled arterial arch leaving the left side of the heart.",
+          "explanation": "The aorta carries oxygen-rich blood under high pressure from the left ventricle to the body.",
+          "gradingRubric": "Exact match: Aorta (2 marks).",
+          "maxMarks": 2
+        },
+        {
+          "id": "qv_3",
+          "orderIndex": 3,
+          "questionType": "MCQ",
+          "subjectTag": "Astronomy",
+          "imageUrl": "visual://solar_system",
+          "imageCaption": "Planetary order and orbital belts of the Solar System.",
+          "prompt": "Observe the asteroid belt separating the inner rocky planets from the outer gas giants. Between which two planets is this belt located?",
+          "options": [
+            "Mars and Jupiter",
+            "Earth and Mars",
+            "Jupiter and Saturn",
+            "Venus and Earth"
+          ],
+          "correctAnswer": "Mars and Jupiter",
+          "hint": "Count outward from the Sun: Mercury (1), Venus (2), Earth (3), Mars (4), then the belt.",
+          "explanation": "The main asteroid belt orbits between Mars (4th planet) and Jupiter (5th planet).",
+          "gradingRubric": "Exact match: Mars and Jupiter (2 marks).",
+          "maxMarks": 2
+        },
+        {
+          "id": "qv_4",
+          "orderIndex": 4,
+          "questionType": "MCQ",
+          "subjectTag": "Earth Science",
+          "imageUrl": "visual://water_cycle",
+          "imageCaption": "Hydrological exchange between ocean, atmosphere, mountains, and aquifers.",
+          "prompt": "Which process shown rising as pale mist above the sunlit ocean converts liquid seawater into atmospheric water vapor?",
+          "options": [
+            "Evaporation",
+            "Precipitation",
+            "Infiltration",
+            "Sublimation"
+          ],
+          "correctAnswer": "Evaporation",
+          "hint": "Solar thermal energy heats the surface water until molecules escape as gas.",
+          "explanation": "Evaporation drives roughly 86% of global atmospheric moisture from ocean surfaces.",
+          "gradingRubric": "Exact match: Evaporation (2 marks).",
+          "maxMarks": 2
+        },
+        {
+          "id": "qv_5",
+          "orderIndex": 5,
+          "questionType": "MCQ",
+          "subjectTag": "World History",
+          "imageUrl": "visual://world_landmarks",
+          "imageCaption": "Old Kingdom royal monuments along the Giza Plateau.",
+          "prompt": "Built near the Nile Delta during Egypt’s Old Kingdom, which pharaoh commissioned the largest pyramid shown at the center of this plateau?",
+          "options": [
+            "Pharaoh Khufu",
+            "Pharaoh Tutankhamun",
+            "Emperor Augustus",
+            "Emperor Shah Jahan"
+          ],
+          "correctAnswer": "Pharaoh Khufu",
+          "hint": "This Fourth Dynasty ruler is also known by the Greek name Cheops.",
+          "explanation": "The Great Pyramid of Giza was constructed around 2570 BCE as the tomb of Pharaoh Khufu.",
+          "gradingRubric": "Exact match: Pharaoh Khufu (2 marks).",
+          "maxMarks": 2
+        },
+        {
+          "id": "qv_6",
+          "orderIndex": 6,
+          "questionType": "MCQ",
+          "subjectTag": "Lab Optics",
+          "imageUrl": "visual://microscope",
+          "imageCaption": "Compound binocular optical laboratory microscope.",
+          "prompt": "If the eyepiece lens magnifies 10× and the selected brass objective lens on the revolving nosepiece magnifies 40×, what is the total specimen magnification?",
+          "options": [
+            "400×",
+            "50×",
+            "40×",
+            "4,000×"
+          ],
+          "correctAnswer": "400×",
+          "hint": "Total magnification equals eyepiece power multiplied by objective power.",
+          "explanation": "10× ocular magnification × 40× objective lens = 400× total magnification.",
+          "gradingRubric": "Exact match: 400× (2 marks).",
+          "maxMarks": 2
+        },
+        {
+          "id": "qv_7",
+          "orderIndex": 7,
+          "questionType": "MCQ",
+          "subjectTag": "Physics",
+          "imageUrl": "svg://electric_circuit",
+          "imageCaption": "DC circuit featuring two identical 6 Ω resistors wired in parallel.",
+          "prompt": "In the circuit schematic above, two 6 Ω resistors (R₁ and R₂) are connected in parallel. What is their combined equivalent resistance?",
+          "options": [
+            "3 Ω",
+            "12 Ω",
+            "6 Ω",
+            "1.5 Ω"
+          ],
+          "correctAnswer": "3 Ω",
+          "hint": "Use 1/R_eq = 1/R₁ + 1/R₂ for parallel branches.",
+          "explanation": "1/R_eq = 1/6 + 1/6 = 2/6 = 1/3, so R_eq = 3 Ω.",
+          "gradingRubric": "Exact match: 3 Ω (2 marks).",
+          "maxMarks": 2
+        },
+        {
+          "id": "qv_8",
+          "orderIndex": 8,
+          "questionType": "MCQ",
+          "subjectTag": "Physics Optics",
+          "imageUrl": "svg://prism_refraction",
+          "imageCaption": "Dispersion of white light through an equilateral glass prism.",
+          "prompt": "Examine the emerging visible spectrum. Which color of light bends (refracts) the MOST because it travels slowest in glass?",
+          "options": [
+            "Violet",
+            "Red",
+            "Yellow",
+            "Orange"
+          ],
+          "correctAnswer": "Violet",
+          "hint": "Shorter wavelengths experience a higher refractive index in optical glass.",
+          "explanation": "Violet light has the shortest wavelength in the visible spectrum and therefore undergoes maximum refraction.",
+          "gradingRubric": "Exact match: Violet (2 marks).",
+          "maxMarks": 2
+        },
+        {
+          "id": "qv_9",
+          "orderIndex": 9,
+          "questionType": "MCQ",
+          "subjectTag": "Mathematics",
+          "imageUrl": "svg://quadratic_graph",
+          "imageCaption": "Coordinate plot of f(x) = x² − 4x + 3 with symmetry axis.",
+          "prompt": "From the parabola f(x) = x² − 4x + 3 plotted above, what are the coordinates of the minimum turning point (red vertex dot)?",
+          "options": [
+            "(2, −1)",
+            "(1, 0)",
+            "(0, 3)",
+            "(3, −1)"
+          ],
+          "correctAnswer": "(2, −1)",
+          "hint": "Find x = −b / 2a along the dashed gold axis of symmetry, then substitute into f(x).",
+          "explanation": "At x = 2, f(2) = 4 − 8 + 3 = −1, placing the vertex at (2, −1).",
+          "gradingRubric": "Exact match: (2, −1) (2 marks).",
+          "maxMarks": 2
+        },
+        {
+          "id": "qv_10",
+          "orderIndex": 10,
+          "questionType": "MCQ",
+          "subjectTag": "Computer Science",
+          "imageUrl": "svg://binary_logic_gates",
+          "imageCaption": "Combinational logic diagram with inputs A=1, B=0, C=0.",
+          "prompt": "Trace the binary signals A = 1, B = 0, and C = 0 through the AND, NOT, and OR gates above. What is the final output value Y?",
+          "options": [
+            "1",
+            "0",
+            "Undefined",
+            "2"
+          ],
+          "correctAnswer": "1",
+          "hint": "Evaluate (A AND B) first, then (NOT C), then combine both with OR.",
+          "explanation": "(1 AND 0) = 0, while (NOT 0) = 1. Finally, (0 OR 1) = 1.",
+          "gradingRubric": "Exact match: 1 (2 marks).",
+          "maxMarks": 2
+        }
+      ]
+    },
+    {
+      "id": "tst_image_labeling_10",
+      "title": "Diagram Labeling & Visual Short-Answer Lab (10 Illustrated Plates)",
+      "subjectId": "sub_phy10",
+      "subjectCode": "LAB-10",
+      "subjectName": "Visual Sciences, Geography & Engineering Diagrams",
+      "sectionId": "sec_g10_a",
+      "sectionLabel": "Grade 10 — O-Level · Cedar (A)",
+      "gradeName": "Grade 10 — O-Level",
+      "teacherId": "usr_teacher_1",
+      "teacherName": "Dr. Hannah Brooks",
+      "termName": "Autumn Term 2026",
+      "topic": "Interactive Diagram Labeling across Cell Biology, Anatomy, Geology, Optics & Economics",
+      "difficulty": "MEDIUM",
+      "testFormat": "IMAGE_LABELING",
+      "instructions": "Click each glowing pin (A, B, C) on the diagram and type the exact scientific, mathematical, or geographic label in the matching box. Spelling clarity matters.",
+      "durationMinutes": 25,
+      "totalMarks": 30,
+      "status": "PUBLISHED",
+      "isAiAssisted": false,
+      "resultsReleased": false,
+      "createdAt": "2026-12-21T08:00:00.000Z",
+      "updatedAt": "2026-12-21T08:00:00.000Z",
+      "questions": [
+        {
+          "id": "ql_1",
+          "orderIndex": 1,
+          "questionType": "IMAGE_LABEL",
+          "subjectTag": "Biology",
+          "imageUrl": "visual://plant_cell",
+          "imageCaption": "Plate 1 — Eukaryotic Plant Cell Structure.",
+          "prompt": "Identify the three organelles pinned A, B, and C on this plant cell diagram.",
+          "labelPoints": [
+            {
+              "id": "lp_1a",
+              "marker": "A",
+              "x": 58,
+              "y": 24,
+              "expectedLabel": "Nucleus"
+            },
+            {
+              "id": "lp_1b",
+              "marker": "B",
+              "x": 43,
+              "y": 50,
+              "expectedLabel": "Central Vacuole"
+            },
+            {
+              "id": "lp_1c",
+              "marker": "C",
+              "x": 30,
+              "y": 27,
+              "expectedLabel": "Chloroplast"
+            }
+          ],
+          "correctAnswer": "A: Nucleus | B: Central Vacuole | C: Chloroplast",
+          "hint": "A stores DNA, B regulates turgor pressure, and C performs photosynthesis.",
+          "gradingRubric": "1 mark each for accurate identification of A (Nucleus), B (Central Vacuole), and C (Chloroplast).",
+          "maxMarks": 3
+        },
+        {
+          "id": "ql_2",
+          "orderIndex": 2,
+          "questionType": "IMAGE_LABEL",
+          "subjectTag": "Human Anatomy",
+          "imageUrl": "visual://human_heart",
+          "imageCaption": "Plate 2 — Mammalian Cardiac Chambers & Great Vessels.",
+          "prompt": "Label the three anatomical structures marked A, B, and C on the human heart.",
+          "labelPoints": [
+            {
+              "id": "lp_2a",
+              "marker": "A",
+              "x": 50,
+              "y": 18,
+              "expectedLabel": "Aorta"
+            },
+            {
+              "id": "lp_2b",
+              "marker": "B",
+              "x": 35,
+              "y": 50,
+              "expectedLabel": "Right Atrium"
+            },
+            {
+              "id": "lp_2c",
+              "marker": "C",
+              "x": 64,
+              "y": 68,
+              "expectedLabel": "Left Ventricle"
+            }
+          ],
+          "correctAnswer": "A: Aorta | B: Right Atrium | C: Left Ventricle",
+          "hint": "Remember anatomical left/right is reversed when viewing a diagram from the front.",
+          "gradingRubric": "1 mark each for A (Aorta), B (Right Atrium), C (Left Ventricle).",
+          "maxMarks": 3
+        },
+        {
+          "id": "ql_3",
+          "orderIndex": 3,
+          "questionType": "IMAGE_LABEL",
+          "subjectTag": "Astronomy",
+          "imageUrl": "visual://solar_system",
+          "imageCaption": "Plate 3 — Planetary Arrangement in the Solar System.",
+          "prompt": "Name the three celestial bodies pinned A, B, and C along the orbital plane.",
+          "labelPoints": [
+            {
+              "id": "lp_3a",
+              "marker": "A",
+              "x": 36,
+              "y": 50,
+              "expectedLabel": "Earth"
+            },
+            {
+              "id": "lp_3b",
+              "marker": "B",
+              "x": 59,
+              "y": 50,
+              "expectedLabel": "Jupiter"
+            },
+            {
+              "id": "lp_3c",
+              "marker": "C",
+              "x": 75,
+              "y": 49,
+              "expectedLabel": "Saturn"
+            }
+          ],
+          "correctAnswer": "A: Earth | B: Jupiter | C: Saturn",
+          "hint": "A is the third planet (blue oceans), B is the largest banded planet, C has prominent golden rings.",
+          "gradingRubric": "1 mark each for Earth, Jupiter, and Saturn.",
+          "maxMarks": 3
+        },
+        {
+          "id": "ql_4",
+          "orderIndex": 4,
+          "questionType": "IMAGE_LABEL",
+          "subjectTag": "Geography",
+          "imageUrl": "visual://water_cycle",
+          "imageCaption": "Plate 4 — Hydrological Cycle Processes.",
+          "prompt": "Label the three stages of the water cycle indicated by pins A, B, and C.",
+          "labelPoints": [
+            {
+              "id": "lp_4a",
+              "marker": "A",
+              "x": 82,
+              "y": 48,
+              "expectedLabel": "Evaporation"
+            },
+            {
+              "id": "lp_4b",
+              "marker": "B",
+              "x": 67,
+              "y": 21,
+              "expectedLabel": "Condensation"
+            },
+            {
+              "id": "lp_4c",
+              "marker": "C",
+              "x": 24,
+              "y": 26,
+              "expectedLabel": "Precipitation"
+            }
+          ],
+          "correctAnswer": "A: Evaporation | B: Condensation | C: Precipitation",
+          "hint": "A rises from sea, B forms clouds, C falls as rain over the mountains.",
+          "gradingRubric": "1 mark each for Evaporation, Condensation, and Precipitation.",
+          "maxMarks": 3
+        },
+        {
+          "id": "ql_5",
+          "orderIndex": 5,
+          "questionType": "IMAGE_LABEL",
+          "subjectTag": "Lab Skills",
+          "imageUrl": "visual://microscope",
+          "imageCaption": "Plate 5 — Compound Optical Microscope Parts.",
+          "prompt": "Identify the three laboratory microscope parts tagged A, B, and C.",
+          "labelPoints": [
+            {
+              "id": "lp_5a",
+              "marker": "A",
+              "x": 33,
+              "y": 18,
+              "expectedLabel": "Eyepiece"
+            },
+            {
+              "id": "lp_5b",
+              "marker": "B",
+              "x": 52,
+              "y": 39,
+              "expectedLabel": "Objective Lens"
+            },
+            {
+              "id": "lp_5c",
+              "marker": "C",
+              "x": 47,
+              "y": 52,
+              "expectedLabel": "Stage"
+            }
+          ],
+          "correctAnswer": "A: Eyepiece | B: Objective Lens | C: Stage",
+          "hint": "You look through A, rotate B to change power, and clamp the glass slide onto C.",
+          "gradingRubric": "1 mark each for Eyepiece (or Ocular Lens), Objective Lens, and Stage.",
+          "maxMarks": 3
+        },
+        {
+          "id": "ql_6",
+          "orderIndex": 6,
+          "questionType": "IMAGE_LABEL",
+          "subjectTag": "Geology",
+          "imageUrl": "svg://earth_layers",
+          "imageCaption": "Plate 6 — Concentric Internal Layers of Earth.",
+          "prompt": "Label the three geological strata marked A, B, and C in the cutaway wedge.",
+          "labelPoints": [
+            {
+              "id": "lp_6a",
+              "marker": "A",
+              "x": 58,
+              "y": 25,
+              "expectedLabel": "Mantle"
+            },
+            {
+              "id": "lp_6b",
+              "marker": "B",
+              "x": 57,
+              "y": 39,
+              "expectedLabel": "Outer Core"
+            },
+            {
+              "id": "lp_6c",
+              "marker": "C",
+              "x": 53,
+              "y": 46,
+              "expectedLabel": "Inner Core"
+            }
+          ],
+          "correctAnswer": "A: Mantle | B: Outer Core | C: Inner Core",
+          "hint": "Moving inward from the thin brown crust: semi-molten A, liquid metallic B, solid iron-nickel C.",
+          "gradingRubric": "1 mark each for Mantle, Outer Core, and Inner Core.",
+          "maxMarks": 3
+        },
+        {
+          "id": "ql_7",
+          "orderIndex": 7,
+          "questionType": "IMAGE_LABEL",
+          "subjectTag": "Physics",
+          "imageUrl": "svg://electric_circuit",
+          "imageCaption": "Plate 7 — Standard Electrical Circuit Symbols.",
+          "prompt": "Identify the three electrical components pinned A, B, and C.",
+          "labelPoints": [
+            {
+              "id": "lp_7a",
+              "marker": "A",
+              "x": 32,
+              "y": 23,
+              "expectedLabel": "Switch"
+            },
+            {
+              "id": "lp_7b",
+              "marker": "B",
+              "x": 44,
+              "y": 75,
+              "expectedLabel": "Ammeter"
+            },
+            {
+              "id": "lp_7c",
+              "marker": "C",
+              "x": 67,
+              "y": 75,
+              "expectedLabel": "Lamp"
+            }
+          ],
+          "correctAnswer": "A: Switch | B: Ammeter | C: Lamp",
+          "hint": "A opens/closes the loop, B measures current in amperes, and C emits light.",
+          "gradingRubric": "1 mark each for Switch, Ammeter, and Lamp (or Bulb).",
+          "maxMarks": 3
+        },
+        {
+          "id": "ql_8",
+          "orderIndex": 8,
+          "questionType": "IMAGE_LABEL",
+          "subjectTag": "Biology Optics",
+          "imageUrl": "svg://human_eye",
+          "imageCaption": "Plate 8 — Optical Pathway of the Human Eye.",
+          "prompt": "Label the three eye structures indicated by pins A, B, and C.",
+          "labelPoints": [
+            {
+              "id": "lp_8a",
+              "marker": "A",
+              "x": 38,
+              "y": 50,
+              "expectedLabel": "Lens"
+            },
+            {
+              "id": "lp_8b",
+              "marker": "B",
+              "x": 70,
+              "y": 50,
+              "expectedLabel": "Retina"
+            },
+            {
+              "id": "lp_8c",
+              "marker": "C",
+              "x": 82,
+              "y": 50,
+              "expectedLabel": "Optic Nerve"
+            }
+          ],
+          "correctAnswer": "A: Lens | B: Retina | C: Optic Nerve",
+          "hint": "A focuses light, B is the photoreceptor screen at the back, and C sends signals to the brain.",
+          "gradingRubric": "1 mark each for Lens, Retina, and Optic Nerve.",
+          "maxMarks": 3
+        },
+        {
+          "id": "ql_9",
+          "orderIndex": 9,
+          "questionType": "IMAGE_LABEL",
+          "subjectTag": "Earth Science",
+          "imageUrl": "svg://volcano_anatomy",
+          "imageCaption": "Plate 9 — Cross-Section of a Composite Stratovolcano.",
+          "prompt": "Name the three volcanic features marked A, B, and C.",
+          "labelPoints": [
+            {
+              "id": "lp_9a",
+              "marker": "A",
+              "x": 50,
+              "y": 18,
+              "expectedLabel": "Ash Cloud"
+            },
+            {
+              "id": "lp_9b",
+              "marker": "B",
+              "x": 50,
+              "y": 56,
+              "expectedLabel": "Main Vent"
+            },
+            {
+              "id": "lp_9c",
+              "marker": "C",
+              "x": 50,
+              "y": 90,
+              "expectedLabel": "Magma Chamber"
+            }
+          ],
+          "correctAnswer": "A: Ash Cloud | B: Main Vent | C: Magma Chamber",
+          "hint": "Molten rock rises from reservoir C through central conduit B and erupts into plume A.",
+          "gradingRubric": "1 mark each for Ash Cloud/Plume, Main Vent/Conduit, and Magma Chamber.",
+          "maxMarks": 3
+        },
+        {
+          "id": "ql_10",
+          "orderIndex": 10,
+          "questionType": "IMAGE_LABEL",
+          "subjectTag": "Chemistry",
+          "imageUrl": "svg://atom_bohr",
+          "imageCaption": "Plate 10 — Bohr Shell Representation of a Carbon-12 Atom.",
+          "prompt": "Identify the atomic regions/particles marked A, B, and C.",
+          "labelPoints": [
+            {
+              "id": "lp_10a",
+              "marker": "A",
+              "x": 50,
+              "y": 50,
+              "expectedLabel": "Nucleus"
+            },
+            {
+              "id": "lp_10b",
+              "marker": "B",
+              "x": 50,
+              "y": 28,
+              "expectedLabel": "Inner Electron"
+            },
+            {
+              "id": "lp_10c",
+              "marker": "C",
+              "x": 71,
+              "y": 50,
+              "expectedLabel": "Valence Electron"
+            }
+          ],
+          "correctAnswer": "A: Nucleus | B: Inner Electron | C: Valence Electron",
+          "hint": "A holds protons and neutrons; B sits in the first shell; C sits in the outermost bonding shell.",
+          "gradingRubric": "1 mark each for Nucleus, Inner/Core Electron, and Valence/Outer Electron.",
+          "maxMarks": 3
+        }
+      ]
+    },
+    {
+      "id": "tst_long_comprehensive_10",
+      "title": "Comprehensive Long-Answer Paper: Mathematics, Science, Social Studies & Extra",
+      "subjectId": "sub_mth10",
+      "subjectCode": "EXAM-10",
+      "subjectName": "Interdisciplinary Honors Examination",
+      "sectionId": "sec_g10_a",
+      "sectionLabel": "Grade 10 — O-Level · Cedar (A)",
+      "gradeName": "Grade 10 — O-Level",
+      "teacherId": "usr_teacher_1",
+      "teacherName": "Dr. Hannah Brooks",
+      "termName": "Autumn Term 2026",
+      "topic": "Structured Problem Solving in Mathematics, Science, Social Studies, Economics & CS",
+      "difficulty": "HARD",
+      "testFormat": "LONG_ANALYTICAL",
+      "instructions": "Provide well-structured, step-by-step derivations or analytical paragraphs. Use the built-in Math/Science Symbol Toolbar (², √, π, Δ, θ, →) where needed. Each question carries 8 marks.",
+      "durationMinutes": 60,
+      "totalMarks": 80,
+      "status": "PUBLISHED",
+      "isAiAssisted": false,
+      "resultsReleased": false,
+      "createdAt": "2026-12-21T08:00:00.000Z",
+      "updatedAt": "2026-12-21T08:00:00.000Z",
+      "questions": [
+        {
+          "id": "qlong_1",
+          "orderIndex": 1,
+          "questionType": "LONG_ESSAY",
+          "subjectTag": "Mathematics",
+          "imageUrl": "svg://quadratic_graph",
+          "imageCaption": "Reference Exhibit 1 — Parabola f(x) = x² − 4x + 3.",
+          "prompt": "[Mathematics · Quadratic Analysis] Given f(x) = x² − 4x + 3: (a) Rewrite f(x) in vertex form a(x − h)² + k by completing the square. (b) Determine the x-intercepts, y-intercept, and line of symmetry. (c) If the graph is translated 3 units up and 2 units left to form g(x), write the simplified equation of g(x) and state whether g(x) has real roots (prove using the discriminant Δ = b² − 4ac).",
+          "correctAnswer": "(a) f(x) = (x − 2)² − 1. (b) Roots at x = 1 and x = 3; y-intercept (0, 3); symmetry axis x = 2. (c) Shifting left 2 replaces x with (x + 2) and up 3 adds 3: g(x) = (x + 2 − 2)² − 1 + 3 = x² + 2. Discriminant Δ = 0² − 4(1)(2) = −8 < 0, therefore g(x) has no real roots.",
+          "gradingRubric": "2 marks for vertex form; 2 marks for roots/intercepts/symmetry; 2 marks for transformed equation g(x) = x² + 2; 2 marks for discriminant proof.",
+          "maxMarks": 8
+        },
+        {
+          "id": "qlong_2",
+          "orderIndex": 2,
+          "questionType": "LONG_ESSAY",
+          "subjectTag": "Mathematics",
+          "imageUrl": "svg://geometry_circle",
+          "imageCaption": "Reference Exhibit 2 — Circle O with radius r = 8 cm and tangent at T.",
+          "prompt": "[Mathematics · Circle Theorems & Mensuration] In the circle of radius r = 8 cm with center O, angle QPT = 42° where P, Q, and T lie on the circumference and the green line is tangent at T. (a) Calculate central angle QOT and justify using the Inscribed Angle Theorem. (b) Find the length of minor arc QT and the area of sector OQT (leave answers in terms of π and to 1 decimal place). (c) Explain why angle OTR = 90° and compute the distance from O to a point S on the tangent 15 cm from T.",
+          "correctAnswer": "(a) Central angle QOT = 2 × 42° = 84° (angle at center is twice angle at circumference subtended by same arc). (b) Arc length = (84/360) × 2π(8) = (56/15)π ≈ 11.7 cm; Sector area = (84/360) × π(8²) = (224/15)π ≈ 46.9 cm². (c) A radius drawn to a point of tangency is perpendicular to the tangent (90°). By Pythagoras, OS = √(8² + 15²) = √289 = 17 cm.",
+          "gradingRubric": "2 marks for central angle + theorem statement; 3 marks for arc length and sector area; 3 marks for tangent perpendicularity + 17 cm Pythagoras calculation.",
+          "maxMarks": 8
+        },
+        {
+          "id": "qlong_3",
+          "orderIndex": 3,
+          "questionType": "LONG_ESSAY",
+          "subjectTag": "Mathematics",
+          "prompt": "[Mathematics · Linear Programming & Rates] A school robotics workshop builds two kits: Rover-A requires 2 hours of assembly and 1 hour of coding ($45 profit), while Drone-B requires 1 hour of assembly and 3 hours of coding ($65 profit). Weekly limits are 40 assembly hours and 45 coding hours. (a) Write all linear inequalities for x (Rover-A) and y (Drone-B). (b) Find the intersection vertex of the two resource constraints algebraically. (c) Evaluate total profit P = 45x + 65y at every feasible corner point to recommend the optimal weekly production plan.",
+          "correctAnswer": "(a) 2x + y ≤ 40, x + 3y ≤ 45, x ≥ 0, y ≥ 0. (b) Solving 2x + y = 40 and x + 3y = 45: from first, y = 40 − 2x → x + 3(40 − 2x) = 45 → −5x = −75 → x = 15, y = 10. (c) Corner points: (0,0) → $0; (20,0) → $900; (0,15) → $975; (15,10) → 45(15) + 65(10) = 675 + 650 = $1,325. Optimal plan: 15 Rover-A and 10 Drone-B kits.",
+          "gradingRubric": "2 marks for constraints; 3 marks for solving intersection (15, 10); 3 marks for evaluating all vertices and identifying $1,325 maximum.",
+          "maxMarks": 8
+        },
+        {
+          "id": "qlong_4",
+          "orderIndex": 4,
+          "questionType": "LONG_ESSAY",
+          "subjectTag": "Science · Physics",
+          "imageUrl": "svg://electric_circuit",
+          "imageCaption": "Reference Exhibit 4 — 12V DC Mixed Circuit with R₁ = 6 Ω, R₂ = 6 Ω, and Lamp (R = 3 Ω).",
+          "prompt": "[Science · Physics Electricity] Suppose the lamp in the schematic above has a steady resistance of 3 Ω and the switch is closed. (a) Compute the total equivalent resistance of the entire circuit. (b) Calculate the ammeter reading (total current I) using Ohm’s Law. (c) Determine the voltage drop across the parallel resistor bank vs. the lamp, and compute the total electrical power dissipated by the circuit (P = VI).",
+          "correctAnswer": "(a) Parallel bank R_p = (6×6)/(6+6) = 3 Ω. Total series resistance R_total = R_p + R_lamp = 3 + 3 = 6 Ω. (b) I = V / R_total = 12 / 6 = 2.0 A. (c) Voltage across parallel bank = I × R_p = 2 × 3 = 6 V; voltage across lamp = 2 × 3 = 6 V. Total power P = 12 V × 2 A = 24 W.",
+          "gradingRubric": "2 marks for total resistance (6 Ω); 2 marks for total current (2 A); 2 marks for voltage split (6 V each); 2 marks for power calculation (24 W).",
+          "maxMarks": 8
+        },
+        {
+          "id": "qlong_5",
+          "orderIndex": 5,
+          "questionType": "LONG_ESSAY",
+          "subjectTag": "Science · Biology",
+          "imageUrl": "svg://food_web",
+          "imageCaption": "Reference Exhibit 5 — Trophic Energy Pyramid (10% Rule).",
+          "prompt": "[Science · Ecology & Energy Transfer] Refer to the ecological energy pyramid above. (a) Explain why approximately 90% of energy is lost between each trophic level, citing at least three biological mechanisms. (b) Explain why terrestrial ecosystems rarely sustain more than four or five trophic levels. (c) Predict two cascading ecological consequences if a pesticide eliminates 80% of the primary consumers (grasshoppers and deer) in this food web.",
+          "correctAnswer": "(a) Energy is lost via cellular respiration (heat), unconsumed biomass (roots/bones), and egested/excreted waste. (b) Because only ~10% transfers upward, by level 5 available energy (<1 kJ) is too small to support a viable predator population. (c) Producer biomass surges initially due to reduced grazing while secondary consumers (frogs/foxes) suffer sharp population decline, cascading upward to apex predators (eagles).",
+          "gradingRubric": "3 marks for biological heat/respiration/waste mechanisms; 2 marks for trophic length limit explanation; 3 marks for bidirectional trophic cascade analysis.",
+          "maxMarks": 8
+        },
+        {
+          "id": "qlong_6",
+          "orderIndex": 6,
+          "questionType": "LONG_ESSAY",
+          "subjectTag": "Science · Chemistry",
+          "imageUrl": "svg://atom_bohr",
+          "imageCaption": "Reference Exhibit 6 — Carbon-12 Atomic Structure.",
+          "prompt": "[Science · Chemical Bonding & Isotopes] Using the Carbon-12 model shown: (a) Explain why carbon has a valency of 4 and forms strong covalent bonds rather than ionic C⁴⁺ or C⁴⁻ ions. (b) Compare the structure and electrical conductivity of two carbon allotropes: diamond and graphite. (c) Define an isotope and explain how Carbon-14 differs from Carbon-12 in subatomic composition and archaeological use.",
+          "correctAnswer": "(a) With 4 valence electrons, gaining or losing 4 electrons requires excessive ionization/electron-repulsion energy, so carbon shares 4 pairs covalently. (b) Diamond has a rigid 3D tetrahedral network with no free electrons (insulator, extremely hard); graphite has layered hexagonal sheets with delocalized π-electrons (conducts electricity, soft/lubricating). (c) Isotopes share proton number (6) but differ in neutrons: Carbon-14 has 8 neutrons vs 6 in C-12, and its radioactive decay enables radiocarbon dating of organic artifacts.",
+          "gradingRubric": "2 marks for covalent bonding energy argument; 3 marks for diamond vs graphite bonding/conductivity; 3 marks for C-14 neutron count and radiocarbon dating.",
+          "maxMarks": 8
+        },
+        {
+          "id": "qlong_7",
+          "orderIndex": 7,
+          "questionType": "LONG_ESSAY",
+          "subjectTag": "Social Studies · History",
+          "imageUrl": "svg://silk_road_trade",
+          "imageCaption": "Reference Exhibit 7 — Overland Silk Road & Maritime Spice Corridors.",
+          "prompt": "[Social Studies · World History] Examine the trade map above. (a) Beyond luxury goods like silk and spices, analyze three major cultural, scientific, or technological exchanges transmitted along the Silk Road between East Asia, the Islamic Golden Age, and Europe. (b) Explain how geography (monsoon winds vs. mountain passes) shaped the rise of Indian Ocean maritime ports relative to overland caravans. (c) Evaluate one unintended negative consequence of intensified Eurasian connectivity in the 14th century.",
+          "correctAnswer": "(a) Papermaking and printing moved westward from China; algebraic notation, optics, and astronomy flowed through Baghdad and Samarkand; Buddhism, Islam, and artistic motifs spread across regions. (b) Predictable seasonal monsoon winds allowed larger bulk cargoes (timber, grain, porcelain) faster and cheaper by sea than camel caravans crossing deserts and high mountain passes. (c) Rapid transmission of bubonic plague (Black Death) along trade ports and caravan routes devastated Eurasian populations and transformed feudal labor systems.",
+          "gradingRubric": "3 marks for three specific cultural/scientific exchanges; 3 marks for monsoon vs overland geography comparison; 2 marks for Black Death/economic impact.",
+          "maxMarks": 8
+        },
+        {
+          "id": "qlong_8",
+          "orderIndex": 8,
+          "questionType": "LONG_ESSAY",
+          "subjectTag": "Social Studies · Economics",
+          "imageUrl": "svg://supply_demand",
+          "imageCaption": "Reference Exhibit 8 — Rightward Demand Shift from D₁ to D₂.",
+          "prompt": "[Social Studies · Economics & Civics] Using the Supply & Demand diagram above: (a) Identify two non-price determinants that could cause the demand curve for electric bicycles to shift rightward from D₁ to D₂. (b) Trace how the market adjusts from original equilibrium E₁ (P₁, Q₁) to new equilibrium E₂, explaining why a temporary shortage occurs at price P₁. (c) Discuss one government fiscal policy (subsidy or tax) that could shift supply S₁ rightward to make green transit more affordable.",
+          "correctAnswer": "(a) Higher fuel prices for cars (substitute good), rising household incomes, or greater environmental awareness. (b) At P₁ under D₂, quantity demanded exceeds quantity supplied (shortage), bidding prices upward until equilibrium settles at higher price P₂ and higher quantity Q₂ (E₂). (c) A per-unit production subsidy or green R&D tax credit lowers manufacturers’ marginal costs, shifting S₁ rightward and reducing equilibrium price while expanding adoption.",
+          "gradingRubric": "2 marks for valid non-price demand shifters; 3 marks for shortage and price-mechanism adjustment to E₂; 3 marks for policy impact on supply S₁.",
+          "maxMarks": 8
+        },
+        {
+          "id": "qlong_9",
+          "orderIndex": 9,
+          "questionType": "LONG_ESSAY",
+          "subjectTag": "Extra · Geography & Climate",
+          "imageUrl": "visual://water_cycle",
+          "imageCaption": "Reference Exhibit 9 — Watershed, Surface Runoff & Aquifer Recharge.",
+          "prompt": "[Extra · Environmental Geography] Refer to the hydrological cutaway above. (a) Contrast how rapid urbanization (impervious asphalt and concrete) alters surface runoff versus aquifer infiltration during heavy storms. (b) Explain the difference between an unconfined aquifer and a confined aquifer in terms of recharge rate and contamination vulnerability. (c) Propose two practical urban engineering measures a city can adopt to restore natural groundwater recharge.",
+          "correctAnswer": "(a) Impervious pavements prevent rainwater percolation, sharply increasing flash surface runoff and flood peaks while starving groundwater tables. (b) Unconfined aquifers sit directly beneath permeable topsoil, recharging quickly but facing high risk from surface pollutants; confined aquifers are sealed beneath impermeable rock strata, recharging slowly from distant highlands but better protected. (c) Permeable paving stones, bioswales/rain gardens, and rainwater harvesting recharge wells.",
+          "gradingRubric": "3 marks for urbanization runoff vs infiltration analysis; 3 marks for unconfined vs confined comparison; 2 marks for two concrete sponge-city solutions.",
+          "maxMarks": 8
+        },
+        {
+          "id": "qlong_10",
+          "orderIndex": 10,
+          "questionType": "LONG_ESSAY",
+          "subjectTag": "Extra · Computer Science",
+          "imageUrl": "svg://binary_logic_gates",
+          "imageCaption": "Reference Exhibit 10 — Combinational Boolean Logic Circuit.",
+          "prompt": "[Extra · Computer Science & Digital Logic] Examine the logic circuit above with inputs A, B, and C. (a) Write the exact Boolean expression for output Y in terms of A, B, and C. (b) Construct the complete 8-row truth table for all combinations of (A, B, C) from 000 to 111. (c) Identify the exact input combinations for which output Y = 0 and explain a real-world safety alarm scenario where this circuit logic would be useful.",
+          "correctAnswer": "(a) Y = (A · B) + C̄ (i.e. (A AND B) OR (NOT C)). (b) Truth table: whenever C = 0, Y = 1 (4 rows: 000, 010, 100, 110); when C = 1, Y = 1 only if A=1 and B=1 (111); Y = 0 for 001, 011, and 101. (c) Y = 0 only when C = 1 and NOT(A AND B). Example: a lab fume-hood alarm triggers (Y=1) whenever the safety vent sensor fails (C=0) OR when both temperature (A) and gas (B) exceed thresholds simultaneously.",
+          "gradingRubric": "2 marks for Boolean expression Y = (A·B) + NOT C; 4 marks for accurate 8-row truth table; 2 marks for Y=0 cases and coherent real-world application.",
+          "maxMarks": 8
+        }
+      ]
+    },
+    {
+      "id": "tst_phy10_kinematics",
+      "title": "Unit 2 Assessment: Kinematics & Newton’s Laws",
+      "subjectId": "sub_phy10",
+      "subjectCode": "PHY-10",
+      "subjectName": "Physics & Experimental Mechanics",
+      "sectionId": "sec_g10_a",
+      "sectionLabel": "Grade 10 — O-Level · Cedar (A)",
+      "gradeName": "Grade 10 — O-Level",
+      "teacherId": "usr_teacher_1",
+      "teacherName": "Dr. Hannah Brooks",
+      "termName": "Autumn Term 2026",
+      "topic": "Kinematics, Velocity-Time Graphs & Newton’s Second Law",
+      "difficulty": "MEDIUM",
+      "instructions": "Attempt all questions clearly. Show SI units and intermediate reasoning for short-answer responses. Electronic calculators permitted.",
+      "durationMinutes": 30,
+      "totalMarks": 15,
+      "status": "PUBLISHED",
+      "isAiAssisted": true,
+      "resultsReleased": false,
+      "createdAt": "2026-12-15T10:00:00.000Z",
+      "updatedAt": "2026-12-18T11:30:00.000Z",
+      "questions": [
+        {
+          "id": "q_phy_1",
+          "orderIndex": 1,
+          "questionType": "MCQ",
+          "prompt": "What physical quantity is represented by the area under a velocity–time graph?",
+          "options": [
+            "Acceleration",
+            "Displacement",
+            "Net Force",
+            "Momentum"
+          ],
+          "correctAnswer": "Displacement",
+          "gradingRubric": "Exact match: Displacement (2 marks).",
+          "maxMarks": 2
+        },
+        {
+          "id": "q_phy_2",
+          "orderIndex": 2,
+          "questionType": "TRUE_FALSE",
+          "prompt": "An object moving at constant speed in a circular path has zero acceleration.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correctAnswer": "False",
+          "gradingRubric": "Exact match: False — direction of velocity continuously changes, producing centripetal acceleration (2 marks).",
+          "maxMarks": 2
+        },
+        {
+          "id": "q_phy_3",
+          "orderIndex": 3,
+          "questionType": "FILL_BLANK",
+          "prompt": "A 4 kg trolley experiences a net horizontal force of 12 N. Its acceleration is ____ m/s².",
+          "options": [],
+          "correctAnswer": "3",
+          "gradingRubric": "Award 2 marks for 3 or 3 m/s² using a = F / m = 12 / 4.",
+          "maxMarks": 2
+        },
+        {
+          "id": "q_phy_4",
+          "orderIndex": 4,
+          "questionType": "SHORT_ANSWER",
+          "prompt": "Explain, using Newton’s First and Second Laws, why wearing a seat belt reduces injury during a sudden vehicle stop.",
+          "options": [],
+          "correctAnswer": "By Newton’s First Law, a passenger tends to continue moving forward at constant velocity when the car decelerates abruptly. A seat belt applies a restraining force over a slightly longer stopping time, reducing peak deceleration and therefore lowering the impact force (F = ma = Δp/Δt) on the passenger.",
+          "gradingRubric": "2 marks for referencing inertia / Newton’s 1st Law (tendency to stay in motion); 2 marks for explaining increased stopping time / distance lowers deceleration; 1 mark for connecting smaller deceleration to smaller impact force via F = ma.",
+          "maxMarks": 5
+        },
+        {
+          "id": "q_phy_5",
+          "orderIndex": 5,
+          "questionType": "SHORT_ANSWER",
+          "prompt": "A cyclist accelerates uniformly from rest to 10 m/s in 5 seconds, then maintains constant velocity for 8 seconds. Calculate the total distance traveled.",
+          "options": [],
+          "correctAnswer": "Phase 1 (acceleration): d1 = 0.5 × 10 × 5 = 25 m. Phase 2 (constant velocity): d2 = 10 × 8 = 80 m. Total distance = 25 + 80 = 105 m.",
+          "gradingRubric": "1.5 marks for correct acceleration phase distance (25 m); 1.5 marks for constant velocity phase distance (80 m); 1 mark for final sum (105 m) with SI unit.",
+          "maxMarks": 4
+        }
+      ]
+    },
+    {
+      "id": "tst_eng10_rhetoric",
+      "title": "Rhetorical Analysis & Modern Prose Quiz",
+      "subjectId": "sub_eng10",
+      "subjectCode": "ENG-10",
+      "subjectName": "English Literature & Composition",
+      "sectionId": "sec_g10_a",
+      "sectionLabel": "Grade 10 — O-Level · Cedar (A)",
+      "gradeName": "Grade 10 — O-Level",
+      "teacherId": "usr_teacher_2",
+      "teacherName": "Tariq Mahmood",
+      "termName": "Autumn Term 2026",
+      "topic": "Ethos, Pathos, Logos & Unseen Prose Commentary",
+      "difficulty": "MEDIUM",
+      "instructions": "Answer concisely and support textual claims with precise terminology.",
+      "durationMinutes": 25,
+      "totalMarks": 10,
+      "status": "LOCKED",
+      "isAiAssisted": false,
+      "resultsReleased": true,
+      "createdAt": "2026-12-08T09:00:00.000Z",
+      "updatedAt": "2026-12-14T15:00:00.000Z",
+      "questions": [
+        {
+          "id": "q_eng_1",
+          "orderIndex": 1,
+          "questionType": "MCQ",
+          "prompt": "Which rhetorical appeal establishes the speaker’s credibility and moral authority?",
+          "options": [
+            "Ethos",
+            "Pathos",
+            "Logos",
+            "Anaphora"
+          ],
+          "correctAnswer": "Ethos",
+          "gradingRubric": "Exact match: Ethos (2 marks).",
+          "maxMarks": 2
+        },
+        {
+          "id": "q_eng_2",
+          "orderIndex": 2,
+          "questionType": "TRUE_FALSE",
+          "prompt": "Anaphora refers to the deliberate repetition of a word or phrase at the start of successive clauses.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correctAnswer": "True",
+          "gradingRubric": "Exact match: True (2 marks).",
+          "maxMarks": 2
+        },
+        {
+          "id": "q_eng_3",
+          "orderIndex": 3,
+          "questionType": "SHORT_ANSWER",
+          "prompt": "Briefly explain how contrasting short declarative sentences with long periodic sentences affects pacing in narrative prose.",
+          "options": [],
+          "correctAnswer": "Long periodic sentences build suspense, rhythm, and descriptive richness by delaying the main clause, whereas sudden short declarative sentences accelerate pacing and deliver sharp emotional or dramatic emphasis.",
+          "gradingRubric": "3 marks for explaining the suspense/accumulation effect of long periodic syntax; 3 marks for contrasting with the abrupt emphasis/pace shift of short declarative sentences.",
+          "maxMarks": 6
+        }
+      ]
+    },
+    {
+      "id": "tst_sci08_robotics",
+      "title": "Draft Quiz: Robotics Sensors & Control Loops",
+      "subjectId": "sub_sci08",
+      "subjectCode": "SCI-08",
+      "subjectName": "Integrated Sciences & Robotics",
+      "sectionId": "sec_g8_a",
+      "sectionLabel": "Grade 8 — Middle School · Oak (A)",
+      "gradeName": "Grade 8 — Middle School",
+      "teacherId": "usr_teacher_1",
+      "teacherName": "Dr. Hannah Brooks",
+      "termName": "Autumn Term 2026",
+      "topic": "Ultrasonic Sensors, Infrared Line Following & Feedback Loops",
+      "difficulty": "EASY",
+      "instructions": "Complete all questions independently. Diagrams may be described in text.",
+      "durationMinutes": 20,
+      "totalMarks": 9,
+      "status": "DRAFT",
+      "isAiAssisted": true,
+      "resultsReleased": false,
+      "createdAt": "2026-12-19T14:20:00.000Z",
+      "updatedAt": "2026-12-19T14:20:00.000Z",
+      "questions": [
+        {
+          "id": "q_sci_1",
+          "orderIndex": 1,
+          "questionType": "MCQ",
+          "prompt": "Which physical wave does an ultrasonic distance sensor emit to measure obstacles?",
+          "options": [
+            "High-frequency sound waves",
+            "Visible red light",
+            "Radio waves",
+            "X-rays"
+          ],
+          "correctAnswer": "High-frequency sound waves",
+          "gradingRubric": "Exact match: High-frequency sound waves (2 marks).",
+          "maxMarks": 2
+        },
+        {
+          "id": "q_sci_2",
+          "orderIndex": 2,
+          "questionType": "TRUE_FALSE",
+          "prompt": "A closed-loop control system uses sensor feedback to adjust actuator behavior continuously.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correctAnswer": "True",
+          "gradingRubric": "Exact match: True (2 marks).",
+          "maxMarks": 2
+        },
+        {
+          "id": "q_sci_3",
+          "orderIndex": 3,
+          "questionType": "SHORT_ANSWER",
+          "prompt": "Describe how an infrared line-following robot detects when it drifts off a dark tape track.",
+          "options": [],
+          "correctAnswer": "The IR emitter shines infrared light onto the floor. Dark tape absorbs most IR light while the light floor reflects it back to the photodiode; when reflected signal changes on one side sensor, the controller slows or reverses the opposite motor to steer back onto the line.",
+          "gradingRubric": "2 marks for IR reflection difference between dark line and light surface; 3 marks for feedback steering correction by motors.",
+          "maxMarks": 5
+        }
+      ]
+    }
+  ],
+  "testSubmissions": [
+    {
+      "id": "subm_clara_phy10",
+      "testId": "tst_phy10_kinematics",
+      "studentId": "usr_student_3",
+      "studentName": "Clara Bennett",
+      "rollNumber": "CS-26-1003",
+      "mode": "ONLINE",
+      "status": "SUBMITTED",
+      "startedAt": "2026-12-19T09:00:00.000Z",
+      "submittedAt": "2026-12-19T09:24:00.000Z",
+      "releasedAt": null,
+      "totalScore": 4,
+      "totalMarks": 15,
+      "percentage": 26.7,
+      "answers": [
+        {
+          "questionId": "q_phy_1",
+          "studentAnswer": "Displacement",
+          "isAutoGraded": true,
+          "teacherApprovedScore": 2,
+          "teacherFeedback": "Auto-graded MCQ (Correct).",
+          "approvedAt": "2026-12-19T09:24:00.000Z"
+        },
+        {
+          "questionId": "q_phy_2",
+          "studentAnswer": "False",
+          "isAutoGraded": true,
+          "teacherApprovedScore": 2,
+          "teacherFeedback": "Auto-graded True/False (Correct).",
+          "approvedAt": "2026-12-19T09:24:00.000Z"
+        },
+        {
+          "questionId": "q_phy_3",
+          "studentAnswer": "3 m/s²",
+          "isAutoGraded": false,
+          "teacherApprovedScore": null
+        },
+        {
+          "questionId": "q_phy_4",
+          "studentAnswer": "Because of inertia (Newton’s First Law), your body keeps moving forward when the car brakes hard. The seat belt stretches slightly to increase the time taken to stop, which lowers deceleration and reduces the force on your chest according to F = ma.",
+          "isAutoGraded": false,
+          "teacherApprovedScore": null
+        },
+        {
+          "questionId": "q_phy_5",
+          "studentAnswer": "First 5s triangle area = 1/2 * 5 * 10 = 25 m. Next 8s rectangle area = 8 * 10 = 80 m. Total distance = 105 m.",
+          "isAutoGraded": false,
+          "teacherApprovedScore": null
+        }
+      ]
+    },
+    {
+      "id": "subm_omar_phy10",
+      "testId": "tst_phy10_kinematics",
+      "studentId": "usr_student_4",
+      "studentName": "Omar Siddiqui",
+      "rollNumber": "CS-26-1004",
+      "mode": "ONLINE",
+      "status": "SUBMITTED",
+      "startedAt": "2026-12-19T09:05:00.000Z",
+      "submittedAt": "2026-12-19T09:29:00.000Z",
+      "releasedAt": null,
+      "totalScore": 2,
+      "totalMarks": 15,
+      "percentage": 13.3,
+      "answers": [
+        {
+          "questionId": "q_phy_1",
+          "studentAnswer": "Displacement",
+          "isAutoGraded": true,
+          "teacherApprovedScore": 2,
+          "teacherFeedback": "Auto-graded MCQ (Correct).",
+          "approvedAt": "2026-12-19T09:29:00.000Z"
+        },
+        {
+          "questionId": "q_phy_2",
+          "studentAnswer": "True",
+          "isAutoGraded": true,
+          "teacherApprovedScore": 0,
+          "teacherFeedback": "Auto-graded True/False (Incorrect — expected False).",
+          "approvedAt": "2026-12-19T09:29:00.000Z"
+        },
+        {
+          "questionId": "q_phy_3",
+          "studentAnswer": "3",
+          "isAutoGraded": false,
+          "teacherApprovedScore": null
+        },
+        {
+          "questionId": "q_phy_4",
+          "studentAnswer": "The seat belt stops you from hitting the windshield because your body keeps moving forward due to inertia.",
+          "isAutoGraded": false,
+          "teacherApprovedScore": null
+        },
+        {
+          "questionId": "q_phy_5",
+          "studentAnswer": "10 * 5 = 50 m and 10 * 8 = 80 m so total = 130 m.",
+          "isAutoGraded": false,
+          "teacherApprovedScore": null
+        }
+      ]
+    },
+    {
+      "id": "subm_amina_eng10",
+      "testId": "tst_eng10_rhetoric",
+      "studentId": "usr_student_1",
+      "studentName": "Amina Farooq",
+      "rollNumber": "CS-26-1001",
+      "mode": "ONLINE",
+      "status": "RELEASED",
+      "startedAt": "2026-12-12T10:00:00.000Z",
+      "submittedAt": "2026-12-12T10:21:00.000Z",
+      "releasedAt": "2026-12-14T15:00:00.000Z",
+      "totalScore": 9.5,
+      "totalMarks": 10,
+      "percentage": 95,
+      "teacherComment": "Exemplary rhetorical analysis with crisp syntax commentary.",
+      "answers": [
+        {
+          "questionId": "q_eng_1",
+          "studentAnswer": "Ethos",
+          "isAutoGraded": true,
+          "teacherApprovedScore": 2,
+          "teacherFeedback": "Correct.",
+          "approvedAt": "2026-12-14T14:30:00.000Z"
+        },
+        {
+          "questionId": "q_eng_2",
+          "studentAnswer": "True",
+          "isAutoGraded": true,
+          "teacherApprovedScore": 2,
+          "teacherFeedback": "Correct.",
+          "approvedAt": "2026-12-14T14:30:00.000Z"
+        },
+        {
+          "questionId": "q_eng_3",
+          "studentAnswer": "Long periodic sentences suspend the reader’s anticipation by layering subordinate details before the main verb, creating a measured, reflective tempo. Following them with a short declarative sentence breaks that rhythm abruptly to underscore a pivotal turning point.",
+          "isAutoGraded": false,
+          "aiSuggestedScore": 5.5,
+          "aiFeedback": "Clearly articulates both suspense/delay in periodic sentences and the rhythmic contrast of short declarative clauses. Including a brief textual example would make it a full 6/6.",
+          "teacherApprovedScore": 5.5,
+          "teacherFeedback": "Strong command of syntactic pacing. Next time anchor the contrast with a concrete quotation from the set text.",
+          "approvedAt": "2026-12-14T14:40:00.000Z"
+        }
+      ]
+    }
+  ],
+  "studyResources": [
+    {
+      "id": "res_1",
+      "title": "Kinematics & Velocity-Time Graph Revision Booklet",
+      "description": "Worked graphical derivation sheets, SI unit checklists, and past O-Level mechanics drills for Grade 10 Cedar.",
+      "subjectCode": "PHY-10",
+      "subjectName": "Physics & Experimental Mechanics",
+      "sectionId": "sec_g10_a",
+      "sectionLabel": "Grade 10 — O-Level · Cedar (A)",
+      "teacherId": "usr_teacher_1",
+      "teacherName": "Dr. Hannah Brooks",
+      "resourceType": "STUDY_NOTES",
+      "externalUrl": "https://openstax.org/books/college-physics-2e/pages/2-introduction-to-one-dimensional-kinematics",
+      "publishedAt": "2026-12-10T08:00:00.000Z"
+    },
+    {
+      "id": "res_2",
+      "title": "Week 14 Lesson Plan: Optics & Thin Lens Lab",
+      "description": "Lab bench setup, ray-box safety protocol, and focal-length graphing criteria.",
+      "subjectCode": "PHY-10",
+      "subjectName": "Physics & Experimental Mechanics",
+      "sectionId": "sec_g10_a",
+      "sectionLabel": "Grade 10 — O-Level · Cedar (A)",
+      "teacherId": "usr_teacher_1",
+      "teacherName": "Dr. Hannah Brooks",
+      "resourceType": "LESSON_PLAN",
+      "publishedAt": "2026-12-16T09:15:00.000Z"
+    },
+    {
+      "id": "res_3",
+      "title": "Close Reading Toolkit: Rhetoric & Syntax Analysis",
+      "description": "Annotated excerpts demonstrating ethos, pathos, logos, periodic sentences, and narrative voice.",
+      "subjectCode": "ENG-10",
+      "subjectName": "English Literature & Composition",
+      "sectionId": "sec_g10_a",
+      "sectionLabel": "Grade 10 — O-Level · Cedar (A)",
+      "teacherId": "usr_teacher_2",
+      "teacherName": "Tariq Mahmood",
+      "resourceType": "SLIDES",
+      "publishedAt": "2026-12-11T10:30:00.000Z"
+    },
+    {
+      "id": "res_4",
+      "title": "Robotics Sensor Calibration Worksheet (Grade 8)",
+      "description": "Ultrasonic and IR line-following thresholds table for Oak (A) lab teams.",
+      "subjectCode": "SCI-08",
+      "subjectName": "Integrated Sciences & Robotics",
+      "sectionId": "sec_g8_a",
+      "sectionLabel": "Grade 8 — Middle School · Oak (A)",
+      "teacherId": "usr_teacher_1",
+      "teacherName": "Dr. Hannah Brooks",
+      "resourceType": "WORKSHEET",
+      "publishedAt": "2026-12-17T11:00:00.000Z"
+    }
+  ],
+  "homeworkAssignments": [
+    {
+      "id": "hw_1",
+      "title": "Experimental Error & Pendulum Lab Report",
+      "description": "Plot T² against length L from your Tuesday lab readings, compute gravitational acceleration g from the gradient, and discuss two systematic error sources.",
+      "subjectCode": "PHY-10",
+      "subjectName": "Physics & Experimental Mechanics",
+      "sectionId": "sec_g10_a",
+      "sectionLabel": "Grade 10 — O-Level · Cedar (A)",
+      "teacherId": "usr_teacher_1",
+      "teacherName": "Dr. Hannah Brooks",
+      "dueDate": "2026-12-30",
+      "maxMarks": 20,
+      "createdAt": "2026-12-18T11:00:00.000Z"
+    },
+    {
+      "id": "hw_2",
+      "title": "Comparative Rhetoric Essay (600 Words)",
+      "description": "Compare how two speeches from the Term Anthology deploy ethos and structural repetition to persuade skeptical audiences.",
+      "subjectCode": "ENG-10",
+      "subjectName": "English Literature & Composition",
+      "sectionId": "sec_g10_a",
+      "sectionLabel": "Grade 10 — O-Level · Cedar (A)",
+      "teacherId": "usr_teacher_2",
+      "teacherName": "Tariq Mahmood",
+      "dueDate": "2026-12-28",
+      "maxMarks": 25,
+      "createdAt": "2026-12-14T13:00:00.000Z"
+    },
+    {
+      "id": "hw_3",
+      "title": "Line-Follower PID Pseudocode Draft",
+      "description": "Write a clear flowchart or pseudocode describing how your two IR sensors steer the chassis through a 90-degree curve.",
+      "subjectCode": "SCI-08",
+      "subjectName": "Integrated Sciences & Robotics",
+      "sectionId": "sec_g8_a",
+      "sectionLabel": "Grade 8 — Middle School · Oak (A)",
+      "teacherId": "usr_teacher_1",
+      "teacherName": "Dr. Hannah Brooks",
+      "dueDate": "2026-12-29",
+      "maxMarks": 15,
+      "createdAt": "2026-12-19T12:00:00.000Z"
+    }
+  ],
+  "homeworkSubmissions": [
+    {
+      "id": "hwsub_1",
+      "assignmentId": "hw_2",
+      "studentId": "usr_student_1",
+      "studentName": "Amina Farooq",
+      "rollNumber": "CS-26-1001",
+      "notes": "Completed comparative analysis focusing on ethos-building openings and anaphoric cadence across both speeches.",
+      "status": "REVIEWED",
+      "score": 23,
+      "teacherRemarks": "Lucid comparative structure and compelling textual evidence. Well done, Amina.",
+      "submittedAt": "2026-12-19T16:40:00.000Z",
+      "reviewedAt": "2026-12-20T08:30:00.000Z"
+    },
+    {
+      "id": "hwsub_2",
+      "assignmentId": "hw_1",
+      "studentId": "usr_student_3",
+      "studentName": "Clara Bennett",
+      "rollNumber": "CS-26-1003",
+      "notes": "Attached T² vs L table. Computed g = 9.76 m/s² from gradient; discussed reaction-time parallax and air drag.",
+      "status": "SUBMITTED",
+      "score": null,
+      "submittedAt": "2026-12-21T14:15:00.000Z",
+      "reviewedAt": null
+    }
+  ],
+  "aiUsage": [],
+  "publishedResultCards": [
+    {
+      "id": "prc_amina_2026",
+      "batchId": "batch_autumn_2026_seed",
+      "termName": "Autumn Term 2026",
+      "sessionCode": "2026-2027",
+      "studentId": "usr_student_1",
+      "rollNumber": "CS-26-1001",
+      "studentName": "Amina Farooq",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "subjects": [
+        {
+          "subjectName": "Mathematics",
+          "obtained": 94,
+          "maxMarks": 100,
+          "percentage": 94,
+          "grade": "A+"
+        },
+        {
+          "subjectName": "Physics & Mechanics",
+          "obtained": 92,
+          "maxMarks": 100,
+          "percentage": 92,
+          "grade": "A+"
+        },
+        {
+          "subjectName": "English Literature",
+          "obtained": 89,
+          "maxMarks": 100,
+          "percentage": 89,
+          "grade": "A"
+        },
+        {
+          "subjectName": "Social Studies & History",
+          "obtained": 91,
+          "maxMarks": 100,
+          "percentage": 91,
+          "grade": "A+"
+        },
+        {
+          "subjectName": "Computer Science",
+          "obtained": 96,
+          "maxMarks": 100,
+          "percentage": 96,
+          "grade": "A+"
+        }
+      ],
+      "totalObtained": 462,
+      "totalMax": 500,
+      "percentage": 92.4,
+      "letterGrade": "A+",
+      "gpa": 4,
+      "sectionRank": 1,
+      "sectionSize": 4,
+      "attendancePct": 97,
+      "conductPoints": 50,
+      "remarks": "Outstanding analytical rigor across STEM and Humanities. Principal’s Honor Roll.",
+      "verificationCode": "CS-RES-2026-1001",
+      "sentBy": "Dr. Eleanor Vance",
+      "sentAt": "2026-12-19T12:00:00.000Z",
+      "deliveryStatus": "SENT_TO_PORTAL_AND_EMAIL"
+    },
+    {
+      "id": "prc_clara_2026",
+      "batchId": "batch_autumn_2026_seed",
+      "termName": "Autumn Term 2026",
+      "sessionCode": "2026-2027",
+      "studentId": "usr_student_3",
+      "rollNumber": "CS-26-1003",
+      "studentName": "Clara Bennett",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionName": "Cedar (A)",
+      "subjects": [
+        {
+          "subjectName": "Mathematics",
+          "obtained": 88,
+          "maxMarks": 100,
+          "percentage": 88,
+          "grade": "A"
+        },
+        {
+          "subjectName": "Physics & Mechanics",
+          "obtained": 86,
+          "maxMarks": 100,
+          "percentage": 86,
+          "grade": "A"
+        },
+        {
+          "subjectName": "English Literature",
+          "obtained": 93,
+          "maxMarks": 100,
+          "percentage": 93,
+          "grade": "A+"
+        },
+        {
+          "subjectName": "Social Studies & History",
+          "obtained": 90,
+          "maxMarks": 100,
+          "percentage": 90,
+          "grade": "A+"
+        },
+        {
+          "subjectName": "Computer Science",
+          "obtained": 85,
+          "maxMarks": 100,
+          "percentage": 85,
+          "grade": "A"
+        }
+      ],
+      "totalObtained": 442,
+      "totalMax": 500,
+      "percentage": 88.4,
+      "letterGrade": "A",
+      "gpa": 3.8,
+      "sectionRank": 2,
+      "sectionSize": 4,
+      "attendancePct": 95,
+      "conductPoints": 45,
+      "remarks": "Consistently strong scholarship and articulate written commentary.",
+      "verificationCode": "CS-RES-2026-1003",
+      "sentBy": "Dr. Eleanor Vance",
+      "sentAt": "2026-12-19T12:00:00.000Z",
+      "deliveryStatus": "SENT_TO_PORTAL_AND_EMAIL"
+    }
+  ],
+  "meritPoints": [
+    {
+      "id": "mp_01",
+      "studentId": "usr_student_1",
+      "studentName": "Amina Farooq",
+      "rollNumber": "CS-26-1001",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionId": "sec_g10_a",
+      "sectionName": "Cedar (A)",
+      "houseName": "Sovereign Blue",
+      "category": "QUIZ_CHALLENGE",
+      "points": 50,
+      "reason": "1st Place — Visual STEM Quizizz Tournament (100% Streak)",
+      "awardedBy": "Dr. Hannah Brooks",
+      "awardedAt": "2026-12-22T10:15:00.000Z"
+    },
+    {
+      "id": "mp_02",
+      "studentId": "usr_student_3",
+      "studentName": "Clara Bennett",
+      "rollNumber": "CS-26-1003",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionId": "sec_g10_a",
+      "sectionName": "Cedar (A)",
+      "houseName": "Heritage Gold",
+      "category": "ACADEMICS",
+      "points": 45,
+      "reason": "Top Term GPA & Exemplary Kinematics Lab Report",
+      "awardedBy": "Dr. Hannah Brooks",
+      "awardedAt": "2026-12-21T14:20:00.000Z"
+    },
+    {
+      "id": "mp_03",
+      "studentId": "usr_student_5",
+      "studentName": "Maya Lin",
+      "rollNumber": "CS-26-0805",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionId": "sec_g8_a",
+      "sectionName": "Oak (A)",
+      "houseName": "Laurel Green",
+      "category": "ROBOTICS_STEM",
+      "points": 60,
+      "reason": "Regional Robotics Line-Follower Gold Medalist",
+      "awardedBy": "Dr. Hannah Brooks",
+      "awardedAt": "2026-12-21T11:00:00.000Z"
+    },
+    {
+      "id": "mp_04",
+      "studentId": "usr_student_20",
+      "studentName": "Sophia Alvarez",
+      "rollNumber": "CS-26-1201",
+      "gradeName": "Grade 12 — A-Level (A2)",
+      "sectionId": "sec_g12_a",
+      "sectionName": "Sovereign (A2-A)",
+      "houseName": "Sovereign Blue",
+      "category": "LEADERSHIP",
+      "points": 55,
+      "reason": "Head Prefect — Annual Model UN Conference Chair",
+      "awardedBy": "Dr. Eleanor Vance",
+      "awardedAt": "2026-12-20T16:40:00.000Z"
+    },
+    {
+      "id": "mp_05",
+      "studentId": "usr_student_19",
+      "studentName": "Ibrahim Shah",
+      "rollNumber": "CS-26-1101",
+      "gradeName": "Grade 11 — A-Level (AS)",
+      "sectionId": "sec_g11_a",
+      "sectionName": "Crown (AS-A)",
+      "houseName": "Crimson Oak",
+      "category": "DEBATE_ARTS",
+      "points": 40,
+      "reason": "Best Parliamentary Debater — Inter-Collegiate Cup",
+      "awardedBy": "Tariq Mahmood",
+      "awardedAt": "2026-12-20T12:10:00.000Z"
+    },
+    {
+      "id": "mp_06",
+      "studentId": "usr_student_6",
+      "studentName": "Bilal Qureshi",
+      "rollNumber": "CS-26-1006",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionId": "sec_g10_a",
+      "sectionName": "Cedar (A)",
+      "houseName": "Crimson Oak",
+      "category": "SPORTS",
+      "points": 35,
+      "reason": "Varsity Hockey Finals — Hat-Trick & Sportsmanship",
+      "awardedBy": "Marcus Holloway",
+      "awardedAt": "2026-12-19T15:30:00.000Z"
+    },
+    {
+      "id": "mp_07",
+      "studentId": "usr_student_7",
+      "studentName": "Sara Mirza",
+      "rollNumber": "CS-26-1007",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionId": "sec_g10_b",
+      "sectionName": "Cedar (B)",
+      "houseName": "Heritage Gold",
+      "category": "ACADEMICS",
+      "points": 40,
+      "reason": "Distinction in Additional Mathematics Olympiad",
+      "awardedBy": "Dr. Hannah Brooks",
+      "awardedAt": "2026-12-19T11:45:00.000Z"
+    },
+    {
+      "id": "mp_08",
+      "studentId": "usr_student_8",
+      "studentName": "Hamza Malik",
+      "rollNumber": "CS-26-1008",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionId": "sec_g10_b",
+      "sectionName": "Cedar (B)",
+      "houseName": "Laurel Green",
+      "category": "SPORTS",
+      "points": 30,
+      "reason": "Inter-House Swimming 200m Freestyle Record",
+      "awardedBy": "Marcus Holloway",
+      "awardedAt": "2026-12-18T14:00:00.000Z"
+    },
+    {
+      "id": "mp_09",
+      "studentId": "usr_student_9",
+      "studentName": "Hira Sultan",
+      "rollNumber": "CS-26-0901",
+      "gradeName": "Grade 9 — Matric",
+      "sectionId": "sec_g9_a",
+      "sectionName": "Birch (A)",
+      "houseName": "Sovereign Blue",
+      "category": "QUIZ_CHALLENGE",
+      "points": 35,
+      "reason": "Perfect Score — Biology Diagram Labeling Sprint",
+      "awardedBy": "Dr. Hannah Brooks",
+      "awardedAt": "2026-12-18T09:50:00.000Z"
+    },
+    {
+      "id": "mp_10",
+      "studentId": "usr_student_10",
+      "studentName": "Daniel Patel",
+      "rollNumber": "CS-26-0902",
+      "gradeName": "Grade 9 — Matric",
+      "sectionId": "sec_g9_a",
+      "sectionName": "Birch (A)",
+      "houseName": "Heritage Gold",
+      "category": "ROBOTICS_STEM",
+      "points": 45,
+      "reason": "Built Automated Greenhouse Soil Sensor Prototype",
+      "awardedBy": "Dr. Hannah Brooks",
+      "awardedAt": "2026-12-17T13:20:00.000Z"
+    },
+    {
+      "id": "mp_11",
+      "studentId": "usr_student_11",
+      "studentName": "Fatima Noor",
+      "rollNumber": "CS-26-0903",
+      "gradeName": "Grade 9 — Matric",
+      "sectionId": "sec_g9_b",
+      "sectionName": "Birch (B)",
+      "houseName": "Laurel Green",
+      "category": "DEBATE_ARTS",
+      "points": 30,
+      "reason": "First Prize — Heritage Calligraphy & Essay Exhibition",
+      "awardedBy": "Tariq Mahmood",
+      "awardedAt": "2026-12-17T10:15:00.000Z"
+    },
+    {
+      "id": "mp_12",
+      "studentId": "usr_student_2",
+      "studentName": "Zain Farooq",
+      "rollNumber": "CS-26-0802",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionId": "sec_g8_a",
+      "sectionName": "Oak (A)",
+      "houseName": "Sovereign Blue",
+      "category": "SPORTS",
+      "points": 35,
+      "reason": "Junior Cricket XI Man of the Match (68* Not Out)",
+      "awardedBy": "Marcus Holloway",
+      "awardedAt": "2026-12-16T16:10:00.000Z"
+    },
+    {
+      "id": "mp_13",
+      "studentId": "usr_student_12",
+      "studentName": "Lucas Wright",
+      "rollNumber": "CS-26-0806",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionId": "sec_g8_b",
+      "sectionName": "Oak (B)",
+      "houseName": "Crimson Oak",
+      "category": "LEADERSHIP",
+      "points": 25,
+      "reason": "Peer Tutoring Coordinator — Middle School Math Club",
+      "awardedBy": "Tariq Mahmood",
+      "awardedAt": "2026-12-16T11:30:00.000Z"
+    },
+    {
+      "id": "mp_14",
+      "studentId": "usr_student_13",
+      "studentName": "Ayesha Khalid",
+      "rollNumber": "CS-26-0807",
+      "gradeName": "Grade 8 — Middle School",
+      "sectionId": "sec_g8_b",
+      "sectionName": "Oak (B)",
+      "houseName": "Heritage Gold",
+      "category": "ACADEMICS",
+      "points": 35,
+      "reason": "100% Punctuality & Honor Roll Distinction",
+      "awardedBy": "Dr. Eleanor Vance",
+      "awardedAt": "2026-12-15T14:40:00.000Z"
+    },
+    {
+      "id": "mp_15",
+      "studentId": "usr_student_14",
+      "studentName": "Saad Hassan",
+      "rollNumber": "CS-26-0701",
+      "gradeName": "Grade 7 — Middle School",
+      "sectionId": "sec_g7_a",
+      "sectionName": "Sycamore (A)",
+      "houseName": "Laurel Green",
+      "category": "QUIZ_CHALLENGE",
+      "points": 30,
+      "reason": "Winner — Geography & World Landmarks Visual Bowl",
+      "awardedBy": "Tariq Mahmood",
+      "awardedAt": "2026-12-15T10:05:00.000Z"
+    },
+    {
+      "id": "mp_16",
+      "studentId": "usr_student_15",
+      "studentName": "Emily Chen",
+      "rollNumber": "CS-26-0601",
+      "gradeName": "Grade 6 — Middle School",
+      "sectionId": "sec_g6_a",
+      "sectionName": "Elm (A)",
+      "houseName": "Sovereign Blue",
+      "category": "DEBATE_ARTS",
+      "points": 30,
+      "reason": "Lead Violinist — Winter Founders Assembly Concert",
+      "awardedBy": "Dr. Eleanor Vance",
+      "awardedAt": "2026-12-14T15:00:00.000Z"
+    },
+    {
+      "id": "mp_17",
+      "studentId": "usr_student_16",
+      "studentName": "Rayyan Ahmad",
+      "rollNumber": "CS-26-0501",
+      "gradeName": "Grade 5 — Primary",
+      "sectionId": "sec_g5_a",
+      "sectionName": "Maple (A)",
+      "houseName": "Heritage Gold",
+      "category": "ROBOTICS_STEM",
+      "points": 25,
+      "reason": "Junior Scratch & Micro:bit Traffic Light Project",
+      "awardedBy": "Dr. Hannah Brooks",
+      "awardedAt": "2026-12-14T11:20:00.000Z"
+    },
+    {
+      "id": "mp_18",
+      "studentId": "usr_student_17",
+      "studentName": "Zoya Rehman",
+      "rollNumber": "CS-26-0502",
+      "gradeName": "Grade 5 — Primary",
+      "sectionId": "sec_g5_b",
+      "sectionName": "Maple (B)",
+      "houseName": "Crimson Oak",
+      "category": "DISCIPLINE",
+      "points": 25,
+      "reason": "Green Campus Eco-Ambassador Award",
+      "awardedBy": "Marcus Holloway",
+      "awardedAt": "2026-12-13T13:10:00.000Z"
+    },
+    {
+      "id": "mp_19",
+      "studentId": "usr_student_18",
+      "studentName": "Oliver Grant",
+      "rollNumber": "CS-26-0301",
+      "gradeName": "Grade 3 — Primary",
+      "sectionId": "sec_g3_a",
+      "sectionName": "Aspen (A)",
+      "houseName": "Laurel Green",
+      "category": "ACADEMICS",
+      "points": 20,
+      "reason": "Primary Spelling Bee & Reading Milestone Champion",
+      "awardedBy": "Tariq Mahmood",
+      "awardedAt": "2026-12-12T10:45:00.000Z"
+    },
+    {
+      "id": "mp_20",
+      "studentId": "usr_student_4",
+      "studentName": "Omar Siddiqui",
+      "rollNumber": "CS-26-1004",
+      "gradeName": "Grade 10 — O-Level",
+      "sectionId": "sec_g10_a",
+      "sectionName": "Cedar (A)",
+      "houseName": "Crimson Oak",
+      "category": "SPORTS",
+      "points": 30,
+      "reason": "Inter-School Athletics 400m Sprint Silver Medal",
+      "awardedBy": "Marcus Holloway",
+      "awardedAt": "2026-12-11T15:15:00.000Z"
+    }
+  ]
+}

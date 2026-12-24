@@ -5,7 +5,6 @@ import express from 'express';
 import fs from 'fs';
 import multer from 'multer';
 import path from 'path';
-import { createServer as createViteServer } from 'vite';
 import {
   clearSessionCookie,
   createRateLimiter,
@@ -95,7 +94,7 @@ async function startServer() {
   // ============================================================================
   // AUTHENTICATION & RBAC API
   // ============================================================================
-  app.post('/api/auth/login', authLimiter, async (req, res) => {
+  app.post('/api/auth/login', authLimiter, verifyCsrf, async (req, res) => {
     try {
       const parsed = loginSchema.safeParse(req.body);
       if (!parsed.success) {
@@ -428,10 +427,25 @@ async function startServer() {
     next();
   });
 
+  // Ensure unmatched /api/* endpoints and API errors always return JSON
+  app.all('/api/*', (_req, res) => {
+    res.status(404).json({ error: 'API endpoint not found.' });
+  });
+
+  app.use((err: unknown, req: express.Request, res: express.Response, next: express.NextFunction) => {
+    if (req.path.startsWith('/api/')) {
+      const message = err instanceof Error ? err.message : 'Internal server error.';
+      res.status(400).json({ error: message });
+      return;
+    }
+    next(err);
+  });
+
   // ============================================================================
   // FRONTEND SERVING (Vite dev middleware or built production assets)
   // ============================================================================
   if (!isProduction) {
+    const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: { middlewareMode: true },
       appType: 'spa',

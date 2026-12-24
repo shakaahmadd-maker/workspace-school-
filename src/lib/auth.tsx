@@ -81,9 +81,16 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       try {
         data = text ? JSON.parse(text) : {};
       } catch {
-        throw new Error(text || `Server error (${res.status}). Please try again.`);
+        throw new Error(
+          `Backend API returned an unexpected response (HTTP ${res.status}). Ensure the Node.js server (npm start) is running.`,
+        );
       }
       if (!res.ok || !data.user) {
+        if (!text && (res.status === 404 || res.status === 405 || res.status >= 500)) {
+          throw new Error(
+            `Backend API unreachable (HTTP ${res.status}). Deploy with Dockerfile or nixpacks.toml so the Node.js server runs instead of a static file server.`,
+          );
+        }
         throw new Error(data.error || text || 'Unable to sign in. Please verify your credentials.');
       }
       if (data.sessionToken) {

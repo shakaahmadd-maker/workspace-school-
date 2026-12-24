@@ -95,7 +95,7 @@ async function startServer() {
   // ============================================================================
   // AUTHENTICATION & RBAC API
   // ============================================================================
-  app.post('/api/auth/login', authLimiter, verifyCsrf, async (req, res) => {
+  app.post('/api/auth/login', authLimiter, async (req, res) => {
     try {
       const parsed = loginSchema.safeParse(req.body);
       if (!parsed.success) {
